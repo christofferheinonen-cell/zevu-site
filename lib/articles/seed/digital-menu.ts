@@ -9,14 +9,15 @@ export const digitalMenu: Article[] = [
     id: 'seed-digital-menu-en',
     locale: 'en',
     slug: 'digital-menu-restaurant',
-    title: 'Digital menu for restaurants: why your menu shouldn’t be a PDF',
-    metaTitle: 'Digital Menu for Restaurants: Why It Shouldn’t Be a PDF',
-    metaDescription: 'A digital menu that opens instantly, shows allergens clearly and works in English and Spanish. Why PDF menus cost you guests, and how to build a better one.',
-    focusKeyword: 'digital menu',
-    excerpt: 'The PDF menu is the most common mistake on restaurant websites. Here’s what a good digital menu looks like, how to handle allergens, and where QR codes fit in.',
+    title: 'Digital menu for restaurants: the complete guide (QR, allergens and cost)',
+    metaTitle: 'Digital Menu for Restaurants: QR, Allergens and Cost',
+    metaDescription: 'A digital menu for restaurants that opens instantly from a QR code, shows allergens and works in English and Spanish. Options, costs and how to set one up.',
+    focusKeyword: 'digital menu for restaurants',
+    excerpt: 'PDF, QR app or a page on your own website? Here’s how the options compare, what a good digital menu needs, what it costs, and how to set one up this week.',
     publishAt: '2026-11-04T09:10:00.000Z',
-    updatedAt: '2026-11-04T09:10:00.000Z',
+    updatedAt: '2026-12-21T14:00:00.000Z',
     body: `
+<p><strong>Short answer:</strong> the best digital menu for restaurants is a fast page on your own website, opened from a QR code on the table and linked from Google and Instagram. It should show prices and the fourteen allergens, come in Spanish and English, and be easy to update the same day. Avoid PDFs, and be careful with QR apps that keep your menu on someone else’s platform.</p>
 <p>Ask anyone who looks up restaurants on their phone and they will tell you the same thing: tapping “Menu” and waiting for a PDF to download is one of the most frustrating parts of choosing where to eat. A proper digital menu, built as a page on your website, fixes that and does a lot more besides.</p>
 
 <h2>What’s wrong with a PDF menu</h2>
@@ -26,6 +27,13 @@ export const digitalMenu: Article[] = [
 <li><strong>It’s awkward to read.</strong> Guests have to pinch and zoom around an A4 page on a small screen.</li>
 <li><strong>Google can’t use it well.</strong> Search engines understand a normal web page far better, so your dishes are less likely to help people find you.</li>
 <li><strong>It goes out of date.</strong> Changing one price means editing the design file, exporting again and uploading it. So it doesn’t happen, and guests see old prices.</li>
+</ul>
+
+<h2>Digital menu for restaurants: the three options</h2>
+<ul>
+<li><strong>A PDF on your website or behind a QR code.</strong> Quick to set up and familiar, but slow on phones, hard to read, poor for Google and rarely kept up to date.</li>
+<li><strong>A QR menu app or platform.</strong> Easy to start, often with a free plan. The trade-offs: your menu lives on their domain, so it does little for your own website on Google; the look is generic; and if you stop paying or the service closes, every QR code on your tables stops working.</li>
+<li><strong>A menu page on your own website.</strong> Fast, in your own style, readable by Google, and the QR codes point to an address you own forever. It takes a little more work once, and is the option we recommend.</li>
 </ul>
 
 <h2>What a good digital menu looks like</h2>
@@ -47,6 +55,20 @@ export const digitalMenu: Article[] = [
 <p>When your menu is a real page, the names of your dishes become part of your website. Someone searching for “paella in the old town” or “vegan brunch” is more likely to find a restaurant whose menu actually mentions those things in text Google can read.</p>
 <p>Link to the menu page from your <a href="/blog/restaurant-on-google-maps">Google Business Profile</a> too, so guests who find you on the map see the same, up-to-date menu.</p>
 
+<h2>What a digital menu costs</h2>
+<p>A menu page on a website you already have costs little beyond the time to write it out. QR menu platforms usually offer a free plan with limits and a monthly fee for more features. If you need a new website anyway, a proper digital menu is normally part of it: in our packages it is included from El Menú (1,690 € + IVA), with allergens and both languages.</p>
+<p>Printing QR codes is cheap. The real cost is reprinting them if they point to an address you don’t control, so use your own.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>A QR code that opens a PDF, or a menu that needs an app download</li>
+<li>Prices missing, so guests assume the worst</li>
+<li>Allergens only on the printed menu, not the digital one</li>
+<li>A machine translation with dish names that make visitors laugh</li>
+<li>Specials and sold-out dishes never updated</li>
+<li>No printed alternative for guests who prefer paper</li>
+</ul>
+
 <h2>Getting started with your digital menu</h2>
 <p>You don’t need special software to begin. Most of the work is writing the menu out clearly once.</p>
 <ol>
@@ -63,6 +85,8 @@ export const digitalMenu: Article[] = [
       { q: 'Do I have to show allergens on my menu in Spain?', a: 'Allergen information for the fourteen allergens in EU rules must be available to guests for the food you serve. A menu with clear allergen icons is the simplest way to do it, but check the exact presentation rules with your local authority.' },
       { q: 'Should dish names be translated?', a: 'Often it works best to keep the Spanish name and add a short explanation in English underneath. That preserves the character of the dish and still helps visitors order with confidence.' },
       { q: 'How often should a digital menu be updated?', a: 'Whenever something changes. Unlike a printed or PDF menu, a web page can show new prices, specials and sold-out dishes the same day.' },
+      { q: 'How much does a digital menu for a restaurant cost?', a: 'A menu page on your existing website costs little beyond the time to write it. QR menu platforms usually have a free plan with limits and a monthly fee for more. With a new website, a digital menu is normally included.' },
+      { q: 'Is a free QR menu app good enough?', a: 'It can be to start, but your menu lives on their domain, the design is generic, and your QR codes stop working if you leave. A menu page on your own website avoids all three.' },
     ],
   },
   {
@@ -70,14 +94,15 @@ export const digitalMenu: Article[] = [
     id: 'seed-digital-menu-es',
     locale: 'es',
     slug: 'carta-digital-restaurante',
-    title: 'Carta digital para restaurantes: por qué tu carta no debería ser un PDF',
-    metaTitle: 'Carta digital para restaurantes: mejor que un PDF',
-    metaDescription: 'Una carta digital que abre al instante, muestra los alérgenos y funciona en español e inglés. Por qué el PDF te cuesta clientes y cómo hacerlo mejor.',
-    focusKeyword: 'carta digital',
-    excerpt: 'La carta en PDF es el error más habitual en las webs de restaurantes. Así es una buena carta digital, cómo mostrar los alérgenos y qué papel tienen los códigos QR.',
+    title: 'Carta digital para restaurante: guía completa (QR, alérgenos y precio)',
+    metaTitle: 'Carta digital para restaurante: QR, alérgenos y precio',
+    metaDescription: 'Carta digital para restaurante que se abre al instante desde un QR, muestra los alérgenos y funciona en español e inglés. Opciones, precio y cómo hacerla.',
+    focusKeyword: 'carta digital para restaurante',
+    excerpt: '¿PDF, app de QR o una página en tu propia web? Así se comparan las opciones, qué necesita una buena carta digital, cuánto cuesta y cómo tenerla lista esta semana.',
     publishAt: '2026-11-04T09:15:00.000Z',
-    updatedAt: '2026-11-04T09:15:00.000Z',
+    updatedAt: '2026-12-21T14:05:00.000Z',
     body: `
+<p><strong>Respuesta corta:</strong> la mejor carta digital para restaurante es una página rápida en tu propia web, que se abre desde un QR en la mesa y se enlaza desde Google e Instagram. Debe mostrar precios y los catorce alérgenos, estar en español y en inglés y poder actualizarse el mismo día. Evita los PDF y ten cuidado con las apps de QR que guardan tu carta en una plataforma ajena.</p>
 <p>Pregunta a cualquiera que busque restaurantes con el móvil y te dirá lo mismo: pulsar “Carta” y esperar a que se descargue un PDF es de lo más frustrante a la hora de elegir dónde comer. Una buena carta digital, hecha como una página de tu web, lo soluciona y aporta mucho más.</p>
 
 <h2>Qué falla en una carta en PDF</h2>
@@ -87,6 +112,13 @@ export const digitalMenu: Article[] = [
 <li><strong>Cuesta leerlo.</strong> Hay que ampliar y moverse por una hoja A4 en una pantalla pequeña.</li>
 <li><strong>Google lo aprovecha mal.</strong> Los buscadores entienden mucho mejor una página normal, así que tus platos ayudan menos a que te encuentren.</li>
 <li><strong>Se queda desfasado.</strong> Cambiar un precio implica editar el diseño, exportar y volver a subirlo. Así que no se hace, y el cliente ve precios antiguos.</li>
+</ul>
+
+<h2>Carta digital para restaurante: las tres opciones</h2>
+<ul>
+<li><strong>Un PDF en tu web o detrás de un QR.</strong> Rápido de montar y conocido, pero lento en el móvil, difícil de leer, malo para Google y casi nunca actualizado.</li>
+<li><strong>Una app o plataforma de cartas QR.</strong> Fácil para empezar, a menudo con plan gratuito. Lo que pierdes: tu carta vive en su dominio, así que apenas ayuda a tu web en Google; el diseño es genérico; y si dejas de pagar o el servicio cierra, todos los QR de tus mesas dejan de funcionar.</li>
+<li><strong>Una página de carta en tu propia web.</strong> Rápida, con tu estilo, legible para Google, y los QR apuntan a una dirección que es tuya para siempre. Requiere un poco más de trabajo una vez, y es la opción que recomendamos.</li>
 </ul>
 
 <h2>Cómo es una buena carta digital</h2>
@@ -108,6 +140,20 @@ export const digitalMenu: Article[] = [
 <p>Cuando tu carta es una página de verdad, los nombres de tus platos pasan a formar parte de tu web. Quien busca “paella en el casco antiguo” o “brunch vegano” tiene más opciones de encontrar un restaurante cuya carta menciona esas cosas en un texto que Google puede leer.</p>
 <p>Enlaza también la carta desde tu <a href="/es/blog/aparecer-en-google-maps">ficha de Google</a>, para que quien te encuentre en el mapa vea la misma carta, siempre actualizada.</p>
 
+<h2>Cuánto cuesta una carta digital</h2>
+<p>Una página de carta en una web que ya tienes cuesta poco más que el tiempo de escribirla. Las plataformas de carta QR suelen tener un plan gratuito con límites y una cuota mensual para más funciones. Si de todas formas necesitas una web nueva, una buena carta digital normalmente va incluida: en nuestros paquetes está incluida desde El Menú (1.690 € + IVA), con alérgenos y los dos idiomas.</p>
+<p>Imprimir los QR es barato. Lo caro es reimprimirlos si apuntan a una dirección que no controlas, así que usa la tuya.</p>
+
+<h2>Errores habituales</h2>
+<ul>
+<li>Un QR que abre un PDF, o una carta que obliga a descargar una app</li>
+<li>Sin precios, así que el cliente se imagina lo peor</li>
+<li>Alérgenos solo en la carta impresa, no en la digital</li>
+<li>Una traducción automática con nombres de platos que hacen reír al visitante</li>
+<li>Sugerencias y platos agotados que nunca se actualizan</li>
+<li>Ninguna alternativa en papel para quien la prefiere</li>
+</ul>
+
 <h2>Por dónde empezar con tu carta digital</h2>
 <p>No hace falta ningún programa especial para empezar. La mayor parte del trabajo es escribir bien la carta una vez.</p>
 <ol>
@@ -124,6 +170,8 @@ export const digitalMenu: Article[] = [
       { q: '¿Tengo que mostrar los alérgenos en la carta en España?', a: 'La información sobre los catorce alérgenos de la normativa europea debe estar a disposición del cliente en la comida que sirves. Una carta con iconos de alérgenos claros es la forma más sencilla, pero confirma las normas concretas de presentación con la administración local.' },
       { q: '¿Hay que traducir los nombres de los platos?', a: 'Suele funcionar mejor mantener el nombre en español y añadir debajo una breve explicación en inglés. Así se conserva el carácter del plato y los visitantes piden con seguridad.' },
       { q: '¿Cada cuánto hay que actualizar la carta digital?', a: 'Cada vez que algo cambie. A diferencia de una carta impresa o en PDF, una página web puede mostrar precios nuevos, sugerencias y platos agotados el mismo día.' },
+      { q: '¿Cuánto cuesta una carta digital para restaurante?', a: 'Una página de carta en tu web actual cuesta poco más que el tiempo de escribirla. Las plataformas de carta QR suelen tener un plan gratuito con límites y una cuota mensual para más funciones. Con una web nueva, la carta digital normalmente va incluida.' },
+      { q: '¿Basta con una app gratuita de carta QR?', a: 'Puede servir para empezar, pero tu carta vive en su dominio, el diseño es genérico y tus QR dejan de funcionar si te vas. Una página de carta en tu propia web evita las tres cosas.' },
     ],
   },
 ]
