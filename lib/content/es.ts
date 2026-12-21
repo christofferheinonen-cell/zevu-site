@@ -229,7 +229,7 @@ export const es: SiteContent = {
     chef: ['Sugerencia', 'del chef'],
     order: 'Lo quiero',
     items: [
-      { name: 'La Tapa', price: '590 €', sub: 'Una página bien hecha', lines: ['Web de una sola página', 'Carta, horario, ubicación y contacto', 'Botón de reserva o WhatsApp', 'Lista en unas 2 semanas'] },
+      { name: 'La Tapa', price: '990 €', sub: 'Una página bien hecha', lines: ['Web de una sola página', 'Carta, horario, ubicación y contacto', 'Botón de reserva o WhatsApp', 'Lista en unas 2 semanas'] },
       { name: 'El Menú', price: '1.290 €', sub: 'La mayoría empieza aquí', featured: true, lines: ['Hasta 6 páginas', 'Carta digital con alérgenos', 'Reservas online y grupos', 'Sección de eventos o sugerencias', 'Lista en unas 3–4 semanas'] },
       { name: 'Degustación', price: '2.400 €+', sub: 'La experiencia completa', lines: ['Diseño totalmente a medida', 'Pedidos, tienda o tarjetas regalo', 'Dirección de sesión de fotos', 'Idiomas adicionales', 'Lista en unas 5–6 semanas'] },
     ],

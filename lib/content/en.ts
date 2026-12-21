@@ -226,7 +226,7 @@ export const en: SiteContent = {
     chef: ['Chef’s', 'pick'],
     order: 'Order this',
     items: [
-      { name: 'La Tapa', price: '€590', sub: 'One sharp page', lines: ['Single-page website', 'Menu, hours, location & contact', 'Booking or WhatsApp button', 'Live in about 2 weeks'] },
+      { name: 'La Tapa', price: '€990', sub: 'One sharp page', lines: ['Single-page website', 'Menu, hours, location & contact', 'Booking or WhatsApp button', 'Live in about 2 weeks'] },
       { name: 'El Menú', price: '€1,290', sub: 'Most places start here', featured: true, lines: ['Up to 6 pages', 'Digital menu with allergens', 'Online bookings & group enquiries', 'Events or specials section', 'Live in about 3–4 weeks'] },
       { name: 'Degustación', price: '€2,400+', sub: 'The full experience', lines: ['Fully custom design', 'Ordering, shop or gift cards', 'Photo shoot direction', 'Extra languages', 'Live in about 5–6 weeks'] },
     ],
