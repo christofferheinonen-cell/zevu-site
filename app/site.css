@@ -862,3 +862,4 @@ body:has(.zv)::before { display: none; }
 @media (prefers-reduced-motion: reduce) {
   .zv-demobar { transition: none; }
 }
+.zv-demo-points--light li::before { color: var(--cream); }

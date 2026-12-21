@@ -1,14 +1,24 @@
 'use client'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import type { SiteContent } from '@/lib/content'
 import type { DemoContent } from '@/lib/content/demo'
 import { Arrow } from '@/components/site/Icons'
 
 type Status = 'idle' | 'sending' | 'done' | 'error'
 
-export default function DemoForm({ f, types }: { f: DemoContent['form']; types: SiteContent['contact']['types'] }) {
+export default function DemoForm({ f, types, defaultType, headingId = 'demo-form-h' }: { f: DemoContent['form']; types: SiteContent['contact']['types']; defaultType?: string; headingId?: string }) {
   const [status, setStatus] = useState<Status>('idle')
   const [error, setError] = useState('')
+  const [type, setType] = useState(types.some(t => t.value === defaultType) ? defaultType! : types[0].value)
+  const [pkg, setPkg] = useState('')
+
+  // Links from the prices and sector pages pass ?package= and ?type=.
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search)
+    const t = q.get('type')
+    if (t && types.some(x => x.value === t)) setType(t)
+    setPkg((q.get('package') ?? '').slice(0, 60))
+  }, [types])
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault()
@@ -30,14 +40,15 @@ export default function DemoForm({ f, types }: { f: DemoContent['form']; types: 
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          source: window.location.pathname,
+          source: `${window.location.pathname}${pkg ? ` · ${pkg}` : ''}`,
           name,
           email,
           phone: get('phone'),
           company,
           industry: get('type'),
-          message: [`Link: ${link}`, get('message')].filter(Boolean).join('\n'),
+          message: [pkg ? `Package: ${pkg}` : '', `Link: ${link}`, get('message')].filter(Boolean).join('\n'),
           website_hp: get('website_hp'),
+          demo: true,
         }),
       })
       if (res.status === 429) throw new Error('rate')
@@ -62,13 +73,13 @@ export default function DemoForm({ f, types }: { f: DemoContent['form']; types: 
   }
 
   return (
-    <form className="zv-form" onSubmit={onSubmit} noValidate aria-labelledby="demo-form-h">
-      <h2 id="demo-form-h" className="zv-h3 zv-demo-form-title">{f.title}</h2>
+    <form className="zv-form" onSubmit={onSubmit} noValidate aria-labelledby={headingId}>
+      <h2 id={headingId} className="zv-h3 zv-demo-form-title">{f.title}</h2>
       <fieldset className="zv-chips">
         <legend>{f.kind}</legend>
-        {types.map((x, i) => (
+        {types.map(x => (
           <label key={x.value} className="zv-chip">
-            <input type="radio" name="type" value={x.value} defaultChecked={i === 0} />
+            <input type="radio" name="type" value={x.value} checked={type === x.value} onChange={() => setType(x.value)} />
             <span>{x.label}</span>
           </label>
         ))}
@@ -83,9 +94,9 @@ export default function DemoForm({ f, types }: { f: DemoContent['form']; types: 
       </div>
       <label className="zv-field">
         <span>{f.link}</span>
-        <input name="link" required placeholder={f.linkPh} aria-describedby="demo-link-help" />
+        <input name="link" required placeholder={f.linkPh} aria-describedby={`${headingId}-help`} />
       </label>
-      <p id="demo-link-help" className="zv-demo-help">{f.linkHelp}</p>
+      <p id={`${headingId}-help`} className="zv-demo-help">{f.linkHelp}</p>
       <label className="zv-field"><span>{f.message}</span><textarea name="message" rows={3} placeholder={f.messagePh} /></label>
       <label className="zv-hp" aria-hidden="true">{f.honeypot}<input name="website_hp" tabIndex={-1} autoComplete="off" /></label>
       <div className="zv-form-foot">

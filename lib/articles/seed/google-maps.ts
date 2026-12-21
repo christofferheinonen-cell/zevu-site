@@ -56,7 +56,7 @@ export const googleMaps: Article[] = [
 <li>Answer any questions people have asked on your profile.</li>
 <li>Check that the menu and booking links still work.</li>
 </ol>
-<p>A listing that is complete, accurate and active is what keeps a restaurant on Google Maps showing up week after week. Done every month, this routine keeps it fresh, which is exactly what guests and Google both reward. If you would rather have it set up properly for you, <a href="/contact">get in touch</a>.</p>
+<p>A listing that is complete, accurate and active is what keeps a restaurant on Google Maps showing up week after week. Done every month, this routine keeps it fresh, which is exactly what guests and Google both reward. Every website we build includes setting up your Google Business Profile properly. <a href="/demo">Get a free demo within 24 hours</a> and only pay if you like it.</p>
 `,
     faqs: [
       { q: 'Is it free to put my restaurant on Google Maps?', a: 'Yes. A Google Business Profile is free to create and manage. You only pay if you choose to run Google ads, which is optional.' },
@@ -117,7 +117,7 @@ export const googleMaps: Article[] = [
 <li>Contesta las preguntas que te hayan dejado en la ficha.</li>
 <li>Comprueba que los enlaces a la carta y a las reservas siguen funcionando.</li>
 </ol>
-<p>Hecho cada mes, esto mantiene tu ficha fresca y correcta, que es justo lo que premian tanto los clientes como Google. Si prefieres que te la dejemos bien configurada, <a href="/es/contacto">escríbenos</a>.</p>
+<p>Hecho cada mes, esto mantiene tu ficha fresca y correcta, que es justo lo que premian tanto los clientes como Google. Todas las webs que hacemos incluyen dejar bien configurada tu ficha de Google Business. <a href="/es/demo">Pide una demo gratis en 24 horas</a> y paga solo si te gusta.</p>
 `,
     faqs: [
       { q: '¿Es gratis aparecer en Google Maps?', a: 'Sí. Crear y gestionar un Perfil de Empresa de Google es gratis. Solo pagas si decides hacer anuncios en Google, que es opcional.' },

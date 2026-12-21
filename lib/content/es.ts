@@ -165,7 +165,7 @@ export const es: SiteContent = {
   },
   nav: {
     links: { work: 'Trabajos', prices: 'Precios' },
-    start: 'Empieza tu proyecto',
+    start: 'Demo gratis',
     menu: 'Menú',
     close: 'Cerrar',
     clock: 'España',
@@ -180,7 +180,7 @@ export const es: SiteContent = {
     rotating: ['llenan mesas.', 'sirven más copas.', 'agotan el pan.', 'crean habituales.'],
     body:
       'Zevu diseña y desarrolla webs rápidas y bonitas para restaurantes, bares y cafeterías. Cartas que se abren al instante, reservas que llegan a tu correo y una ficha de Google que de verdad aparece.',
-    primary: 'Empieza tu proyecto',
+    primary: 'Pide tu demo gratis',
     secondary: 'Ver trabajos',
   },
   receipt: {
@@ -227,7 +227,7 @@ export const es: SiteContent = {
     title: ['Precios claros.', 'Sin sorpresas.'],
     note: 'Todos los paquetes incluyen diseño, desarrollo, adaptación a móvil, configuración de tu ficha de Google Business y versión en español e inglés. IVA no incluido.',
     vat: '+ IVA', chef: ['Sugerencia', 'del chef'],
-    order: 'Lo quiero',
+    order: 'Pide tu demo gratis',
     items: [
       { name: 'La Tapa', price: '990 €', sub: 'Una página bien hecha', lines: ['Web de una sola página', 'Carta, horario, ubicación y contacto', 'Botón de reserva o WhatsApp', 'Lista en unas 2 semanas'] },
       { name: 'El Menú', price: '1.690 €', sub: 'La mayoría empieza aquí', featured: true, lines: ['Hasta 6 páginas', 'Carta digital con alérgenos', 'Reservas online y grupos', 'Sección de eventos o sugerencias', 'Lista en unas 3–4 semanas'] },
@@ -299,7 +299,7 @@ export const es: SiteContent = {
   },
   sectors: SECTORS_ES,
   sectorPage: {
-    start: 'Empieza tu proyecto',
+    start: 'Pide tu demo gratis',
     included: 'Qué incluye',
     signsEyebrow: '¿Te suena?',
     signsTitle: ['Señales de que toca', 'una web nueva.'],
@@ -343,10 +343,10 @@ export const es: SiteContent = {
     updated: 'Actualizado',
     faqTitle: ['Respuestas', 'rápidas.'],
     related: 'Sigue leyendo',
-    ctaEyebrow: '¿Prefieres que lo hagamos por ti?',
-    ctaTitle: ['Hacemos webs que', 'llenan mesas.'],
-    ctaBody: 'Webs rápidas y en dos idiomas para restaurantes, bares y cafeterías, con cartas que se abren al instante y reservas que llegan a tu correo.',
-    cta: 'Empieza tu proyecto',
+    ctaEyebrow: 'Demo gratis en 24 horas',
+    ctaTitle: ['Ve tu nueva web', 'antes de pagar.'],
+    ctaBody: 'Cuéntanos cómo es tu local y te hacemos una demo de tu nueva web, con tu nombre, tu carta y tus fotos, en 24 horas. ¿No te gusta? No pagas.',
+    cta: 'Pide tu demo gratis',
     back: 'Todos los artículos',
     readArticle: 'Leer artículo',
     onThisPage: 'En esta página',

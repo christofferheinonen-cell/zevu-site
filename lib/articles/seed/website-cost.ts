@@ -61,7 +61,7 @@ export const websiteCost: Article[] = [
 <li>No mention of mobile speed, languages or how Google will find the site.</li>
 <li>You can’t see the design until you have paid most of the price.</li>
 </ul>
-<p>That last one is why we offer a <a href="/demo">free demo of your new website within 24 hours</a>: you see what you would get before you pay anything. If you prefer to talk first, <a href="/contact">tell us about your place</a> and we will reply with a fixed price.</p>
+<p>That last one is why we offer a <a href="/demo">free demo of your new website within 24 hours</a>: you see what you would get before you pay anything.</p>
 `,
     faqs: [
       { q: 'How much does a restaurant website cost in Spain?', a: 'A professional website for a restaurant usually costs between about 900 € and 3,000 € + IVA to build, plus around 100 € to 500 € a year for domain, hosting and updates. DIY builders cost less in cash but take your own time.' },
@@ -127,7 +127,7 @@ export const websiteCost: Article[] = [
 <li>No se habla de velocidad en el móvil, idiomas ni de cómo te encontrará Google.</li>
 <li>No ves el diseño hasta haber pagado la mayor parte.</li>
 </ul>
-<p>Por eso último ofrecemos una <a href="/es/demo">demo gratis de tu nueva web en 24 horas</a>: ves lo que tendrías antes de pagar nada. Si prefieres hablar antes, <a href="/es/contacto">cuéntanos cómo es tu local</a> y te respondemos con un precio cerrado.</p>
+<p>Por eso último ofrecemos una <a href="/es/demo">demo gratis de tu nueva web en 24 horas</a>: ves lo que tendrías antes de pagar nada.</p>
 `,
     faqs: [
       { q: '¿Cuánto cuesta una página web para un restaurante?', a: 'Una web profesional para un restaurante suele costar entre unos 900 € y 3.000 € + IVA, más entre 100 € y 500 € al año de dominio, alojamiento y cambios. Hacerla tú con un creador de webs cuesta menos dinero pero más tiempo.' },

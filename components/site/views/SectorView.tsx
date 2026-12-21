@@ -2,11 +2,12 @@ import Link from 'next/link'
 import Lines from '@/components/site/Lines'
 import Button from '@/components/site/Button'
 import Faq from '@/components/site/Faq'
-import Contact from '@/components/site/Contact'
+import DemoSection from '@/components/site/DemoSection'
 import JsonLd from '@/components/JsonLd'
 import { ConceptFrame } from '@/components/site/Concepts'
 import { Arrow, SectorIllustration } from '@/components/site/Icons'
 import { getContent, pathFor, type Locale, type Sector } from '@/lib/content'
+import { demoPath } from '@/lib/content/demo'
 import { absoluteUrl } from '@/lib/seo'
 
 export default function SectorView({ locale, sector: s }: { locale: Locale; sector: Sector }) {
@@ -59,7 +60,7 @@ export default function SectorView({ locale, sector: s }: { locale: Locale; sect
             <div data-rv="" style={{ ['--d' as string]: 250 }}>
               <p className="zv-lede">{s.intro}</p>
               <div className="zv-hero-ctas">
-                <Button href={`${pathFor(locale, 'contact')}?type=${encodeURIComponent(s.leadType)}`}>{t.start}</Button>
+                <Button href={`${demoPath(locale)}?type=${encodeURIComponent(s.leadType)}`}>{t.start}</Button>
                 <a href="#features" className="zv-link">{t.included} ↓</a>
               </div>
             </div>
@@ -133,7 +134,7 @@ export default function SectorView({ locale, sector: s }: { locale: Locale; sect
         </div>
       </section>
 
-      <Contact c={c} defaultType={s.leadType} />
+      <DemoSection c={c} defaultType={s.leadType} />
     </>
   )
 }

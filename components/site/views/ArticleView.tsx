@@ -105,7 +105,7 @@ export default async function ArticleView({ locale, a }: { locale: Locale; a: Ar
               <p className="zv-h2">{c.blog.ctaTitle[0]} <em>{c.blog.ctaTitle[1]}</em></p>
               <p>{c.blog.ctaBody}</p>
             </div>
-            <Button href={pathFor(locale, 'contact')} variant="light">{c.blog.cta}</Button>
+            <Button href={demoPath(locale)} variant="light">{c.blog.cta}</Button>
           </aside>
         </div>
       </div>

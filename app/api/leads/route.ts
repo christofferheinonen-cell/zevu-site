@@ -7,9 +7,7 @@ import { clientIp, hashId, sameOrigin } from '@/lib/request'
 const EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/
 const clean = (v: unknown, max: number) => String(v ?? '').replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '').trim().slice(0, max)
 
-function notifyEmail(lead: Omit<Lead, 'id' | 'createdAt'>) {
-  // Requests from the /demo landing page promise a demo within 24 hours, so flag them.
-  const demo = /^\/(es\/)?demo\b/.test(lead.source)
+function notifyEmail(lead: Omit<Lead, 'id' | 'createdAt'>, demo: boolean) {
   const rows: [string, string][] = [
     ['Name', lead.name],
     ['Email', lead.email],
@@ -54,8 +52,11 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: 'invalid_fields' }, { status: 400 })
   }
 
+  // Demo requests promise a demo within 24 hours, so they are flagged in the
+  // email subject and in the stored source.
+  const demo = body.demo === true
   const lead = {
-    source: clean(body.source, 300),
+    source: `${demo ? 'Demo request · ' : ''}${clean(body.source, 300)}`,
     company: clean(body.company, 200),
     industry: clean(body.industry, 60),
     runsAds: null,
@@ -69,7 +70,7 @@ export async function POST(req: NextRequest) {
 
   // Store and email in parallel. The enquiry counts as received if either works,
   // so a database outage no longer loses enquiries (and vice versa).
-  const mail = notifyEmail(lead)
+  const mail = notifyEmail(lead, demo)
   const to = adminEmail()
   const [stored, emailed] = await Promise.all([
     appendLead(lead).then(
