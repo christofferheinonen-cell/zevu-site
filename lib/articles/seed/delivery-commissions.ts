@@ -14,8 +14,8 @@ export const deliveryCommissions: Article[] = [
     metaDescription: 'How restaurants in Spain can reduce delivery app commissions from Glovo, Just Eat and Uber Eats: direct ordering, takeaway, pricing and when to keep the apps.',
     focusKeyword: 'delivery app commissions',
     excerpt: 'Delivery apps bring orders, but the commission on each one can wipe out most of the profit. Here’s how to move repeat customers to direct ordering without losing the reach.',
-    publishAt: '2027-01-15T09:10:00.000Z',
-    updatedAt: '2027-01-15T09:10:00.000Z',
+    publishAt: '2026-12-21T11:15:00.000Z',
+    updatedAt: '2026-12-21T11:18:00.000Z',
     body: `
 <p><strong>Short answer:</strong> you don’t have to leave Glovo, Just Eat or Uber Eats to cut delivery app commissions. Keep them for new customers, and move repeat customers to ordering directly from you: a simple order page or takeaway by phone or WhatsApp. Price app orders to cover the commission, and make the direct route the easiest one.</p>
 
@@ -65,8 +65,8 @@ export const deliveryCommissions: Article[] = [
     metaDescription: 'Cómo reducir las comisiones de Glovo, Just Eat y Uber Eats en tu restaurante: pedidos directos, recogida en local, precios y cuándo mantener las apps.',
     focusKeyword: 'comisiones de Glovo',
     excerpt: 'Las apps de delivery traen pedidos, pero la comisión de cada uno puede llevarse casi todo el beneficio. Así puedes pasar a tus clientes habituales al pedido directo sin perder alcance.',
-    publishAt: '2027-01-15T09:15:00.000Z',
-    updatedAt: '2027-01-15T09:15:00.000Z',
+    publishAt: '2026-12-21T11:21:00.000Z',
+    updatedAt: '2026-12-21T11:24:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> no hace falta salir de Glovo, Just Eat o Uber Eats para reducir las comisiones de Glovo y compañía. Mantenlas para captar clientes nuevos y pasa a los que repiten al pedido directo: una página de pedidos sencilla o recogida en local por teléfono o WhatsApp. Ajusta los precios en las apps para cubrir la comisión y haz que pedirte directamente sea lo más fácil.</p>
 

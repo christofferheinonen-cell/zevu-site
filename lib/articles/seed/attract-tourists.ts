@@ -14,8 +14,8 @@ export const attractTourists: Article[] = [
     metaDescription: 'How to attract tourists to your restaurant in Spain: be on the map they use, speak their language, show prices and photos, and keep the trust of locals.',
     focusKeyword: 'attract tourists',
     excerpt: 'Visitors choose where to eat on a phone, in a language that isn’t Spanish, often within a few hundred metres. Here’s how to be the place they pick, while staying a place locals respect.',
-    publishAt: '2027-01-12T09:10:00.000Z',
-    updatedAt: '2027-01-12T09:10:00.000Z',
+    publishAt: '2026-12-21T11:03:00.000Z',
+    updatedAt: '2026-12-21T11:06:00.000Z',
     body: `
 <p><strong>Short answer:</strong> to attract tourists to your restaurant, be visible on Google Maps where they search, answer their questions in their language before they ask, and show real photos and prices. Avoid the signs that scream “tourist trap”, because today’s visitors read reviews and follow locals’ choices.</p>
 
@@ -63,8 +63,8 @@ export const attractTourists: Article[] = [
     metaDescription: 'Cómo atraer turistas a tu restaurante: estar en el mapa que usan, hablar su idioma, enseñar precios y fotos, y mantener la confianza de la gente de la zona.',
     focusKeyword: 'atraer turistas',
     excerpt: 'El visitante elige dónde comer con el móvil, en un idioma que no es el español y a pocos cientos de metros. Así puedes ser el sitio que elige, sin dejar de ser un sitio que respeta la gente de aquí.',
-    publishAt: '2027-01-12T09:15:00.000Z',
-    updatedAt: '2027-01-12T09:15:00.000Z',
+    publishAt: '2026-12-21T11:09:00.000Z',
+    updatedAt: '2026-12-21T11:12:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> para atraer turistas a tu restaurante, sé visible en Google Maps, que es donde buscan, responde a sus dudas en su idioma antes de que pregunten y enseña fotos reales y precios. Evita las señales de “trampa para turistas”, porque el visitante de hoy lee reseñas y sigue lo que eligen los locales.</p>
 

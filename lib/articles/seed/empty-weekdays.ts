@@ -14,8 +14,8 @@ export const emptyWeekdays: Article[] = [
     metaDescription: 'Is your restaurant empty on weekdays? Nine practical ideas to bring guests in from Monday to Thursday, from a stronger lunch menu to one fixed weekly event.',
     focusKeyword: 'restaurant empty on weekdays',
     excerpt: 'Full on Saturday, quiet on Tuesday. Here are nine practical ways to give people a reason to come midweek, and how to make sure they know about it.',
-    publishAt: '2026-12-22T09:20:00.000Z',
-    updatedAt: '2026-12-22T09:20:00.000Z',
+    publishAt: '2026-12-21T11:27:00.000Z',
+    updatedAt: '2026-12-21T11:30:00.000Z',
     body: `
 <p><strong>Short answer:</strong> a restaurant empty on weekdays usually has a reason problem, not a quality problem. Weekends sell themselves. Midweek, people need a specific reason to go out, and they need to know about it before they decide. Pick one or two of the ideas below, run them on the same day every week, and make them visible online.</p>
 
@@ -70,8 +70,8 @@ export const emptyWeekdays: Article[] = [
     metaDescription: '¿Tienes el restaurante vacío entre semana? Nueve ideas prácticas para llenar de lunes a jueves, desde un menú del día más fuerte hasta un evento semanal fijo.',
     focusKeyword: 'restaurante vacío entre semana',
     excerpt: 'Lleno el sábado, tranquilo el martes. Aquí tienes nueve formas prácticas de dar a la gente un motivo para venir entre semana, y de que se entere.',
-    publishAt: '2026-12-22T09:25:00.000Z',
-    updatedAt: '2026-12-22T09:25:00.000Z',
+    publishAt: '2026-12-21T11:33:00.000Z',
+    updatedAt: '2026-12-21T11:36:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> un restaurante vacío entre semana suele tener un problema de motivo, no de calidad. El fin de semana se llena solo. Entre semana la gente necesita una razón concreta para salir, y tiene que conocerla antes de decidir. Elige una o dos de estas ideas, repítelas el mismo día cada semana y hazlas visibles online.</p>
 

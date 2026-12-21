@@ -14,8 +14,8 @@ export const noShows: Article[] = [
     metaDescription: 'How to reduce restaurant no-shows: reminders, easy cancellation, deposits for groups and peak nights, and a waiting list, without making booking harder.',
     focusKeyword: 'restaurant no-shows',
     excerpt: 'An empty table on a full Saturday hurts twice: you lose the guest who didn’t come and the one you turned away. Here’s how to cut restaurant no-shows without punishing everyone else.',
-    publishAt: '2027-01-05T09:10:00.000Z',
-    updatedAt: '2027-01-05T09:10:00.000Z',
+    publishAt: '2026-12-21T12:27:00.000Z',
+    updatedAt: '2026-12-21T12:30:00.000Z',
     body: `
 <p><strong>Short answer:</strong> most restaurant no-shows are people who forgot or found it awkward to cancel, not people who don’t care. Send a reminder the day before, make cancelling one tap, and save deposits or card guarantees for groups and your busiest nights. Keep a waiting list so a cancelled table gets filled.</p>
 
@@ -76,8 +76,8 @@ export const noShows: Article[] = [
     metaDescription: 'Cómo reducir los no-shows en tu restaurante: recordatorios, cancelación fácil, señal para grupos y noches fuertes y lista de espera, sin complicar las reservas.',
     focusKeyword: 'reducir los no-shows',
     excerpt: 'Una mesa vacía en un sábado lleno duele dos veces: pierdes al cliente que no vino y al que rechazaste. Así puedes reducir los no-shows sin castigar a todos los demás.',
-    publishAt: '2027-01-05T09:15:00.000Z',
-    updatedAt: '2027-01-05T09:15:00.000Z',
+    publishAt: '2026-12-21T12:33:00.000Z',
+    updatedAt: '2026-12-21T12:36:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> para reducir los no-shows, piensa que la mayoría son personas que se olvidaron o a las que les dio pereza cancelar, no gente a la que le da igual. Manda un recordatorio el día antes, haz que cancelar sea un solo toque y deja la señal o la garantía con tarjeta para grupos y noches fuertes. Ten una lista de espera para volver a llenar la mesa.</p>
 
