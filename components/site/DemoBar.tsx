@@ -41,7 +41,8 @@ export default function DemoBar({ t, href }: { t: DemoContent['bar']; href: stri
           <span>{t.sub}</span>
         </p>
         <Link href={href} className="zv-btn zv-btn--sm">
-          {t.cta}
+          <span className="zv-demobar-long">{t.cta}</span>
+          <span className="zv-demobar-short">{t.ctaShort}</span>
           <span className="zv-btn-ico"><Arrow size={14} /></span>
         </Link>
         <button
