@@ -54,7 +54,7 @@ const en: DemoContent = {
     { title: 'You decide', body: 'You get a private link within 24 hours. Like it? We finish the site. Don’t? Walk away. No invoice, no hard feelings.' },
   ],
   guaranteeTitle: 'The deal',
-  guarantee: 'You pay nothing to see your demo. If you don’t like it, you don’t pay, and we delete it. The 24 hours count on working days.',
+  guarantee: 'You pay nothing to see your demo. If you don’t like it, you don’t pay, and we delete it.',
   from: 'If you go ahead, packages start at {price}.',
   form: {
     title: 'Get my free demo',
@@ -67,14 +67,14 @@ const en: DemoContent = {
     linkHelp: 'We use it for your name, menu and photos.',
     message: 'Anything we should know?', messagePh: 'We want online bookings, the menu changes every week…',
     honeypot: 'Leave empty',
-    foot: 'Demo link within 24 hours on working days. No spam, ever.',
+    foot: 'Demo link within 24 hours, weekends included. No spam, ever.',
     send: 'Get my free demo', sending: 'Sending…',
     errFields: 'Please add your name, your business name, a valid email and a link to your place.',
     errRate: 'You’ve sent a few already. Please wait a few minutes, or email us directly.',
     errServer: 'Something went wrong on our side. Please try again, or email us directly.',
     doneEyebrow: 'Request received',
     doneTitle: 'Your demo is on its way.',
-    doneBody: 'We’ll email you a private link within 24 hours on working days. If we need anything else, we’ll ask.',
+    doneBody: 'We’ll email you a private link within 24 hours. If we need anything else, we’ll ask.',
   },
 }
 
@@ -96,7 +96,7 @@ const es: DemoContent = {
     { title: 'Tú decides', body: 'Recibes un enlace privado en 24 horas. ¿Te gusta? Terminamos la web. ¿No? Sin factura y sin compromiso.' },
   ],
   guaranteeTitle: 'El trato',
-  guarantee: 'Ver tu demo no cuesta nada. Si no te gusta, no pagas y la borramos. Las 24 horas cuentan en días laborables.',
+  guarantee: 'Ver tu demo no cuesta nada. Si no te gusta, no pagas y la borramos.',
   from: 'Si seguimos adelante, los paquetes empiezan en {price}.',
   form: {
     title: 'Quiero mi demo gratis',
@@ -109,14 +109,14 @@ const es: DemoContent = {
     linkHelp: 'Lo usamos para tu nombre, carta y fotos.',
     message: '¿Algo que debamos saber?', messagePh: 'Queremos reservas online, la carta cambia cada semana…',
     honeypot: 'Dejar vacío',
-    foot: 'Enlace a tu demo en 24 horas en días laborables. Nada de spam.',
+    foot: 'Enlace a tu demo en 24 horas, también en fin de semana. Nada de spam.',
     send: 'Quiero mi demo gratis', sending: 'Enviando…',
     errFields: 'Añade tu nombre, el nombre del local, un email válido y un enlace a tu local.',
     errRate: 'Ya has enviado varios. Espera unos minutos o escríbenos directamente.',
     errServer: 'Algo ha fallado por nuestra parte. Inténtalo de nuevo o escríbenos directamente.',
     doneEyebrow: 'Solicitud recibida',
     doneTitle: 'Tu demo está en marcha.',
-    doneBody: 'Te enviaremos un enlace privado por email en 24 horas en días laborables. Si necesitamos algo más, te lo pediremos.',
+    doneBody: 'Te enviaremos un enlace privado por email en 24 horas. Si necesitamos algo más, te lo pediremos.',
   },
 }
 
