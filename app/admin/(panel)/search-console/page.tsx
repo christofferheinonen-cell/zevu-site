@@ -1,41 +1,15 @@
 import Link from 'next/link'
 import { fetchSearchConsoleData, GscRow } from '@/lib/search-console'
+import { GSC_PERIODS as PERIODS, validPeriod, pct, pos, num, shortUrl } from '@/lib/gsc-format'
+import GscChart from '@/components/admin/GscChart'
 
 export const dynamic = 'force-dynamic'
-
-const PERIODS = [
-  { label: '7 days', days: 7 },
-  { label: '28 days', days: 28 },
-  { label: '90 days', days: 90 },
-]
-
-function pct(n: number) {
-  return `${(n * 100).toFixed(1)} %`
-}
-
-function pos(n: number) {
-  return n.toFixed(1)
-}
-
-function num(n: number) {
-  return n.toLocaleString('en-GB')
-}
-
-function shortUrl(url: string) {
-  try {
-    const u = new URL(url)
-    return u.pathname === '/' ? u.hostname : u.pathname
-  } catch {
-    return url
-  }
-}
 
 type Props = { searchParams: Promise<{ days?: string }> }
 
 export default async function SearchConsolePage({ searchParams }: Props) {
   const { days: daysParam } = await searchParams
-  const days = Number(daysParam ?? '28')
-  const validDays = PERIODS.some(p => p.days === days) ? days : 28
+  const validDays = validPeriod(daysParam)
 
   let data: Awaited<ReturnType<typeof fetchSearchConsoleData>> | null = null
   let error: string | null = null
@@ -82,26 +56,62 @@ export default async function SearchConsolePage({ searchParams }: Props) {
         </div>
       ) : data ? (
         <>
-          <div className="adm-cards">
-            <div className="adm-card">
-              <div className="adm-card-num">{num(data.summary.clicks)}</div>
-              <div className="adm-card-label">Clicks</div>
-            </div>
-            <div className="adm-card">
-              <div className="adm-card-num">{num(data.summary.impressions)}</div>
-              <div className="adm-card-label">Impressions</div>
-            </div>
-            <div className="adm-card">
-              <div className="adm-card-num">{pct(data.summary.ctr)}</div>
-              <div className="adm-card-label">Click-through rate</div>
-            </div>
-            <div className="adm-card">
-              <div className="adm-card-num">{pos(data.summary.position)}</div>
-              <div className="adm-card-label">Avg. position</div>
-            </div>
-          </div>
+          <GscChart daily={data.daily} summary={data.summary} />
 
-          <div className="adm-grid2">
+          <div className="gsc-stack">
+            <section className="adm-panel">
+              <div className="adm-panel-head">
+                <h2>Best performing pages</h2>
+                <span className="adm-sub" style={{ marginTop: 0 }}>Click a page to see its queries</span>
+              </div>
+              {data.pages.length === 0 ? (
+                <p className="adm-empty">No data.</p>
+              ) : (
+                <div className="adm-tablewrap">
+                  <table className="adm-table">
+                    <thead>
+                      <tr>
+                        <th>Page</th>
+                        <th className="adm-num">Clicks</th>
+                        <th className="adm-num">Impr.</th>
+                        <th className="adm-num">CTR</th>
+                        <th className="adm-num">Pos.</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {data.pages.map((row: GscRow, i: number) => (
+                        <tr key={i}>
+                          <td>
+                            <div style={{ display: 'flex', alignItems: 'center' }}>
+                              <Link
+                                href={`/admin/search-console/page-queries?url=${encodeURIComponent(row.keys[0])}&days=${validDays}`}
+                                className="gsc-pagelink"
+                                title={row.keys[0]}
+                              >
+                                {shortUrl(row.keys[0])}
+                              </Link>
+                              <a
+                                href={row.keys[0]}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="gsc-ext"
+                                aria-label="Open page in new tab"
+                              >
+                                ↗
+                              </a>
+                            </div>
+                          </td>
+                          <td className="adm-num">{num(row.clicks)}</td>
+                          <td className="adm-num">{num(row.impressions)}</td>
+                          <td className="adm-num">{pct(row.ctr)}</td>
+                          <td className="adm-num">{pos(row.position)}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
+            </section>
             <section className="adm-panel">
               <div className="adm-panel-head">
                 <h2>Top queries</h2>
@@ -136,49 +146,6 @@ export default async function SearchConsolePage({ searchParams }: Props) {
               )}
             </section>
 
-            <section className="adm-panel">
-              <div className="adm-panel-head">
-                <h2>Top pages</h2>
-              </div>
-              {data.pages.length === 0 ? (
-                <p className="adm-empty">No data.</p>
-              ) : (
-                <div className="adm-tablewrap">
-                  <table className="adm-table">
-                    <thead>
-                      <tr>
-                        <th>Page</th>
-                        <th className="adm-num">Clicks</th>
-                        <th className="adm-num">Impr.</th>
-                        <th className="adm-num">CTR</th>
-                        <th className="adm-num">Pos.</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {data.pages.map((row: GscRow, i: number) => (
-                        <tr key={i}>
-                          <td>
-                            <a
-                              href={row.keys[0]}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="adm-link"
-                              title={row.keys[0]}
-                            >
-                              {shortUrl(row.keys[0])}
-                            </a>
-                          </td>
-                          <td className="adm-num">{num(row.clicks)}</td>
-                          <td className="adm-num">{num(row.impressions)}</td>
-                          <td className="adm-num">{pct(row.ctr)}</td>
-                          <td className="adm-num">{pos(row.position)}</td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-              )}
-            </section>
           </div>
         </>
       ) : null}

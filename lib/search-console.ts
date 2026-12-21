@@ -59,7 +59,16 @@ export type GscSummary = {
   position: number
 }
 
+export type GscDaily = {
+  date: string
+  clicks: number
+  impressions: number
+  ctr: number
+  position: number
+}
+
 export type GscData = {
+  daily: GscDaily[]
   queries: GscRow[]
   pages: GscRow[]
   summary: GscSummary
@@ -71,7 +80,9 @@ function fmt(d: Date): string {
   return d.toISOString().slice(0, 10)
 }
 
-export async function fetchSearchConsoleData(days = 28): Promise<GscData> {
+type QueryBody = Record<string, unknown>
+
+async function gscClient(days: number) {
   const siteUrl = process.env.GOOGLE_SEARCH_CONSOLE_SITE_URL
   if (!siteUrl) throw new Error('GOOGLE_SEARCH_CONSOLE_SITE_URL not set')
 
@@ -82,51 +93,87 @@ export async function fetchSearchConsoleData(days = 28): Promise<GscData> {
   startDate.setDate(startDate.getDate() - days)
 
   const base = `https://searchconsole.googleapis.com/webmasters/v3/sites/${encodeURIComponent(siteUrl)}/searchAnalytics/query`
-  const headers = {
-    Authorization: `Bearer ${token}`,
-    'Content-Type': 'application/json',
-  }
   const dateRange = { startDate: fmt(startDate), endDate: fmt(endDate) }
 
-  const [qRes, pRes, totRes] = await Promise.all([
-    fetch(base, {
+  async function query(body: QueryBody): Promise<GscRow[]> {
+    const res = await fetch(base, {
       method: 'POST',
-      headers,
-      body: JSON.stringify({ ...dateRange, dimensions: ['query'], rowLimit: 25 }),
-    }),
-    fetch(base, {
-      method: 'POST',
-      headers,
-      body: JSON.stringify({ ...dateRange, dimensions: ['page'], rowLimit: 25 }),
-    }),
-    fetch(base, {
-      method: 'POST',
-      headers,
-      body: JSON.stringify({ ...dateRange, rowLimit: 1 }),
-    }),
-  ])
+      headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ ...dateRange, ...body }),
+    })
+    if (!res.ok) throw new Error(`GSC query error: ${await res.text()}`)
+    const data = (await res.json()) as { rows?: GscRow[] }
+    return data.rows ?? []
+  }
 
-  const [qData, pData, totData] = await Promise.all([
-    qRes.json() as Promise<{ rows?: GscRow[] }>,
-    pRes.json() as Promise<{ rows?: GscRow[] }>,
-    totRes.json() as Promise<{ rows?: GscRow[] }>,
-  ])
+  return { query, ...dateRange }
+}
 
-  const totRow = totData.rows?.[0]
-  const summary: GscSummary = totRow
-    ? {
-        clicks: totRow.clicks,
-        impressions: totRow.impressions,
-        ctr: totRow.ctr,
-        position: totRow.position,
-      }
+function pageFilter(page: string) {
+  return {
+    dimensionFilterGroups: [
+      { filters: [{ dimension: 'page', operator: 'equals', expression: page }] },
+    ],
+  }
+}
+
+function toSummary(row?: GscRow): GscSummary {
+  return row
+    ? { clicks: row.clicks, impressions: row.impressions, ctr: row.ctr, position: row.position }
     : { clicks: 0, impressions: 0, ctr: 0, position: 0 }
+}
+
+function toDaily(rows: GscRow[]): GscDaily[] {
+  return rows
+    .map(r => ({ date: r.keys[0], clicks: r.clicks, impressions: r.impressions, ctr: r.ctr, position: r.position }))
+    .sort((a, b) => a.date.localeCompare(b.date))
+}
+
+export async function fetchSearchConsoleData(days = 28): Promise<GscData> {
+  const { query, startDate, endDate } = await gscClient(days)
+
+  const [queries, pages, totals, daily] = await Promise.all([
+    query({ dimensions: ['query'], rowLimit: 25 }),
+    query({ dimensions: ['page'], rowLimit: 50 }),
+    query({ rowLimit: 1 }),
+    query({ dimensions: ['date'], rowLimit: 500 }),
+  ])
 
   return {
-    queries: qData.rows ?? [],
-    pages: pData.rows ?? [],
-    summary,
-    startDate: fmt(startDate),
-    endDate: fmt(endDate),
+    daily: toDaily(daily),
+    queries,
+    pages,
+    summary: toSummary(totals[0]),
+    startDate,
+    endDate,
+  }
+}
+
+export type GscPageDetail = {
+  page: string
+  daily: GscDaily[]
+  queries: GscRow[]
+  summary: GscSummary
+  startDate: string
+  endDate: string
+}
+
+export async function fetchPageQueries(page: string, days = 28): Promise<GscPageDetail> {
+  const { query, startDate, endDate } = await gscClient(days)
+  const filter = pageFilter(page)
+
+  const [queries, totals, daily] = await Promise.all([
+    query({ ...filter, dimensions: ['query'], rowLimit: 1000 }),
+    query({ ...filter, rowLimit: 1 }),
+    query({ ...filter, dimensions: ['date'], rowLimit: 500 }),
+  ])
+
+  return {
+    page,
+    daily: toDaily(daily),
+    queries,
+    summary: toSummary(totals[0]),
+    startDate,
+    endDate,
   }
 }
