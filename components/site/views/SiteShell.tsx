@@ -1,4 +1,4 @@
-import Script from 'next/script'
+import CookieConsent from '@/components/site/CookieConsent'
 import Nav from '@/components/site/Nav'
 import Footer from '@/components/site/Footer'
 import Reveal from '@/components/site/Reveal'
@@ -6,7 +6,7 @@ import JsonLd from '@/components/JsonLd'
 import { fraunces, interTight } from '@/lib/fonts'
 import { PATH_PAIRS, getContent, pathFor, type Locale } from '@/lib/content'
 import { demoPath } from '@/lib/content/demo'
-import { SITE_URL, SITE_NAME, CONTACT_EMAIL, GA_MEASUREMENT_ID, absoluteUrl } from '@/lib/seo'
+import { SITE_URL, SITE_NAME, CONTACT_EMAIL, GA_MEASUREMENT_ID, OWNER, absoluteUrl } from '@/lib/seo'
 import '@/app/site.css'
 import '@/app/prose.css'
 
@@ -23,6 +23,8 @@ export default function SiteShell({ locale, children }: { locale: Locale; childr
     logo: absoluteUrl('/icon'),
     image: absoluteUrl('/opengraph-image'),
     email: CONTACT_EMAIL,
+    telephone: '+358505700752',
+    legalName: OWNER.name,
     description: c.meta.homeDescription,
     areaServed: { '@type': 'Country', name: 'Spain' },
     serviceType: 'Website design and development',
@@ -57,17 +59,7 @@ export default function SiteShell({ locale, children }: { locale: Locale; childr
       <main id="main">{children}</main>
       <Footer c={c} />
       <Reveal />
-      {GA_MEASUREMENT_ID ? (
-        <>
-          <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`} strategy="afterInteractive" />
-          <Script id="ga4-init" strategy="afterInteractive">
-            {`window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', '${GA_MEASUREMENT_ID}');`}
-          </Script>
-        </>
-      ) : null}
+      {GA_MEASUREMENT_ID ? <CookieConsent locale={locale} gaId={GA_MEASUREMENT_ID} /> : null}
     </div>
   )
 }

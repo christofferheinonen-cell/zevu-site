@@ -16,10 +16,21 @@ export const LOCALE = 'en_GB'
 export const CONTACT_EMAIL = 'hey@zevu.cc'
 
 /**
- * WhatsApp number in international format without "+" or spaces
- * (e.g. 34600111222). Leave unset and the WhatsApp buttons are hidden.
+ * WhatsApp number in international format without "+" or spaces, used for
+ * wa.me click-to-chat links. NEXT_PUBLIC_WHATSAPP overrides the default.
  */
-export const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP ?? ''
+export const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP || '358505700752'
+/** The same number formatted for display. */
+export const PHONE_DISPLAY = '+358 50 570 0752'
+
+/** The legal entity behind Zevu (shown in the legal notice, privacy policy and footers). */
+export const OWNER = {
+  name: 'Chris Group TMI',
+  form: 'toiminimi',
+  businessId: '3339449-9',
+  address: 'Valkonauhantie 4, 02700 Kauniainen, Finland',
+  addressEs: 'Valkonauhantie 4, 02700 Kauniainen, Finlandia',
+}
 
 /** Google Analytics 4 measurement ID (overridable via NEXT_PUBLIC_GA_ID). */
 export const GA_MEASUREMENT_ID =

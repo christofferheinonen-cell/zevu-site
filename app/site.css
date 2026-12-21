@@ -868,3 +868,53 @@ body:has(.zv)::before { display: none; }
   .zv-demobar { transition: none; }
 }
 .zv-demo-points--light li::before { color: var(--cream); }
+
+/* ---------- Legal pages ---------- */
+.zv-legal { padding-top: 64px; padding-bottom: 120px; }
+.zv-legal .zv-prose { max-width: 46rem; font-size: 17.5px; }
+.zv-legal .zv-prose > p:first-child { font-size: 1.1em; }
+.zv-legal .zv-prose code { font-size: 0.9em; background: var(--paper-2); padding: 1px 6px; border-radius: 4px; }
+.zv-table { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.zv-table table { min-width: 560px; }
+.zv-todo { background: var(--saffron); color: var(--ink); padding: 1px 6px; border-radius: 3px; font-size: 0.85em; font-weight: 600; }
+.zv-inline-btn { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-decoration-color: var(--tomato); text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+.zv-inline-btn:hover { color: var(--tomato); }
+
+/* ---------- Footer legal links ---------- */
+.zv-foot-legal { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.zv-foot-legal a, .zv-cookie-settings { color: rgba(251, 248, 242, 0.75); transition: color 0.3s; }
+.zv-foot-legal a:hover, .zv-cookie-settings:hover { color: var(--saffron); }
+.zv-cookie-settings { font: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+.zv-demo-foot-links { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.zv-demo-foot .zv-cookie-settings { color: inherit; }
+.zv-demo-foot .zv-cookie-settings:hover { color: var(--tomato); }
+
+/* ---------- Form privacy ---------- */
+.zv-form-legal { margin: 4px 0 18px; }
+.zv-form-legal p { font-size: 12.5px; line-height: 1.5; color: var(--ink-2); }
+.zv-form-legal p b { font-weight: 600; color: var(--ink); }
+.zv-form-legal a { text-decoration: underline; text-underline-offset: 2px; }
+.zv-form-legal a:hover { color: var(--tomato); }
+.zv-check { display: flex; align-items: flex-start; gap: 10px; margin-top: 14px; font-size: 14.5px; cursor: pointer; }
+.zv-check input { flex: none; width: 18px; height: 18px; margin-top: 2px; accent-color: var(--ink); cursor: pointer; }
+.zv-check input:focus-visible { outline: 2px solid var(--tomato); outline-offset: 2px; }
+
+/* ---------- Cookie banner ---------- */
+.zv-consent { position: fixed; left: 0; right: 0; bottom: 0; z-index: 80; padding: 0 var(--gutter) 16px; pointer-events: none; }
+.zv-consent-in {
+  pointer-events: auto; max-width: 880px; margin: 0 auto; display: flex; align-items: center; gap: 20px 28px; flex-wrap: wrap;
+  background: var(--ink); color: var(--cream); border-radius: 6px; padding: 18px 22px; box-shadow: 0 24px 60px -24px rgba(26, 22, 18, 0.6);
+}
+.zv-consent-in p { flex: 1 1 380px; font-size: 14px; line-height: 1.5; color: rgba(251, 248, 242, 0.85); }
+.zv-consent-in p b { color: var(--cream); font-weight: 600; }
+.zv-consent-in a { color: var(--cream); text-decoration: underline; text-underline-offset: 3px; }
+.zv-consent-in a:hover { color: var(--saffron); }
+.zv-consent-btns { display: flex; gap: 10px; flex: 0 0 auto; }
+/* Accept and Reject are deliberately identical in size, colour and weight. */
+.zv-consent-btn {
+  min-width: 112px; height: 44px; padding: 0 20px; border-radius: 999px; border: 1px solid var(--cream);
+  background: var(--cream); color: var(--ink); font: inherit; font-size: 14.5px; font-weight: 600; cursor: pointer; transition: background-color 0.3s, color 0.3s;
+}
+.zv-consent-btn:hover { background: var(--saffron); border-color: var(--saffron); }
+.zv-consent-btn:focus-visible { outline: 2px solid var(--saffron); outline-offset: 2px; }
+@media (max-width: 560px) { .zv-consent-btns { width: 100%; } .zv-consent-btn { flex: 1; } }

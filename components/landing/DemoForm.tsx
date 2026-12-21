@@ -1,12 +1,14 @@
 'use client'
 import { useEffect, useState } from 'react'
-import type { SiteContent } from '@/lib/content'
+import type { Locale, SiteContent } from '@/lib/content'
+import { LEGAL_UI } from '@/lib/content/legal'
+import FormPrivacy from '@/components/site/FormPrivacy'
 import type { DemoContent } from '@/lib/content/demo'
 import { Arrow } from '@/components/site/Icons'
 
 type Status = 'idle' | 'sending' | 'done' | 'error'
 
-export default function DemoForm({ f, types, defaultType, headingId = 'demo-form-h' }: { f: DemoContent['form']; types: SiteContent['contact']['types']; defaultType?: string; headingId?: string }) {
+export default function DemoForm({ f, locale, types, defaultType, headingId = 'demo-form-h' }: { f: DemoContent['form']; locale: Locale; types: SiteContent['contact']['types']; defaultType?: string; headingId?: string }) {
   const [status, setStatus] = useState<Status>('idle')
   const [error, setError] = useState('')
   const [type, setType] = useState(types.some(t => t.value === defaultType) ? defaultType! : types[0].value)
@@ -33,6 +35,11 @@ export default function DemoForm({ f, types, defaultType, headingId = 'demo-form
       setStatus('error')
       return
     }
+    if (get('privacy') !== 'yes') {
+      setError(LEGAL_UI[locale].checkbox.error)
+      setStatus('error')
+      return
+    }
     setStatus('sending')
     setError('')
     try {
@@ -49,6 +56,7 @@ export default function DemoForm({ f, types, defaultType, headingId = 'demo-form
           message: [pkg ? `Package: ${pkg}` : '', `Link: ${link}`, get('message')].filter(Boolean).join('\n'),
           website_hp: get('website_hp'),
           demo: true,
+          privacy: true,
         }),
       })
       if (res.status === 429) throw new Error('rate')
@@ -99,6 +107,7 @@ export default function DemoForm({ f, types, defaultType, headingId = 'demo-form
       <p id={`${headingId}-help`} className="zv-demo-help">{f.linkHelp}</p>
       <label className="zv-field"><span>{f.message}</span><textarea name="message" rows={3} placeholder={f.messagePh} /></label>
       <label className="zv-hp" aria-hidden="true">{f.honeypot}<input name="website_hp" tabIndex={-1} autoComplete="off" /></label>
+      <FormPrivacy locale={locale} id={`${headingId}-privacy`} />
       <div className="zv-form-foot">
         <small>{f.foot}</small>
         <button type="submit" className="zv-btn" disabled={status === 'sending'}>

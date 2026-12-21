@@ -48,7 +48,8 @@ export async function POST(req: NextRequest) {
 
   const name = clean(body.name, 200)
   const email = clean(body.email, 200)
-  if (!name || !EMAIL_RE.test(email)) {
+  // Every form has a required privacy-policy checkbox; the form only submits once it is ticked.
+  if (!name || !EMAIL_RE.test(email) || body.privacy !== true) {
     return NextResponse.json({ error: 'invalid_fields' }, { status: 400 })
   }
 

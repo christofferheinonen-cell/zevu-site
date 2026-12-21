@@ -1,12 +1,15 @@
 import Link from 'next/link'
 import Clock from './Clock'
-import { CONTACT_EMAIL, WHATSAPP_NUMBER } from '@/lib/seo'
+import { CookieSettingsButton } from './CookieConsent'
+import { CONTACT_EMAIL, PHONE_DISPLAY, WHATSAPP_NUMBER } from '@/lib/seo'
 import { PATH_PAIRS, pathFor, type SiteContent } from '@/lib/content'
+import { LEGAL_UI, legalPath } from '@/lib/content/legal'
 
 export default function Footer({ c }: { c: SiteContent }) {
   const year = new Date().getFullYear()
   const home = pathFor(c.locale, 'home')
   const anchor = (id: string) => `${home === '/' ? '' : home}/#${id}`
+  const l = LEGAL_UI[c.locale].footer
   return (
     <footer className="zv-foot">
       <div className="zv-wrap">
@@ -39,7 +42,7 @@ export default function Footer({ c }: { c: SiteContent }) {
             <ul>
               <li><a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></li>
               {WHATSAPP_NUMBER ? (
-                <li><a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noreferrer">{c.footer.whatsapp}</a></li>
+                <li><a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noreferrer">{c.footer.whatsapp} {PHONE_DISPLAY}</a></li>
               ) : null}
               <li style={{ marginTop: 14 }}><Clock label={c.footer.localTime} /></li>
             </ul>
@@ -50,6 +53,12 @@ export default function Footer({ c }: { c: SiteContent }) {
       <div className="zv-wrap">
         <div className="zv-foot-base">
           <span>{c.footer.rights(year)}</span>
+          <nav className="zv-foot-legal" aria-label={l.title}>
+            <Link href={legalPath(c.locale, 'legal-notice')}>{l.notice}</Link>
+            <Link href={legalPath(c.locale, 'privacy')}>{l.privacy}</Link>
+            <Link href={legalPath(c.locale, 'cookies')}>{l.cookies}</Link>
+            <CookieSettingsButton label={l.settings} />
+          </nav>
           <span className="zv-foot-lang">
             {c.locale === 'en'
               ? <><span>English</span> · <Link href={PATH_PAIRS[0][1]} hrefLang="es" lang="es">Español</Link></>
