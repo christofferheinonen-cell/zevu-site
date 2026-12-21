@@ -843,7 +843,7 @@ body:has(.zv)::before { display: none; }
 .zv-demobar.is-in .zv-demobar-in { pointer-events: auto; }
 .zv-demobar-in {
   display: flex; align-items: center; gap: 20px; max-width: 760px; width: 100%;
-  padding: 12px 12px 12px 24px; border-radius: 999px; background: var(--ink); color: var(--cream);
+  padding: 12px 12px 12px 32px; border-radius: 999px; background: var(--ink); color: var(--cream);
   box-shadow: 0 24px 48px -20px rgba(26, 22, 18, 0.55);
 }
 .zv-demobar p { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; column-gap: 10px; line-height: 1.35; font-size: 15px; }
@@ -856,7 +856,7 @@ body:has(.zv)::before { display: none; }
 .zv-demobar-short { display: none; }
 @media (max-width: 760px) {
   .zv-demobar { bottom: 10px; padding: 0 10px; }
-  .zv-demobar-in { gap: 8px; padding: 6px 4px 6px 18px; }
+  .zv-demobar-in { gap: 8px; padding: 6px 4px 6px 26px; }
   .zv-demobar p { font-size: 13.5px; }
   .zv-demobar p span { display: none; }
   .zv-demobar .zv-btn { padding-left: 14px; }
