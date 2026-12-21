@@ -18,6 +18,16 @@ import { attractTourists } from './attract-tourists'
 import { onlineBookings } from './online-bookings'
 import { deliveryCommissions } from './delivery-commissions'
 import { instagramBookings } from './instagram-bookings'
+import { badReview } from './bad-review'
+import { barCustomers } from './bar-customers'
+import { coffeeShopCustomers } from './coffee-shop-customers'
+import { chatgptRecommendations } from './chatgpt-recommendations'
+import { restaurantOpening } from './restaurant-opening'
+import { restaurantEvents } from './restaurant-events'
+import { averageSpend } from './average-spend'
+import { competeWithChains } from './compete-with-chains'
+import { giftCards } from './gift-cards'
+import { groupBookings } from './group-bookings'
 
 /** Articles shipped with the code. Each file exports one EN + ES pair. */
 export const SEED_ARTICLES: Article[] = [
@@ -40,4 +50,14 @@ export const SEED_ARTICLES: Article[] = [
   ...onlineBookings,
   ...deliveryCommissions,
   ...instagramBookings,
+  ...badReview,
+  ...barCustomers,
+  ...coffeeShopCustomers,
+  ...chatgptRecommendations,
+  ...restaurantOpening,
+  ...restaurantEvents,
+  ...averageSpend,
+  ...competeWithChains,
+  ...giftCards,
+  ...groupBookings,
 ]
