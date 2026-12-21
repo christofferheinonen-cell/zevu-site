@@ -4,6 +4,10 @@ import { googleMaps } from './google-maps'
 import { digitalMenu } from './digital-menu'
 import { coffeeShopWebsite } from './coffee-shop-website'
 import { barWebsite } from './bar-website'
+import { websiteCost } from './website-cost'
+import { allergenMenu } from './allergen-menu'
+import { directBookings } from './direct-bookings'
+import { hiringWebDesigner } from './hiring-web-designer'
 
 /** Articles shipped with the code. Each file exports one EN + ES pair. */
 export const SEED_ARTICLES: Article[] = [
@@ -12,4 +16,8 @@ export const SEED_ARTICLES: Article[] = [
   ...digitalMenu,
   ...coffeeShopWebsite,
   ...barWebsite,
+  ...websiteCost,
+  ...allergenMenu,
+  ...directBookings,
+  ...hiringWebDesigner,
 ]
