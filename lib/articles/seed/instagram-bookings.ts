@@ -14,8 +14,8 @@ export const instagramBookings: Article[] = [
     metaDescription: 'Why your restaurant Instagram gets likes but not bookings, and how to fix it: the link in bio, booking buttons, practical posts, fast replies, a real website.',
     focusKeyword: 'restaurant Instagram',
     excerpt: 'Likes feel good, but they don’t fill tables. Usually the problem isn’t your photos: it’s what happens between “that looks great” and an actual booking.',
-    publishAt: '2027-01-15T09:20:00.000Z',
-    updatedAt: '2027-01-15T09:20:00.000Z',
+    publishAt: '2026-12-21T11:51:00.000Z',
+    updatedAt: '2026-12-21T11:54:00.000Z',
     body: `
 <p><strong>Short answer:</strong> a restaurant Instagram with followers but no bookings is usually missing the step between interest and action. Make booking one tap from your profile, post practical information as well as pretty pictures, answer messages fast, and send people to a website where they can see the menu and book. Instagram creates the wish; something else has to take the booking.</p>
 
@@ -70,8 +70,8 @@ export const instagramBookings: Article[] = [
     metaDescription: 'Por qué el Instagram de tu restaurante tiene “me gusta” pero no reservas, y cómo arreglarlo: enlace en la bio, botón de reservar, publicaciones útiles, una web.',
     focusKeyword: 'Instagram de tu restaurante',
     excerpt: 'Los “me gusta” alegran, pero no llenan mesas. Normalmente el problema no son tus fotos, sino lo que pasa entre “qué buena pinta” y una reserva de verdad.',
-    publishAt: '2027-01-15T09:25:00.000Z',
-    updatedAt: '2027-01-15T09:25:00.000Z',
+    publishAt: '2026-12-21T11:57:00.000Z',
+    updatedAt: '2026-12-21T12:00:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> cuando el Instagram de tu restaurante tiene seguidores pero no reservas, suele faltar el paso entre el interés y la acción. Haz que reservar sea un toque desde tu perfil, publica información práctica además de fotos bonitas, contesta rápido los mensajes y lleva a la gente a una web donde vea la carta y reserve. Instagram crea las ganas; otra cosa tiene que recoger la reserva.</p>
 

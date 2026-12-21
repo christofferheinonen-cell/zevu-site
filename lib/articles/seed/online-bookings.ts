@@ -14,8 +14,8 @@ export const onlineBookings: Article[] = [
     metaDescription: 'How to get more online bookings for your restaurant: put the button everywhere guests look, cut the steps, confirm instantly and handle groups properly.',
     focusKeyword: 'more online bookings',
     excerpt: 'Many guests who want to book give up halfway: the button is hidden, the form is long, or nobody answers. Here’s how to remove the friction and turn interest into reservations.',
-    publishAt: '2027-01-12T09:20:00.000Z',
-    updatedAt: '2027-01-12T09:20:00.000Z',
+    publishAt: '2026-12-21T12:51:00.000Z',
+    updatedAt: '2026-12-21T12:54:00.000Z',
     body: `
 <p><strong>Short answer:</strong> to get more online bookings, put a booking button everywhere guests look for you, make booking take under a minute on a phone, confirm instantly, and give groups their own simple enquiry route. Most restaurants don’t lack interest. They lose guests to friction.</p>
 
@@ -74,8 +74,8 @@ export const onlineBookings: Article[] = [
     metaDescription: 'Cómo conseguir más reservas online en tu restaurante: el botón donde el cliente mira, menos pasos, confirmación al momento y una vía propia para grupos.',
     focusKeyword: 'más reservas online',
     excerpt: 'Muchos clientes que quieren reservar se rinden a medias: el botón está escondido, el formulario es largo o nadie contesta. Así quitas esa fricción y conviertes el interés en reservas.',
-    publishAt: '2027-01-12T09:25:00.000Z',
-    updatedAt: '2027-01-12T09:25:00.000Z',
+    publishAt: '2026-12-21T12:57:00.000Z',
+    updatedAt: '2026-12-21T13:00:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> para conseguir más reservas online, pon un botón de reservar en todos los sitios donde te buscan, que reservar lleve menos de un minuto en el móvil, confirma al momento y dale a los grupos una vía de consulta sencilla. A la mayoría de restaurantes no les falta interés. Pierden clientes por la fricción.</p>
 

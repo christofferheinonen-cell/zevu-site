@@ -14,8 +14,8 @@ export const moreCustomers: Article[] = [
     metaDescription: 'How to get more customers to your restaurant, bar or café in Spain: be found, be easy to choose, give a reason to come, bring guests back, stop losing bookings.',
     focusKeyword: 'get more customers',
     excerpt: 'More customers rarely comes from one big idea. It comes from five levers, and most places are weak on at least two. Here’s how to find yours and what to do about it.',
-    publishAt: '2027-01-08T09:10:00.000Z',
-    updatedAt: '2027-01-08T09:10:00.000Z',
+    publishAt: '2026-12-21T12:15:00.000Z',
+    updatedAt: '2026-12-21T12:18:00.000Z',
     body: `
 <p><strong>Short answer:</strong> to get more customers to a restaurant, bar or café, work on five levers in order: be found, be easy to choose, give people a reason to come, bring them back, and stop losing the bookings you already have. Most places are strong on one or two and quietly weak on the rest. Fixing the weakest lever usually brings the quickest gain.</p>
 
@@ -69,8 +69,8 @@ export const moreCustomers: Article[] = [
     metaDescription: 'Cómo conseguir más clientes para tu restaurante, bar o cafetería: que te encuentren, que sea fácil elegirte, darles un motivo, que vuelvan y no perder reservas.',
     focusKeyword: 'conseguir más clientes',
     excerpt: 'Conseguir más clientes casi nunca sale de una gran idea. Sale de cinco palancas, y la mayoría de locales flojea en al menos dos. Así encuentras las tuyas y qué hacer con ellas.',
-    publishAt: '2027-01-08T09:15:00.000Z',
-    updatedAt: '2027-01-08T09:15:00.000Z',
+    publishAt: '2026-12-21T12:21:00.000Z',
+    updatedAt: '2026-12-21T12:24:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> para conseguir más clientes en un restaurante, bar o cafetería, trabaja cinco palancas en orden: que te encuentren, que sea fácil elegirte, darles un motivo para venir, que vuelvan, y no perder las reservas que ya tienes. Casi todos los locales son fuertes en una o dos y flojos, sin darse cuenta, en el resto. Arreglar la palanca más débil suele dar el resultado más rápido.</p>
 

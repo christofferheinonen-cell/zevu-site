@@ -14,8 +14,8 @@ export const notOnGoogleMaps: Article[] = [
     metaDescription: 'Restaurant not showing on Google Maps, or showing below places further away? The common causes, how to check each one, and what to fix first.',
     focusKeyword: 'restaurant not showing on Google Maps',
     excerpt: 'Guests search for a place to eat on your street, and you don’t appear. Usually it’s one of a handful of fixable causes. Here’s how to find yours.',
-    publishAt: '2026-12-29T09:10:00.000Z',
-    updatedAt: '2026-12-29T09:10:00.000Z',
+    publishAt: '2026-12-21T12:39:00.000Z',
+    updatedAt: '2026-12-21T12:42:00.000Z',
     body: `
 <p><strong>Short answer:</strong> a restaurant not showing on Google Maps is usually caused by one of five things: the listing isn’t verified, it’s in the wrong category, there’s a duplicate or a suspended profile, the details don’t match your website, or the listing simply looks less active than the competition. Work through them in that order.</p>
 
@@ -70,8 +70,8 @@ export const notOnGoogleMaps: Article[] = [
     metaDescription: '¿Tu restaurante no aparece en Google Maps, o sale por debajo de locales más lejanos? Las causas habituales, cómo comprobar cada una y qué arreglar primero.',
     focusKeyword: 'restaurante no aparece en Google Maps',
     excerpt: 'Alguien busca dónde comer en tu calle y tú no sales. Casi siempre es una de unas pocas causas con solución. Así encuentras la tuya.',
-    publishAt: '2026-12-29T09:15:00.000Z',
-    updatedAt: '2026-12-29T09:15:00.000Z',
+    publishAt: '2026-12-21T12:45:00.000Z',
+    updatedAt: '2026-12-21T12:48:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> cuando un restaurante no aparece en Google Maps, casi siempre es por una de cinco cosas: la ficha no está verificada, tiene la categoría equivocada, hay una ficha duplicada o suspendida, los datos no coinciden con tu web, o la ficha parece menos activa que la competencia. Revísalas en ese orden.</p>
 

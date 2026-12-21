@@ -14,8 +14,8 @@ export const googleReviews: Article[] = [
     metaDescription: 'How to get more Google reviews for your restaurant, bar or café without breaking Google’s rules: when to ask, how to make it easy, and how to reply.',
     focusKeyword: 'more Google reviews',
     excerpt: 'Most happy guests would leave a review. They just aren’t asked at the right moment, or it takes too many taps. Here’s how to fix both, within Google’s rules.',
-    publishAt: '2026-12-29T09:20:00.000Z',
-    updatedAt: '2026-12-29T09:20:00.000Z',
+    publishAt: '2026-12-21T11:39:00.000Z',
+    updatedAt: '2026-12-21T11:42:00.000Z',
     body: `
 <p><strong>Short answer:</strong> to get more Google reviews, ask every happy guest at the right moment, make it a one-tap link or QR code, and reply to every review you get. Don’t offer anything in exchange and don’t ask only the guests you think will be positive: both break Google’s rules and can get reviews removed.</p>
 
@@ -76,8 +76,8 @@ export const googleReviews: Article[] = [
     metaDescription: 'Cómo conseguir más reseñas en Google para tu restaurante, bar o cafetería sin saltarte las normas: cuándo pedirlas, cómo ponerlo fácil y cómo responder.',
     focusKeyword: 'más reseñas en Google',
     excerpt: 'La mayoría de clientes contentos dejaría una reseña. Solo que nadie se lo pide en el momento justo, o hacen falta demasiados pasos. Así se arreglan las dos cosas, dentro de las normas de Google.',
-    publishAt: '2026-12-29T09:25:00.000Z',
-    updatedAt: '2026-12-29T09:25:00.000Z',
+    publishAt: '2026-12-21T11:45:00.000Z',
+    updatedAt: '2026-12-21T11:48:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> para conseguir más reseñas en Google, pídeselas a cada cliente contento en el momento adecuado, ponlo fácil con un enlace directo o un QR, y responde a todas. No ofrezcas nada a cambio ni se lo pidas solo a quien crees que hablará bien: las dos cosas incumplen las normas de Google y pueden hacer que eliminen reseñas.</p>
 

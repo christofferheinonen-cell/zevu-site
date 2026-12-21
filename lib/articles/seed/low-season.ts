@@ -14,8 +14,8 @@ export const lowSeason: Article[] = [
     metaDescription: 'Restaurant low season in Spain: how to win over locals and residents, keep regulars coming back and make sure people can find you while the tourists are away.',
     focusKeyword: 'restaurant low season',
     excerpt: 'When the tourists go home, the places that stay full are the ones locals already think of first. Here’s how to get on that list, starting this winter.',
-    publishAt: '2026-12-22T09:10:00.000Z',
-    updatedAt: '2026-12-22T09:10:00.000Z',
+    publishAt: '2026-12-21T12:03:00.000Z',
+    updatedAt: '2026-12-21T12:06:00.000Z',
     body: `
 <p><strong>Short answer:</strong> the restaurant low season is won with locals, residents and regulars, not with tourists. Give them a reason to come on an ordinary Tuesday, make sure they can find you and book in seconds, and tell them clearly when you are open. Most quiet winters come from people forgetting you exist, not from people disliking you.</p>
 
@@ -69,8 +69,8 @@ export const lowSeason: Article[] = [
     metaDescription: 'Ideas para llenar un restaurante en temporada baja: atraer a vecinos y residentes, que vuelvan los habituales y que te encuentren mientras no hay turistas.',
     focusKeyword: 'restaurante en temporada baja',
     excerpt: 'Cuando se van los turistas, los locales que siguen llenos son los que la gente de la zona tiene en mente. Así puedes entrar en esa lista, empezando este invierno.',
-    publishAt: '2026-12-22T09:15:00.000Z',
-    updatedAt: '2026-12-22T09:15:00.000Z',
+    publishAt: '2026-12-21T12:09:00.000Z',
+    updatedAt: '2026-12-21T12:12:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> un restaurante en temporada baja se llena con vecinos, residentes y habituales, no con turistas. Dales un motivo para venir un martes cualquiera, haz que te encuentren y reserven en segundos, y diles con claridad cuándo abres. La mayoría de inviernos flojos vienen de que la gente se olvida de ti, no de que no le gustes.</p>
 
