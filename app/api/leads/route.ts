@@ -8,6 +8,8 @@ const EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/
 const clean = (v: unknown, max: number) => String(v ?? '').replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '').trim().slice(0, max)
 
 function notifyEmail(lead: Omit<Lead, 'id' | 'createdAt'>) {
+  // Requests from the /demo landing page promise a demo within 24 hours, so flag them.
+  const demo = /^\/(es\/)?demo\b/.test(lead.source)
   const rows: [string, string][] = [
     ['Name', lead.name],
     ['Email', lead.email],
@@ -22,8 +24,8 @@ function notifyEmail(lead: Omit<Lead, 'id' | 'createdAt'>) {
     .join('')
   const message = lead.message ? `<p style="margin:18px 0 0;padding:14px 16px;background:#f2ece1;border-radius:6px;white-space:pre-wrap;line-height:1.55">${escapeHtml(lead.message)}</p>` : ''
   return {
-    subject: `New enquiry: ${lead.company || lead.name}${lead.industry ? ` (${lead.industry})` : ''}`,
-    html: emailLayout('New enquiry', `<table style="border-collapse:collapse">${table}</table>${message}<p style="margin:22px 0 0;font-size:13px;color:#6b6156">Reply to this email to answer them directly.</p>`),
+    subject: `${demo ? 'Demo request (24h)' : 'New enquiry'}: ${lead.company || lead.name}${lead.industry ? ` (${lead.industry})` : ''}`,
+    html: emailLayout(demo ? 'Demo request: due within 24 hours' : 'New enquiry', `<table style="border-collapse:collapse">${table}</table>${message}<p style="margin:22px 0 0;font-size:13px;color:#6b6156">Reply to this email to answer them directly.</p>`),
     text: [...rows.filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`), '', lead.message].join('\n'),
   }
 }

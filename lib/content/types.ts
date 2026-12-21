@@ -47,7 +47,7 @@ export interface SiteContent {
   workSection: { eyebrow: string; title: [string, string]; lede: string; conceptLabel: string; frameAria: (name: string, kind: string) => string }
   concepts: Concept[]
   menu: {
-    eyebrow: string; title: [string, string]; note: string; chef: [string, string]; order: string
+    eyebrow: string; title: [string, string]; note: string; vat: string; chef: [string, string]; order: string
     items: { name: string; price: string; sub: string; featured?: boolean; lines: string[] }[]
     care: { name: string; price: string; body: string }
   }
