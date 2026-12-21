@@ -15,6 +15,8 @@ export interface DemoContent {
   guarantee: string
   /** "{price}" is replaced with the cheapest package price. */
   from: string
+  /** Floating bar on blog pages. */
+  bar: { text: string; sub: string; cta: string; close: string }
   form: {
     title: string
     kind: string
@@ -56,6 +58,7 @@ const en: DemoContent = {
   guaranteeTitle: 'The deal',
   guarantee: 'You pay nothing to see your demo. If you don’t like it, you don’t pay, and we delete it.',
   from: 'If you go ahead, packages start at {price}.',
+  bar: { text: 'See your new website in 24 hours.', sub: 'Free demo. Don’t like it? Don’t pay.', cta: 'Get my free demo', close: 'Close' },
   form: {
     title: 'Get my free demo',
     kind: 'What kind of place?',
@@ -98,6 +101,7 @@ const es: DemoContent = {
   guaranteeTitle: 'El trato',
   guarantee: 'Ver tu demo no cuesta nada. Si no te gusta, no pagas y la borramos.',
   from: 'Si seguimos adelante, los paquetes empiezan en {price}.',
+  bar: { text: 'Ve tu nueva web en 24 horas.', sub: 'Demo gratis. ¿No te gusta? No pagas.', cta: 'Quiero mi demo', close: 'Cerrar' },
   form: {
     title: 'Quiero mi demo gratis',
     kind: '¿Qué tipo de local?',

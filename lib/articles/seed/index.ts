@@ -13,6 +13,11 @@ import { emptyWeekdays } from './empty-weekdays'
 import { notOnGoogleMaps } from './not-on-google-maps'
 import { googleReviews } from './google-reviews'
 import { noShows } from './no-shows'
+import { moreCustomers } from './more-customers'
+import { attractTourists } from './attract-tourists'
+import { onlineBookings } from './online-bookings'
+import { deliveryCommissions } from './delivery-commissions'
+import { instagramBookings } from './instagram-bookings'
 
 /** Articles shipped with the code. Each file exports one EN + ES pair. */
 export const SEED_ARTICLES: Article[] = [
@@ -30,4 +35,9 @@ export const SEED_ARTICLES: Article[] = [
   ...notOnGoogleMaps,
   ...googleReviews,
   ...noShows,
+  ...moreCustomers,
+  ...attractTourists,
+  ...onlineBookings,
+  ...deliveryCommissions,
+  ...instagramBookings,
 ]

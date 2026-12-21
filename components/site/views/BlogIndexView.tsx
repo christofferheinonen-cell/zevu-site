@@ -1,4 +1,6 @@
 import Link from 'next/link'
+import DemoBar from '@/components/site/DemoBar'
+import { DEMO, demoPath } from '@/lib/content/demo'
 import Lines from '@/components/site/Lines'
 import ArticleCover from '@/components/site/ArticleCover'
 import JsonLd from '@/components/JsonLd'
@@ -104,6 +106,7 @@ export default async function BlogIndexView({ locale, sector }: { locale: Locale
         </div>
       </section>
       <div style={{ height: 'clamp(96px, 12vw, 160px)' }} />
+      <DemoBar t={DEMO[locale].bar} href={demoPath(locale)} />
     </>
   )
 }
