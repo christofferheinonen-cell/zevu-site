@@ -2,7 +2,6 @@ import Link from 'next/link'
 import { CONTACT_EMAIL, GA_MEASUREMENT_ID, OWNER, PHONE_DISPLAY, WHATSAPP_NUMBER } from '@/lib/seo'
 import { CONSENT_KEY, CONSENT_MONTHS, legalPath } from '@/lib/content/legal'
 import { CookieSettingsButton } from '@/components/site/CookieConsent'
-import { Todo } from './Todo'
 
 const Mail = () => <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
 const Wa = () => <a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noreferrer">{PHONE_DISPLAY}</a>
@@ -49,7 +48,7 @@ export function LegalNoticeEs() {
       <p>El tratamiento de datos personales se explica en la <Link href={legalPath('es', 'privacy')}>política de privacidad</Link>, y el uso de cookies en la <Link href={legalPath('es', 'cookies')}>política de cookies</Link>.</p>
 
       <h2>7. Legislación aplicable y jurisdicción</h2>
-      <p>Este sitio web y el presente aviso legal se rigen por la legislación finlandesa. Las controversias se someterán a los juzgados y tribunales competentes de Finlandia. Si eres consumidor, lo anterior no te priva de la protección que te otorgan las normas imperativas del país en el que resides ni de tu derecho a acudir a sus tribunales. <Todo>Confirma con tu asesor la elección de la ley y los tribunales finlandeses.</Todo></p>
+      <p>Este sitio web y el presente aviso legal se rigen por la legislación finlandesa. Las controversias se someterán a los juzgados y tribunales competentes de Finlandia. Si eres consumidor, lo anterior no te priva de la protección que te otorgan las normas imperativas del país en el que resides ni de tu derecho a acudir a sus tribunales.</p>
     </>
   )
 }
@@ -108,22 +107,22 @@ export function PrivacyEs() {
       <p>Trabajamos con los siguientes proveedores, que tratan los datos por cuenta nuestra como encargados del tratamiento, siguiendo nuestras instrucciones y en virtud de un contrato de encargo del tratamiento (art. 28 RGPD):</p>
       <ul>
         <li><strong>Vercel Inc.</strong> (EE. UU.): alojamiento web y distribución de contenidos. Trata los datos técnicos de cada visita y los datos de los formularios que pasan por el sitio.</li>
-        <li><strong>Upstash, Inc.</strong> (EE. UU.): base de datos donde se guardan los formularios recibidos y los resúmenes temporales de direcciones IP. <Todo>Comprueba la región de tu base de datos de Upstash (panel de Vercel, Storage). Si está en la UE, indícalo aquí.</Todo></li>
+        <li><strong>Upstash, Inc.</strong> (EE. UU.): base de datos donde se guardan los formularios recibidos y los resúmenes temporales de direcciones IP. La base de datos está alojada en la Unión Europea.</li>
         <li><strong>Resend</strong> (EE. UU.): nos envía por correo electrónico el aviso de cada formulario, con su contenido.</li>
         <li><strong>Google Ireland Limited</strong> y <strong>Google LLC</strong> (EE. UU.): Google Analytics, solo si aceptas las cookies de análisis.</li>
-        <li><Todo>Proveedor de correo de hey@zevu.cc y del buzón que recibe los avisos de los formularios (nombre, país y garantía para transferencias).</Todo></li>
-        <li><Todo>Gestoría y/o programa de facturación que trate datos de clientes, si lo hay.</Todo></li>
+        <li><strong>Google (Gmail)</strong>: buzón de correo de hey@zevu.cc y de los avisos de los formularios. Contiene los correos que nos envías y el aviso de cada formulario.</li>
+        <li><strong>Stripe Payments Europe, Limited</strong> (Irlanda) y <strong>Stripe, LLC</strong> (EE. UU.): facturación y cobros a clientes. Para algunas finalidades, como la prevención del fraude y el cumplimiento de sus propias obligaciones legales, Stripe actúa como responsable independiente conforme a <a href="https://stripe.com/es/privacy" target="_blank" rel="noreferrer">su propia política de privacidad</a>.</li>
       </ul>
       <p>Si nos contactas por WhatsApp, tus mensajes se tratan por WhatsApp (Meta) conforme a sus propias condiciones y política de privacidad.</p>
       <p>Podremos comunicar datos a las administraciones públicas, como la administración tributaria, cuando exista una obligación legal.</p>
 
       <h2>5. Transferencias internacionales</h2>
-      <p>Vercel, Upstash, Resend y Google tienen su sede en Estados Unidos, por lo que tus datos pueden transferirse a ese país. Todos ellos están adheridos al Marco de Privacidad de Datos UE-EE. UU. (EU-U.S. Data Privacy Framework), respecto del cual la Comisión Europea ha adoptado una decisión de adecuación (art. 45 RGPD). Sus contratos de encargo incluyen además, como garantía adicional, las cláusulas contractuales tipo aprobadas por la Comisión Europea (art. 46 RGPD). Puedes solicitarnos una copia de estas garantías en <Mail />.</p>
+      <p>Vercel, Upstash, Resend, Google y Stripe tienen su sede en Estados Unidos o pertenecen a grupos con sede en ese país, por lo que tus datos pueden transferirse allí o ser accesibles desde allí, aunque se almacenen en la UE. Todos ellos están adheridos al Marco de Privacidad de Datos UE-EE. UU. (EU-U.S. Data Privacy Framework), respecto del cual la Comisión Europea ha adoptado una decisión de adecuación (art. 45 RGPD). Sus contratos de encargo incluyen además, como garantía adicional, las cláusulas contractuales tipo aprobadas por la Comisión Europea (art. 46 RGPD). Puedes solicitarnos una copia de estas garantías en <Mail />.</p>
 
       <h2>6. Plazos de conservación</h2>
       <ul>
         <li><strong>Consultas y solicitudes de demo que no terminan en contrato:</strong> se suprimen a los 12 meses del último contacto contigo.</li>
-        <li><strong>Webs de demo:</strong> se borran si decides no seguir adelante, tal como prometemos en la página de la demo. <Todo>Indica cuánto tiempo se conserva una demo si el interesado no responde (por ejemplo, 30 días desde el envío del enlace).</Todo></li>
+        <li><strong>Webs de demo:</strong> se borran si decides no seguir adelante, tal como prometemos en la página de la demo, y en todo caso un mes después de enviarte el enlace si no respondes.</li>
         <li><strong>Datos de clientes y contables:</strong> durante la vigencia del contrato y, después, durante los plazos que exige la Ley de Contabilidad finlandesa (kirjanpitolaki 1336/1997, capítulo 2, artículo 10): 10 años para los libros contables y las cuentas anuales, y 6 años para los justificantes, como las facturas, contados desde el final del año en que terminó el ejercicio. El resto de datos de clientes se conserva mientras puedan derivarse responsabilidades del contrato y después se suprime.</li>
         <li><strong>Resúmenes de direcciones IP para limitar envíos:</strong> 10 minutos.</li>
         <li><strong>Registros del alojamiento:</strong> el breve plazo que fija Vercel por motivos de seguridad y funcionamiento.</li>
@@ -184,7 +183,7 @@ export function CookiesEs() {
       <p>También puedes bloquear o eliminar las cookies desde la configuración de tu navegador. Si bloqueas el almacenamiento técnico, es posible que la web no recuerde tus preferencias.</p>
 
       <h2>3. Google Analytics</h2>
-      <p>Google Analytics es un servicio de Google Ireland Limited (Gordon House, Barrow Street, Dublín 4, Irlanda). Los datos pueden transferirse a Google LLC, en Estados Unidos, adherida al Marco de Privacidad de Datos UE-EE. UU. Google Analytics 4 no registra ni almacena direcciones IP. Más información en la <a href="https://policies.google.com/privacy?hl=es" target="_blank" rel="noreferrer">política de privacidad de Google</a> y en <a href="https://policies.google.com/technologies/partner-sites?hl=es" target="_blank" rel="noreferrer">cómo utiliza Google los datos de los sitios que usan sus servicios</a>. <Todo>Comprueba el plazo de conservación de datos configurado en tu propiedad de GA4 (Administrar, Recogida de datos, Conservación de datos) e indícalo aquí.</Todo></p>
+      <p>Google Analytics es un servicio de Google Ireland Limited (Gordon House, Barrow Street, Dublín 4, Irlanda). Los datos pueden transferirse a Google LLC, en Estados Unidos, adherida al Marco de Privacidad de Datos UE-EE. UU. Google Analytics 4 no registra ni almacena direcciones IP. Más información en la <a href="https://policies.google.com/privacy?hl=es" target="_blank" rel="noreferrer">política de privacidad de Google</a> y en <a href="https://policies.google.com/technologies/partner-sites?hl=es" target="_blank" rel="noreferrer">cómo utiliza Google los datos de los sitios que usan sus servicios</a>. Hemos configurado Google Analytics para conservar los datos de las visitas durante 2 meses; transcurrido ese plazo, Google los elimina.</p>
 
       <h2>4. Más información</h2>
       <p>El tratamiento de datos personales en general se explica en la <Link href={legalPath('es', 'privacy')}>política de privacidad</Link>. Dudas: <Mail />.</p>

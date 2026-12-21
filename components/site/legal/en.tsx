@@ -2,7 +2,6 @@ import Link from 'next/link'
 import { CONTACT_EMAIL, GA_MEASUREMENT_ID, OWNER, PHONE_DISPLAY, WHATSAPP_NUMBER } from '@/lib/seo'
 import { CONSENT_KEY, CONSENT_MONTHS, legalPath } from '@/lib/content/legal'
 import { CookieSettingsButton } from '@/components/site/CookieConsent'
-import { Todo } from './Todo'
 
 const Mail = () => <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
 const Wa = () => <a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noreferrer">{PHONE_DISPLAY}</a>
@@ -49,7 +48,7 @@ export function LegalNoticeEn() {
       <p>How we handle personal data is explained in our <Link href={legalPath('en', 'privacy')}>privacy policy</Link>, and the cookies we use in our <Link href={legalPath('en', 'cookies')}>cookie policy</Link>.</p>
 
       <h2>7. Applicable law and jurisdiction</h2>
-      <p>This website and this notice are governed by Finnish law. Disputes are subject to the competent courts of Finland. If you are a consumer, this does not take away the protection of the mandatory rules of the country where you live or your right to go to the courts there. <Todo>Confirm the choice of Finnish law and courts with your adviser.</Todo></p>
+      <p>This website and this notice are governed by Finnish law. Disputes are subject to the competent courts of Finland. If you are a consumer, this does not take away the protection of the mandatory rules of the country where you live or your right to go to the courts there.</p>
     </>
   )
 }
@@ -109,22 +108,22 @@ export function PrivacyEn() {
       <p>We use these service providers. They process data on our behalf, only on our instructions, under a data processing agreement:</p>
       <ul>
         <li><strong>Vercel Inc.</strong> (USA): website hosting and content delivery. Processes the technical data of every visit and the form data passing through the site.</li>
-        <li><strong>Upstash, Inc.</strong> (USA): database where form submissions and the temporary hashed IP addresses are stored. <Todo>Check the region of your Upstash database (Vercel dashboard, Storage). If it is in the EU, say so here.</Todo></li>
+        <li><strong>Upstash, Inc.</strong> (USA): database where form submissions and the temporary hashed IP addresses are stored. The database is hosted in the European Union.</li>
         <li><strong>Resend</strong> (USA): sends us the email notification of each form submission, with its content.</li>
         <li><strong>Google Ireland Limited</strong> and <strong>Google LLC</strong> (USA): Google Analytics, only if you accept analytics cookies.</li>
-        <li><Todo>Email provider for hey@zevu.cc and for the inbox that receives the form notifications (name, country, transfer safeguard).</Todo></li>
-        <li><Todo>Accountant and/or invoicing software used for client data, if any.</Todo></li>
+        <li><strong>Google (Gmail)</strong>: email inbox for hey@zevu.cc and for the form notifications. Holds your emails to us and the notification of each form you send.</li>
+        <li><strong>Stripe Payments Europe, Limited</strong> (Ireland) and <strong>Stripe, LLC</strong> (USA): invoicing and payments for clients. For some purposes, such as fraud prevention and its own legal obligations, Stripe acts as an independent controller under <a href="https://stripe.com/privacy" target="_blank" rel="noreferrer">its own privacy policy</a>.</li>
       </ul>
       <p>If you contact us on WhatsApp, your messages are handled by WhatsApp (Meta) under its own terms and privacy policy.</p>
       <p>We may also disclose data to public authorities, such as the tax administration, when the law requires it.</p>
 
       <h2>5. Transfers outside the EU/EEA</h2>
-      <p>Vercel, Upstash, Resend and Google are based in the United States, so your data may be transferred there. Each of them is certified under the EU-U.S. Data Privacy Framework, which the European Commission has recognised as giving an adequate level of protection (Art. 45 GDPR). Their data processing agreements also include the European Commission’s Standard Contractual Clauses (Art. 46 GDPR) as an additional safeguard. You can ask us for a copy of these safeguards at <Mail />.</p>
+      <p>Vercel, Upstash, Resend, Google and Stripe are companies based in, or belonging to groups based in, the United States, so your data may be transferred there or accessed from there, even where it is stored in the EU. Each of them is certified under the EU-U.S. Data Privacy Framework, which the European Commission has recognised as giving an adequate level of protection (Art. 45 GDPR). Their data processing agreements also include the European Commission’s Standard Contractual Clauses (Art. 46 GDPR) as an additional safeguard. You can ask us for a copy of these safeguards at <Mail />.</p>
 
       <h2>6. How long we keep it</h2>
       <ul>
         <li><strong>Enquiries and demo requests that don’t lead to a contract:</strong> deleted 12 months after our last contact with you.</li>
-        <li><strong>Demo websites:</strong> deleted if you decide not to go ahead, as promised on the demo page. <Todo>Say how long a demo is kept if the visitor never replies (for example 30 days after the link is sent).</Todo></li>
+        <li><strong>Demo websites:</strong> deleted if you decide not to go ahead, as promised on the demo page, and in any case one month after we send you the link if you don’t reply.</li>
         <li><strong>Client and accounting data:</strong> for as long as the contract lasts, then for the periods the Finnish Accounting Act (kirjanpitolaki 1336/1997, chapter 2, section 10) requires: 10 years for the accounting books and financial statements, and 6 years for vouchers such as invoices, counted from the end of the year in which the financial year ended. Other client data is kept for as long as claims can be made under the contract, and then deleted.</li>
         <li><strong>Hashed IP addresses for form rate limiting:</strong> 10 minutes.</li>
         <li><strong>Hosting logs:</strong> for the short period set by Vercel for security and operations.</li>
@@ -185,7 +184,7 @@ export function CookiesEn() {
       <p>You can also block or delete cookies in your browser settings. Blocking strictly necessary storage may stop parts of the site from remembering your choices.</p>
 
       <h2>3. Google Analytics</h2>
-      <p>Google Analytics is provided by Google Ireland Limited (Gordon House, Barrow Street, Dublin 4, Ireland). Data may be transferred to Google LLC in the United States, which is certified under the EU-U.S. Data Privacy Framework. Google Analytics 4 does not log or store IP addresses. For more information see <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer">Google’s privacy policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noreferrer">how Google uses data from sites that use its services</a>. <Todo>Check the data retention period set in your GA4 property (Admin, Data collection, Data retention) and add it here.</Todo></p>
+      <p>Google Analytics is provided by Google Ireland Limited (Gordon House, Barrow Street, Dublin 4, Ireland). Data may be transferred to Google LLC in the United States, which is certified under the EU-U.S. Data Privacy Framework. Google Analytics 4 does not log or store IP addresses. For more information see <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer">Google’s privacy policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noreferrer">how Google uses data from sites that use its services</a>. We have set Google Analytics to keep data about visits for 2 months, after which Google deletes it.</p>
 
       <h2>4. More information</h2>
       <p>How we handle personal data in general is explained in our <Link href={legalPath('en', 'privacy')}>privacy policy</Link>. Questions: <Mail />.</p>

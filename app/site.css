@@ -876,7 +876,6 @@ body:has(.zv)::before { display: none; }
 .zv-legal .zv-prose code { font-size: 0.9em; background: var(--paper-2); padding: 1px 6px; border-radius: 4px; }
 .zv-table { overflow-x: auto; -webkit-overflow-scrolling: touch; }
 .zv-table table { min-width: 560px; }
-.zv-todo { background: var(--saffron); color: var(--ink); padding: 1px 6px; border-radius: 3px; font-size: 0.85em; font-weight: 600; }
 .zv-inline-btn { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-decoration-color: var(--tomato); text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
 .zv-inline-btn:hover { color: var(--tomato); }
 
