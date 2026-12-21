@@ -56,7 +56,7 @@ export const coffeeShopWebsite: Article[] = [
 
 <h2>Keep it small and keep it current</h2>
 <p>A café doesn’t need a large website. One well-made page, or a few, with accurate hours, a great menu and honest details, beats a big site that goes out of date. What matters is that it changes the same day the hours do, or when a new cake arrives.</p>
-<p>We design <a href="/coffee-shops">websites for coffee shops</a> that do exactly this, in English and Spanish. <a href="/contact">Tell us about your café</a> and we’ll suggest what’s worth building, and what isn’t.</p>
+<p>We design <a href="/coffee-shops">websites for coffee shops</a> that do exactly this, in English and Spanish. <a href="/demo">Get a free demo within 24 hours</a> and see how yours could look.</p>
 `,
     faqs: [
       { q: 'Does a small café really need a website?', a: 'A simple one, yes. A single page with accurate hours, your menu and how to find you answers the questions people ask before they visit, and gives Google a reliable source for your details.' },
@@ -117,7 +117,7 @@ export const coffeeShopWebsite: Article[] = [
 
 <h2>Pequeña y siempre al día</h2>
 <p>Una cafetería no necesita una web grande. Una página bien hecha, o unas pocas, con el horario correcto, una gran carta y detalles honestos, funciona mejor que una web enorme que se queda anticuada. Lo importante es que cambie el mismo día que cambia el horario o llega una tarta nueva.</p>
-<p>Diseñamos <a href="/es/cafeterias">webs para cafeterías</a> que hacen exactamente esto, en español y en inglés. <a href="/es/contacto">Cuéntanos cómo es tu cafetería</a> y te diremos qué merece la pena hacer y qué no.</p>
+<p>Diseñamos <a href="/es/cafeterias">webs para cafeterías</a> que hacen exactamente esto, en español y en inglés. <a href="/es/demo">Pide una demo gratis en 24 horas</a> y mira cómo podría quedar la tuya.</p>
 `,
     faqs: [
       { q: '¿Una cafetería pequeña necesita web?', a: 'Una sencilla, sí. Una sola página con el horario correcto, tu carta y cómo encontrarte responde a lo que se pregunta la gente antes de ir, y le da a Google una fuente fiable de tus datos.' },

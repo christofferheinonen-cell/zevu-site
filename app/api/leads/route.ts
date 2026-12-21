@@ -7,7 +7,7 @@ import { clientIp, hashId, sameOrigin } from '@/lib/request'
 const EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/
 const clean = (v: unknown, max: number) => String(v ?? '').replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '').trim().slice(0, max)
 
-function notifyEmail(lead: Omit<Lead, 'id' | 'createdAt'>) {
+function notifyEmail(lead: Omit<Lead, 'id' | 'createdAt'>, demo: boolean) {
   const rows: [string, string][] = [
     ['Name', lead.name],
     ['Email', lead.email],
@@ -22,8 +22,8 @@ function notifyEmail(lead: Omit<Lead, 'id' | 'createdAt'>) {
     .join('')
   const message = lead.message ? `<p style="margin:18px 0 0;padding:14px 16px;background:#f2ece1;border-radius:6px;white-space:pre-wrap;line-height:1.55">${escapeHtml(lead.message)}</p>` : ''
   return {
-    subject: `New enquiry: ${lead.company || lead.name}${lead.industry ? ` (${lead.industry})` : ''}`,
-    html: emailLayout('New enquiry', `<table style="border-collapse:collapse">${table}</table>${message}<p style="margin:22px 0 0;font-size:13px;color:#6b6156">Reply to this email to answer them directly.</p>`),
+    subject: `${demo ? 'Demo request (24h)' : 'New enquiry'}: ${lead.company || lead.name}${lead.industry ? ` (${lead.industry})` : ''}`,
+    html: emailLayout(demo ? 'Demo request: due within 24 hours' : 'New enquiry', `<table style="border-collapse:collapse">${table}</table>${message}<p style="margin:22px 0 0;font-size:13px;color:#6b6156">Reply to this email to answer them directly.</p>`),
     text: [...rows.filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`), '', lead.message].join('\n'),
   }
 }
@@ -52,8 +52,11 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: 'invalid_fields' }, { status: 400 })
   }
 
+  // Demo requests promise a demo within 24 hours, so they are flagged in the
+  // email subject and in the stored source.
+  const demo = body.demo === true
   const lead = {
-    source: clean(body.source, 300),
+    source: `${demo ? 'Demo request · ' : ''}${clean(body.source, 300)}`,
     company: clean(body.company, 200),
     industry: clean(body.industry, 60),
     runsAds: null,
@@ -67,7 +70,7 @@ export async function POST(req: NextRequest) {
 
   // Store and email in parallel. The enquiry counts as received if either works,
   // so a database outage no longer loses enquiries (and vice versa).
-  const mail = notifyEmail(lead)
+  const mail = notifyEmail(lead, demo)
   const to = adminEmail()
   const [stored, emailed] = await Promise.all([
     appendLead(lead).then(

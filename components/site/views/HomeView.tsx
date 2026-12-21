@@ -8,9 +8,10 @@ import Concepts from '@/components/site/Concepts'
 import SetMenus from '@/components/site/SetMenus'
 import Process from '@/components/site/Process'
 import Faq from '@/components/site/Faq'
-import Contact from '@/components/site/Contact'
+import DemoSection from '@/components/site/DemoSection'
 import JsonLd from '@/components/JsonLd'
 import { getContent, pathFor, type Locale } from '@/lib/content'
+import { demoPath } from '@/lib/content/demo'
 
 export default function HomeView({ locale }: { locale: Locale }) {
   const c = getContent(locale)
@@ -44,7 +45,7 @@ export default function HomeView({ locale }: { locale: Locale }) {
               <div data-rv="" style={{ ['--d' as string]: 300 }}>
                 <p className="zv-lede">{c.hero.body}</p>
                 <div className="zv-hero-ctas">
-                  <Button href={pathFor(locale, 'contact')}>{c.hero.primary}</Button>
+                  <Button href={demoPath(locale)}>{c.hero.primary}</Button>
                   <a href="#work" className="zv-link">{c.hero.secondary} ↓</a>
                 </div>
               </div>
@@ -97,7 +98,7 @@ export default function HomeView({ locale }: { locale: Locale }) {
       <SetMenus c={c} />
       <Process c={c} />
       <Faq items={c.faq.items} title={c.faq.title} eyebrow={c.faq.eyebrow} side={c.faq.side} />
-      <Contact c={c} />
+      <DemoSection c={c} />
     </>
   )
 }

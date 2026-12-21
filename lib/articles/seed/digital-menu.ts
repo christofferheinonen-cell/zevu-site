@@ -56,7 +56,7 @@ export const digitalMenu: Article[] = [
 <li>Prepare the English version (or Spanish, if you started in English).</li>
 <li>Publish it as a page on your website and link it everywhere: Google, Instagram and QR codes.</li>
 </ol>
-<p>Every <a href="/restaurants">restaurant website</a> we build includes a digital menu with allergens and both languages built in. <a href="/contact">Tell us about your menu</a> and we’ll show you how it would look.</p>
+<p>Every <a href="/restaurants">restaurant website</a> we build includes a digital menu with allergens and both languages built in. <a href="/demo">Get a free demo within 24 hours</a> and see how yours would look.</p>
 `,
     faqs: [
       { q: 'Is a QR code menu the same as a digital menu?', a: 'Not necessarily. A QR code is just a link. It only gives guests a good experience if it opens a proper menu page that loads quickly and reads well on a phone, rather than a PDF.' },
@@ -117,7 +117,7 @@ export const digitalMenu: Article[] = [
 <li>Prepara la versión en inglés.</li>
 <li>Publícala como página en tu web y enlázala en todas partes: Google, Instagram y los códigos QR.</li>
 </ol>
-<p>Todas las <a href="/es/restaurantes">webs para restaurantes</a> que hacemos incluyen una carta digital con alérgenos y los dos idiomas. <a href="/es/contacto">Cuéntanos cómo es tu carta</a> y te enseñamos cómo quedaría.</p>
+<p>Todas las <a href="/es/restaurantes">webs para restaurantes</a> que hacemos incluyen una carta digital con alérgenos y los dos idiomas. <a href="/es/demo">Pide una demo gratis en 24 horas</a> y mira cómo quedaría la tuya.</p>
 `,
     faqs: [
       { q: '¿Una carta con código QR es lo mismo que una carta digital?', a: 'No necesariamente. El QR es solo un enlace. Solo ofrece una buena experiencia si abre una página de carta que cargue rápido y se lea bien en el móvil, en lugar de un PDF.' },

@@ -1,4 +1,5 @@
-import { pathFor, type SiteContent } from '@/lib/content'
+import type { SiteContent } from '@/lib/content'
+import { demoPath } from '@/lib/content/demo'
 import Lines from './Lines'
 import Button from './Button'
 
@@ -21,11 +22,11 @@ export default function SetMenus({ c }: { c: SiteContent }) {
               <div className="zv-dish-top">
                 <span className="zv-dish-name">{item.name}</span>
                 <span className="zv-dish-dots" aria-hidden="true" />
-                <span className="zv-dish-price">{item.price}</span>
+                <span className="zv-dish-price">{item.price}<small className="zv-vat">{MENU.vat}</small></span>
               </div>
               <div className="zv-dish-sub">{item.sub}</div>
               <ul>{item.lines.map(l => <li key={l}>{l}</li>)}</ul>
-              <Button href={`${pathFor(c.locale, 'contact')}?package=${encodeURIComponent(item.name)}`} variant={item.featured ? 'light' : undefined} size="sm">
+              <Button href={`${demoPath(c.locale)}?package=${encodeURIComponent(item.name)}`} variant={item.featured ? 'light' : undefined} size="sm">
                 {MENU.order}
               </Button>
             </div>
@@ -34,7 +35,7 @@ export default function SetMenus({ c }: { c: SiteContent }) {
         <div className="zv-care" data-rv="">
           <b>{MENU.care.name}</b>
           <p>{MENU.care.body}</p>
-          <span>{MENU.care.price}</span>
+          <span>{MENU.care.price}<small className="zv-vat">{MENU.vat}</small></span>
         </div>
       </div>
     </section>

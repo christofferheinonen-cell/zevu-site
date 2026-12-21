@@ -1,4 +1,6 @@
 import Link from 'next/link'
+import DemoBar from '@/components/site/DemoBar'
+import { DEMO, demoPath } from '@/lib/content/demo'
 import Button from '@/components/site/Button'
 import Faq from '@/components/site/Faq'
 import Lines from '@/components/site/Lines'
@@ -103,7 +105,7 @@ export default async function ArticleView({ locale, a }: { locale: Locale; a: Ar
               <p className="zv-h2">{c.blog.ctaTitle[0]} <em>{c.blog.ctaTitle[1]}</em></p>
               <p>{c.blog.ctaBody}</p>
             </div>
-            <Button href={pathFor(locale, 'contact')} variant="light">{c.blog.cta}</Button>
+            <Button href={demoPath(locale)} variant="light">{c.blog.cta}</Button>
           </aside>
         </div>
       </div>
@@ -129,6 +131,7 @@ export default async function ArticleView({ locale, a }: { locale: Locale; a: Ar
           </div>
         </section>
       ) : <div style={{ height: 96 }} />}
+      <DemoBar t={DEMO[locale].bar} href={demoPath(locale)} />
     </article>
   )
 }

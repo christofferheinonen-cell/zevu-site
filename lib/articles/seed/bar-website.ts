@@ -54,7 +54,7 @@ export const barWebsite: Article[] = [
 <li>Groups: one booking form</li>
 <li>Find us: hours, map, and how late you’re open</li>
 </ol>
-<p>That is often all a bar needs to stay busy beyond the weekend. We build <a href="/bars">websites for bars</a> around exactly this, in English and Spanish. <a href="/contact">Tell us about your bar</a> and we’ll show you how it could look.</p>
+<p>That is often all a bar needs to stay busy beyond the weekend. We build <a href="/bars">websites for bars</a> around exactly this, in English and Spanish. <a href="/demo">Get a free demo within 24 hours</a> and see how yours could look.</p>
 `,
     faqs: [
       { q: 'What should be on a bar website?', a: 'What’s on tonight, your happy hour, an events calendar, a drinks menu with prices, a group booking form, and your hours and location. Most bars need little more.' },
@@ -112,7 +112,7 @@ export const barWebsite: Article[] = [
 <li>Grupos: un formulario de reserva</li>
 <li>Dónde estamos: horario, mapa y hasta qué hora abrís</li>
 </ol>
-<p>A menudo, no hace falta más. Hacemos <a href="/es/bares">webs para bares</a> justo con esta idea, en español y en inglés. <a href="/es/contacto">Cuéntanos cómo es tu bar</a> y te enseñamos cómo podría quedar.</p>
+<p>A menudo, no hace falta más. Hacemos <a href="/es/bares">webs para bares</a> justo con esta idea, en español y en inglés. <a href="/es/demo">Pide una demo gratis en 24 horas</a> y mira cómo podría quedar el tuyo.</p>
 `,
     faqs: [
       { q: '¿Qué debe tener la web de un bar?', a: 'Lo que hay esta noche, tu happy hour, una agenda de eventos, una carta de copas con precios, un formulario de reservas de grupo, y tu horario y ubicación. La mayoría de bares no necesita mucho más.' },

@@ -59,7 +59,7 @@ export const restaurantWebsite: Article[] = [
 <li>Recent, good-quality photos</li>
 <li>Menu, hours and photos kept current</li>
 </ul>
-<p>If your current site misses more than a couple of these, it is probably costing you bookings. We build <a href="/restaurants">websites for restaurants</a> that tick every box, and you can <a href="/contact">tell us about your place</a> for an honest opinion and a fixed price.</p>
+<p>If your current site misses more than a couple of these, it is probably costing you bookings. We build <a href="/restaurants">websites for restaurants</a> that tick every box, and you can <a href="/demo">get a free demo of yours within 24 hours</a>. Don’t like it? Don’t pay.</p>
 `,
     faqs: [
       { q: 'Does a restaurant still need its own website if it has Instagram?', a: 'Yes. Instagram is great for atmosphere, but it is a poor place to check opening hours, read a menu or book a table, and you don’t control it. A website is the one place you own, and it is what Google links to from your listing.' },
@@ -123,7 +123,7 @@ export const restaurantWebsite: Article[] = [
 <li>Fotos recientes y de calidad</li>
 <li>Carta, horario y fotos siempre al día</li>
 </ul>
-<p>Si tu web actual falla en más de un par de puntos, probablemente te está costando reservas. Hacemos <a href="/es/restaurantes">webs para restaurantes</a> que cumplen con todo, y puedes <a href="/es/contacto">contarnos cómo es tu local</a> para recibir una opinión sincera y un precio cerrado.</p>
+<p>Si tu web actual falla en más de un par de puntos, probablemente te está costando reservas. Hacemos <a href="/es/restaurantes">webs para restaurantes</a> que cumplen con todo, y puedes <a href="/es/demo">pedir una demo gratis de la tuya en 24 horas</a>. ¿No te gusta? No pagas.</p>
 `,
     faqs: [
       { q: '¿Un restaurante necesita web propia si ya tiene Instagram?', a: 'Sí. Instagram está muy bien para transmitir ambiente, pero es un mal sitio para consultar el horario, leer la carta o reservar, y no lo controlas tú. La web es el único espacio que es tuyo, y es lo que enlaza Google desde tu ficha.' },
