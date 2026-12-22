@@ -110,7 +110,7 @@ export function PrivacyEs() {
         <li><strong>Upstash, Inc.</strong> (EE. UU.): base de datos donde se guardan los formularios recibidos y los resúmenes temporales de direcciones IP. La base de datos está alojada en la Unión Europea.</li>
         <li><strong>Resend</strong> (EE. UU.): nos envía por correo electrónico el aviso de cada formulario, con su contenido.</li>
         <li><strong>Google Ireland Limited</strong> y <strong>Google LLC</strong> (EE. UU.): Google Analytics, solo si aceptas las cookies de análisis.</li>
-        <li><strong>Google (Gmail)</strong>: buzón de correo de hey@zevu.cc y de los avisos de los formularios. Contiene los correos que nos envías y el aviso de cada formulario.</li>
+        <li><strong>Google Ireland Limited</strong> (Google Workspace, Gmail): buzón de correo de hey@zevu.cc y de los avisos de los formularios. Contiene los correos que nos envías y el aviso de cada formulario.</li>
         <li><strong>Stripe Payments Europe, Limited</strong> (Irlanda) y <strong>Stripe, LLC</strong> (EE. UU.): facturación y cobros a clientes. Para algunas finalidades, como la prevención del fraude y el cumplimiento de sus propias obligaciones legales, Stripe actúa como responsable independiente conforme a <a href="https://stripe.com/es/privacy" target="_blank" rel="noreferrer">su propia política de privacidad</a>.</li>
       </ul>
       <p>Si nos contactas por WhatsApp, tus mensajes se tratan por WhatsApp (Meta) conforme a sus propias condiciones y política de privacidad.</p>

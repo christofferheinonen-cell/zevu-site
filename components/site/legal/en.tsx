@@ -111,7 +111,7 @@ export function PrivacyEn() {
         <li><strong>Upstash, Inc.</strong> (USA): database where form submissions and the temporary hashed IP addresses are stored. The database is hosted in the European Union.</li>
         <li><strong>Resend</strong> (USA): sends us the email notification of each form submission, with its content.</li>
         <li><strong>Google Ireland Limited</strong> and <strong>Google LLC</strong> (USA): Google Analytics, only if you accept analytics cookies.</li>
-        <li><strong>Google (Gmail)</strong>: email inbox for hey@zevu.cc and for the form notifications. Holds your emails to us and the notification of each form you send.</li>
+        <li><strong>Google Ireland Limited</strong> (Google Workspace, Gmail): email inbox for hey@zevu.cc and for the form notifications. Holds your emails to us and the notification of each form you send.</li>
         <li><strong>Stripe Payments Europe, Limited</strong> (Ireland) and <strong>Stripe, LLC</strong> (USA): invoicing and payments for clients. For some purposes, such as fraud prevention and its own legal obligations, Stripe acts as an independent controller under <a href="https://stripe.com/privacy" target="_blank" rel="noreferrer">its own privacy policy</a>.</li>
       </ul>
       <p>If you contact us on WhatsApp, your messages are handled by WhatsApp (Meta) under its own terms and privacy policy.</p>
