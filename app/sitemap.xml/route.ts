@@ -3,6 +3,7 @@ import { CONTENT, pathFor } from '@/lib/content'
 import { getAllArticles } from '@/lib/articles/store'
 import { articleState } from '@/lib/articles/types'
 import { blogPath } from '@/lib/articles/validate'
+import { LEGAL_PAGES, LEGAL_UPDATED, legalPath } from '@/lib/content/legal'
 
 // Rebuilt hourly so new and scheduled articles appear without a redeploy.
 export const revalidate = 3600
@@ -36,6 +37,11 @@ export async function GET() {
       priority: priority(p),
     }))
   )
+  for (const locale of ['en', 'es'] as const) {
+    for (const p of LEGAL_PAGES) {
+      entries.push({ loc: absoluteUrl(legalPath(locale, p)), lastmod: new Date(`${LEGAL_UPDATED}T12:00:00Z`), changefreq: 'yearly', priority: 0.3 })
+    }
+  }
   const articles = (await getAllArticles()).filter(a => articleState(a, now) === 'live')
   for (const a of articles) {
     entries.push({ loc: absoluteUrl(blogPath(a.locale, a.slug)), lastmod: new Date(a.updatedAt), changefreq: 'monthly', priority: 0.7 })

@@ -315,7 +315,7 @@ export const en: SiteContent = {
     process: 'Process',
     sayHi: 'Say hola',
     localTime: 'Local time in Spain',
-    rights: year => `© ${year} Zevu. Designed & built in Spain.`,
+    rights: year => `© ${year} Zevu — Chris Group TMI. Designed & built in Spain.`,
     whatsapp: 'WhatsApp',
   },
   notFound: {

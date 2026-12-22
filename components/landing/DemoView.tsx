@@ -1,9 +1,11 @@
-import Script from 'next/script'
+import CookieConsent from '@/components/site/CookieConsent'
 import Link from 'next/link'
 import { fraunces, interTight } from '@/lib/fonts'
 import { getContent, pathFor, type Locale } from '@/lib/content'
 import { DEMO, demoPath } from '@/lib/content/demo'
-import { CONTACT_EMAIL, GA_MEASUREMENT_ID } from '@/lib/seo'
+import { CONTACT_EMAIL, GA_MEASUREMENT_ID, PHONE_DISPLAY, WHATSAPP_NUMBER } from '@/lib/seo'
+import { LEGAL_UI, legalPath } from '@/lib/content/legal'
+import { CookieSettingsButton } from '@/components/site/CookieConsent'
 import DemoForm from './DemoForm'
 import '@/app/site.css'
 
@@ -14,6 +16,7 @@ import '@/app/site.css'
 export default function DemoView({ locale }: { locale: Locale }) {
   const c = getContent(locale)
   const d = DEMO[locale]
+  const l = LEGAL_UI[locale].footer
   return (
     <div className={`zv ${fraunces.variable} ${interTight.variable}`} lang={c.htmlLang}>
       <script dangerouslySetInnerHTML={{ __html: `document.documentElement.lang=${JSON.stringify(c.htmlLang)};` }} />
@@ -41,7 +44,7 @@ export default function DemoView({ locale }: { locale: Locale }) {
             </ul>
           </div>
           <div className="zv-demo-formcol">
-            <DemoForm f={d.form} types={c.contact.types} />
+            <DemoForm f={d.form} locale={locale} types={c.contact.types} />
           </div>
           <div className="zv-demo-more">
             <h2 className="zv-label zv-demo-steps-h">{d.stepsTitle}</h2>
@@ -63,21 +66,19 @@ export default function DemoView({ locale }: { locale: Locale }) {
       </main>
 
       <footer className="zv-wrap zv-demo-foot">
-        <span>© {new Date().getFullYear()} Zevu</span>
-        <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+        <span>© {new Date().getFullYear()} Zevu — Chris Group TMI</span>
+        <span className="zv-demo-foot-links">
+          <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+          <a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noreferrer">WhatsApp {PHONE_DISPLAY}</a>
+        </span>
+        <nav className="zv-demo-foot-links" aria-label={l.title}>
+          <Link href={legalPath(locale, 'legal-notice')}>{l.notice}</Link>
+          <Link href={legalPath(locale, 'privacy')}>{l.privacy}</Link>
+          <Link href={legalPath(locale, 'cookies')}>{l.cookies}</Link>
+          <CookieSettingsButton label={l.settings} />
+        </nav>
       </footer>
-
-      {GA_MEASUREMENT_ID ? (
-        <>
-          <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`} strategy="afterInteractive" />
-          <Script id="ga4-init" strategy="afterInteractive">
-            {`window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', '${GA_MEASUREMENT_ID}');`}
-          </Script>
-        </>
-      ) : null}
+      {GA_MEASUREMENT_ID ? <CookieConsent locale={locale} gaId={GA_MEASUREMENT_ID} /> : null}
     </div>
   )
 }

@@ -1,11 +1,13 @@
 'use client'
 import { useState } from 'react'
-import type { SiteContent } from '@/lib/content'
+import type { Locale, SiteContent } from '@/lib/content'
+import { LEGAL_UI } from '@/lib/content/legal'
+import FormPrivacy from './FormPrivacy'
 import { Arrow } from './Icons'
 
 type Status = 'idle' | 'sending' | 'done' | 'error'
 
-export default function ContactForm({ t, defaultType, pkg }: { t: SiteContent['contact']; defaultType?: string; pkg?: string }) {
+export default function ContactForm({ t, locale, defaultType, pkg }: { t: SiteContent['contact']; locale: Locale; defaultType?: string; pkg?: string }) {
   const f = t.form
   const [status, setStatus] = useState<Status>('idle')
   const [error, setError] = useState('')
@@ -17,6 +19,11 @@ export default function ContactForm({ t, defaultType, pkg }: { t: SiteContent['c
     const email = String(fd.get('email') ?? '').trim()
     if (!name || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
       setError(f.errFields)
+      setStatus('error')
+      return
+    }
+    if (fd.get('privacy') !== 'yes') {
+      setError(LEGAL_UI[locale].checkbox.error)
       setStatus('error')
       return
     }
@@ -39,6 +46,7 @@ export default function ContactForm({ t, defaultType, pkg }: { t: SiteContent['c
           industry: fd.get('type'),
           message,
           website_hp: fd.get('website_hp'),
+          privacy: true,
         }),
       })
       if (res.status === 429) throw new Error('rate')
@@ -84,6 +92,7 @@ export default function ContactForm({ t, defaultType, pkg }: { t: SiteContent['c
       <label className="zv-field"><span>{f.site}</span><input name="site" placeholder={f.sitePh} /></label>
       <label className="zv-field"><span>{f.message}</span><textarea name="message" rows={3} placeholder={f.messagePh} /></label>
       <label className="zv-hp" aria-hidden="true">{f.honeypot}<input name="website_hp" tabIndex={-1} autoComplete="off" /></label>
+      <FormPrivacy locale={locale} id="contact-privacy" />
       <div className="zv-form-foot">
         <small>{f.foot}</small>
         <button type="submit" className="zv-btn" disabled={status === 'sending'}>

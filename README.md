@@ -33,7 +33,7 @@ FAQPage). The editor scores each article against an on-page SEO checklist (`lib/
 | `RESEND_API_KEY` | Resend API key (secret). Sends enquiry notifications and password-reset links. |
 | `RESEND_FROM` | Sender, e.g. `Zevu <hello@zevu.cc>` once the domain is verified in Resend. Defaults to `onboarding@resend.dev`. |
 | `KV_REST_API_URL`, `KV_REST_API_TOKEN` (or Upstash equivalents) | Leads, articles, admin password hash, sessions and rate limits. Required for admin login in production. |
-| `NEXT_PUBLIC_WHATSAPP` | WhatsApp number (e.g. `34600111222`); buttons are hidden until set |
+| `NEXT_PUBLIC_WHATSAPP` | Overrides the WhatsApp number for wa.me links (default `358505700752`). The displayed number (`PHONE_DISPLAY` in `lib/seo.ts`) and the legal pages are not changed by it. |
 | `NEXT_PUBLIC_SITE_URL` | Canonical origin, defaults to `https://www.zevu.cc` |
 | `NEXT_PUBLIC_GA_ID` | Google Analytics 4 measurement ID |
 | `GOOGLE_SERVICE_ACCOUNT_JSON`, `GOOGLE_GA4_PROPERTY_ID`, `GOOGLE_SEARCH_CONSOLE_SITE_URL` | Admin Analytics and Search Console pages |

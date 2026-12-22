@@ -1,5 +1,5 @@
 import type { SiteContent } from '@/lib/content'
-import { CONTACT_EMAIL, WHATSAPP_NUMBER } from '@/lib/seo'
+import { CONTACT_EMAIL, PHONE_DISPLAY, WHATSAPP_NUMBER } from '@/lib/seo'
 import Lines from './Lines'
 import ContactForm from './ContactForm'
 
@@ -27,13 +27,13 @@ export default function Contact({
             <a href={`mailto:${CONTACT_EMAIL}`} className="zv-link" style={{ fontSize: 'inherit', fontWeight: 400 }}>{CONTACT_EMAIL}</a>
             {WHATSAPP_NUMBER ? (
               <a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noreferrer" className="zv-link" style={{ fontSize: 'inherit', fontWeight: 400 }}>
-                {t.whatsapp}
+                {t.whatsapp}: {PHONE_DISPLAY}
               </a>
             ) : null}
           </div>
         </div>
         <div data-rv="" style={{ ['--d' as string]: 150 }}>
-          <ContactForm t={t} defaultType={defaultType} pkg={pkg} />
+          <ContactForm t={t} locale={c.locale} defaultType={defaultType} pkg={pkg} />
         </div>
       </div>
     </section>

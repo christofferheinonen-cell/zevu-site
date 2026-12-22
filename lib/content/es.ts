@@ -318,7 +318,7 @@ export const es: SiteContent = {
     process: 'Proceso',
     sayHi: 'Di hola',
     localTime: 'Hora local en España',
-    rights: year => `© ${year} Zevu. Diseñado y desarrollado en España.`,
+    rights: year => `© ${year} Zevu — Chris Group TMI. Diseñado y desarrollado en España.`,
     whatsapp: 'WhatsApp',
   },
   notFound: {
