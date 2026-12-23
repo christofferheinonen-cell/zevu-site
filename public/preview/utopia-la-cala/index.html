@@ -15,15 +15,15 @@
 @font-face{font-family:Fraunces;src:url(/preview/utopia-la-cala/fonts/fraunces.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Barlow;font-weight:400;src:url(/preview/utopia-la-cala/fonts/barlow-400.woff2) format("woff2");font-display:swap}
 @font-face{font-family:Barlow;font-weight:600;src:url(/preview/utopia-la-cala/fonts/barlow-600.woff2) format("woff2");font-display:swap}
-:root{--ink:#3c3c3b;--sky:#a9cbe3;--pink:#e6b9b5;--petrol:#28414f;--night:#15213a;--sun:#f5b731;--teal:#2b7f7d;--pad:clamp(20px,4.2vw,72px);--seeds:url(/preview/utopia-la-cala/photos/seeds.svg)}
+:root{--ink:#3c3c3b;--sky:#a9cbe3;--pink:#e6b9b5;--petrol:#28414f;--night:#15213a;--sun:#f5b731;--teal:#1f7270;--coral:#d9573c;--pad:clamp(20px,4.2vw,72px);--seeds:url(/preview/utopia-la-cala/photos/seeds.svg)}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
 body{font:400 18px/1.5 Barlow,"Arial Narrow",sans-serif;color:var(--ink);background:#fff}
 img{display:block;width:100%;height:auto}
 a{color:inherit}
 ul{list-style:none}
 h2,h3,.quote{font-family:Fraunces,Georgia,serif;font-weight:400;letter-spacing:-.015em;line-height:1.02;text-wrap:balance}
-h2{font-size:clamp(44px,6.4vw,104px)}
+h2{font-size:clamp(40px,4.7vw,72px)}
 :focus-visible{outline:3px solid currentColor;outline-offset:4px;border-radius:2px}
 .skip{position:absolute;left:-999px}
 .skip:focus{left:16px;top:16px;z-index:60;background:#fff;padding:10px 16px}
@@ -34,186 +34,221 @@ h2{font-size:clamp(44px,6.4vw,104px)}
 .btn.line:hover{background:var(--ink);color:#fff}
 
 /* nav */
-.nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;gap:32px;height:76px;padding:0 var(--pad);transition:background .3s}
+.nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;gap:30px;height:64px;padding:0 var(--pad);transition:background .3s}
 .nav.solid,.nav.open{background:#fff}
-.logo{display:flex;align-items:center;gap:.16em;font:400 32px/1 Bebas,sans-serif;text-decoration:none;margin-right:auto;letter-spacing:.12em;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+.logo{display:flex;align-items:center;gap:.16em;font:400 30px/1 Bebas,sans-serif;text-decoration:none;margin-right:auto;letter-spacing:.12em;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
 .logo .seed{width:.78em;height:.78em;margin-right:.12em;transform:translateY(-.05em)}
 .nav.solid .logo,.nav.open .logo{opacity:1;visibility:visible}
-.nav nav{display:flex;align-items:center;gap:32px}
+.nav nav{display:flex;align-items:center;gap:30px}
 .nav nav a{font-weight:600;text-decoration:none}
 .nav nav a:not(.btn){padding:10px 0;background:linear-gradient(currentColor,currentColor) 0 calc(100% - 8px)/0 2px no-repeat;transition:background-size .25s}
 .nav nav a:not(.btn):hover{background-size:100% 2px}
-.nav .btn{min-height:44px;padding:0 22px}
+.nav .btn{min-height:42px;padding:0 20px}
 .burgerbtn{display:none}
 
+/* every scene fits one screen under the nav */
+.scene{position:relative;min-height:min(calc(100svh - 64px),860px);padding:clamp(28px,4.6vh,56px) var(--pad) clamp(84px,11vh,104px);overflow:clip;overflow-clip-margin:0}
+.wave{position:absolute;left:0;right:0;bottom:-1px;height:clamp(22px,3.4vw,56px);width:100%;z-index:3;pointer-events:none}
+.flora{pointer-events:none}
+
 /* hero */
-.hero{background:var(--sky);height:260vh}
-.stage{position:sticky;top:0;height:100vh;height:100svh;min-height:560px;overflow:hidden}
+.hero{background:var(--sky);height:210vh}
+.stage{position:sticky;top:0;height:100vh;height:100svh;min-height:540px;overflow:hidden}
 .stage canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.word{position:absolute;left:var(--pad);right:var(--pad);top:47%;transform:translateY(-50%);display:flex;justify-content:space-between;align-items:center;font:400 min(29vw,74vh)/.7 Bebas,sans-serif}
+.word{position:absolute;left:var(--pad);right:var(--pad);top:46%;transform:translateY(-50%);display:flex;justify-content:space-between;align-items:center;font:400 min(28vw,62vh)/.7 Bebas,sans-serif}
 .word span{display:block;height:.7em;line-height:.76em;will-change:transform}
-.word .o{width:.7em;height:.7em;flex:none}
+.word .o{width:.74em;height:.74em;flex:none}
 .word .o.img{background:url(/preview/utopia-la-cala/photos/garden-day.webp) center/cover;-webkit-mask:var(--seeds) center/contain no-repeat;mask:var(--seeds) center/contain no-repeat}
-.intro{position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(76px,10vh,110px);display:flex;justify-content:space-between;align-items:flex-end;gap:32px}
-.intro p{font-size:clamp(20px,1.75vw,27px);line-height:1.3;max-width:23em}
-.status{display:flex;align-items:center;gap:10px;font-weight:600;font-size:17px!important;margin-bottom:8px}
+.stage .flora{position:absolute;will-change:transform}
+.f1{top:0;left:0;transform:scaleX(-1);width:clamp(230px,27vw,440px)}
+.f2{right:0;bottom:0;width:clamp(230px,24vw,390px)}
+.intro{position:absolute;z-index:1;left:var(--pad);bottom:clamp(78px,10.5vh,104px);display:flex;align-items:flex-end;gap:48px}
+.intro p{font-size:clamp(20px,1.6vw,25px);line-height:1.3;max-width:21em}
+.status{display:flex;align-items:center;gap:10px;font-weight:600;font-size:17px!important;margin-bottom:6px}
 .status .seed{width:18px;height:18px}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
+.cta{display:flex;gap:12px;flex:none}
 .quote{position:absolute;font-size:clamp(34px,3.9vw,66px);opacity:0;width:24vw}
-.q1{left:var(--pad);top:22%}.q2{right:var(--pad);bottom:20%;text-align:right}
+.q1{left:var(--pad);top:36%}.q2{right:var(--pad);bottom:34%;text-align:right}
 
-/* about */
-.about{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(20px,2.4vw,40px);padding:clamp(90px,12vw,190px) var(--pad) clamp(60px,7vw,110px);align-items:end}
-.about .owners{grid-column:1/6}
-.about .txt{grid-column:7/13;padding-bottom:12px}
-.about .txt p{max-width:33em;margin-top:22px;font-size:20px}
-.about .txt h2+p{margin-top:36px}
-.about .board{grid-column:3/13;margin-top:clamp(40px,6vw,100px)}
-.about figcaption{margin-top:12px;font-size:16px}
-.board img{aspect-ratio:2/1;object-fit:cover}
+/* about: the owners on a stage */
+.about{background:var(--pink);display:grid;grid-template-columns:6fr 6fr;gap:0 clamp(24px,4vw,72px);padding-bottom:0}
+.cast{position:relative;align-self:end;height:min(72vh,600px);min-height:400px}
+.cast .sun{position:absolute;left:50%;bottom:-16%;height:104%;aspect-ratio:1;transform:translateX(-46%);border-radius:50%;background:var(--sun)}
+.cast .fern{position:absolute;left:calc(-1*var(--pad));bottom:-3%;height:62%;width:auto}
+.cast .owners{position:absolute;left:50%;bottom:10px;height:92%;width:auto;transform:translateX(-42%)}
+.about .txt{align-self:center;padding:10px 0 clamp(60px,8vh,90px);position:relative;z-index:1}
+.about .txt h2{margin:clamp(22px,3.4vh,38px) 0 18px}
+.about .txt p{font-size:20px;max-width:30em;margin-top:12px}
+.board{display:block;width:min(100%,560px);transform:rotate(-2deg);box-shadow:0 18px 30px -14px rgba(60,20,20,.55)}
 
-/* burgers */
-.burgers{background:var(--petrol);color:#fff}
-.plate{position:relative;color:var(--ink);background:#fff}
-.plate img{height:min(108vw,150vh);object-fit:cover;object-position:52% 72%}
-.plate:after{content:"";position:absolute;inset:auto 0 0;height:22%;background:linear-gradient(transparent,var(--petrol))}
-.plate h2{position:absolute;z-index:1;top:clamp(30px,5vw,80px);left:var(--pad);right:var(--pad);font-size:clamp(48px,9.6vw,168px);line-height:.94}
-.blist{display:grid;grid-template-columns:repeat(12,1fr);gap:0 clamp(24px,3vw,56px);padding:clamp(20px,3vw,50px) var(--pad) clamp(80px,9vw,150px)}
-.blist .lead{grid-column:1/9;font-size:clamp(21px,1.8vw,27px);line-height:1.35;max-width:30em;margin-bottom:clamp(36px,4vw,64px)}
-.blist .main{grid-column:1/9}
-.blist aside{grid-column:9/13}
-.blist aside img{position:sticky;top:100px;aspect-ratio:3/4;object-fit:cover}
-.blist ul.b{display:grid;grid-template-columns:1fr 1fr;gap:38px clamp(28px,4vw,72px)}
-.b li{display:grid;grid-template-columns:1fr auto;column-gap:16px;align-content:start}
-.b h4{font:400 clamp(38px,3.7vw,60px)/.95 Bebas,sans-serif;letter-spacing:.01em}
-.b .price{font:400 28px/1 Bebas,sans-serif;padding-top:.22em;color:var(--sun)}
-.b p{grid-column:1;max-width:23em;line-height:1.35;margin-top:4px;color:#dbe5ea}
-.main h3{font-size:34px;margin:clamp(56px,6vw,90px) 0 30px}
-.extras{display:flex;flex-wrap:wrap;gap:10px}
-.extras li{padding:9px 16px;border-radius:22px;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.4)}
-.extras b{color:var(--sun);font-weight:600;margin-left:4px}
+/* burgers: a poster */
+.burgers{background:var(--teal);color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:clamp(14px,2.4vh,26px)}
+.poster{position:relative;display:grid;grid-template-columns:1fr minmax(0,1.5fr) 1fr;gap:clamp(18px,2.4vw,40px);align-items:center}
+.pl,.more,.extras{position:relative;z-index:1}
+.pl{display:grid;align-self:start;padding-top:clamp(6px,2vh,18px);gap:clamp(9px,1.7vh,18px)}
+.b li{display:grid;grid-template-columns:1fr auto;column-gap:12px;cursor:default}
+.b h4{font:400 clamp(28px,min(2.5vw,4.7vh),40px)/.95 Bebas,sans-serif;letter-spacing:.01em}
+.b .price{font:400 24px/1 Bebas,sans-serif;padding-top:.16em;color:var(--sun)}
+.b p{grid-column:1/-1;line-height:1.25;font-size:17px;margin-top:2px}
+.mid{position:relative;text-align:center;align-self:stretch;display:flex;flex-direction:column;justify-content:center;min-height:min(56vh,480px)}
+.mid h2{position:relative;z-index:1;font-size:clamp(34px,min(3.7vw,6.6vh),58px);line-height:1}
+.mid .seeds{position:absolute;left:50%;top:50%;width:min(118%,82vh);aspect-ratio:1;margin:0;transform:translate(-50%,-50%);color:#23696a}
+.mid .seeds i{display:block;width:100%;height:100%;background:currentColor;-webkit-mask:var(--seeds) center/contain no-repeat;mask:var(--seeds) center/contain no-repeat;animation:turn 160s linear infinite}
+@keyframes turn{to{transform:rotate(1turn)}}
+.big180{position:relative;display:block;height:.72em;margin-top:.09em;font:400 clamp(150px,min(13vw,23.5vh),236px)/.8 Bebas,sans-serif;color:var(--sun)}
+.stack{position:relative;height:clamp(190px,33.5vh,310px);margin:calc(-1*clamp(56px,9.5vh,84px)) 0 8px}
+.stack img{position:absolute;inset:0;margin:auto;width:auto;height:auto;max-width:100%;max-height:100%;filter:drop-shadow(0 20px 14px rgba(0,30,30,.45));opacity:0;transform:translateY(-40px) rotate(-7deg);transition:opacity .2s,transform .45s cubic-bezier(.2,1.5,.4,1)}
+.stack img.on{opacity:1;transform:none}
+.mid p{position:relative;font-size:18px;line-height:1.3;max-width:24em;margin:0 auto}
+.more{display:grid;grid-template-columns:repeat(4,1fr);gap:14px clamp(20px,2.6vw,44px);padding-top:clamp(12px,2vh,20px);border-top:2px dotted rgba(255,255,255,.6)}
+.extras{display:flex;flex-wrap:wrap;gap:2px 20px;font-size:17px}
+.extras b{color:var(--sun);font-weight:600}
 .heat{display:inline-flex;gap:3px;vertical-align:.12em;margin-left:6px}
-.heat i{width:9px;height:9px;border-radius:2px;background:#e2553d;transform:rotate(45deg) scale(.85)}
-.b .heat{vertical-align:.3em}
-.b .heat i{background:#ff7a5e;width:11px;height:11px}
+.heat i{width:9px;height:9px;border-radius:2px;background:#cf3f27;transform:rotate(45deg) scale(.85)}
+.b .heat{vertical-align:.24em}.b .heat i{background:#ff9a80}
 
-/* menu */
-.menu{padding:clamp(90px,10vw,170px) var(--pad) clamp(60px,6vw,100px)}
-.mhead{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-bottom:clamp(50px,6vw,100px)}
-.mhead p{max-width:25em;font-size:20px}
-.cat{display:grid;grid-template-columns:3fr 6fr 3fr;gap:clamp(24px,3.4vw,64px);align-items:start;padding-bottom:clamp(64px,7vw,120px)}
-.cat header{position:sticky;top:104px}
-.cat h3{font-size:clamp(36px,3.5vw,56px);color:var(--teal)}
-.cat header p{margin-top:12px;max-width:17em;line-height:1.35}
-.dishes li{display:flex;justify-content:space-between;gap:28px;padding:0 0 19px}
-.dishes h4{font-weight:600;font-size:20px;line-height:1.3}
-.dishes p{line-height:1.35;color:#5b5b59}
-.dishes .price{font-weight:600;font-size:20px;line-height:1.3;white-space:nowrap}
-.cat img{position:sticky;top:104px}
+/* menu: tabs, one page at a time */
+.menu{background:var(--sun)}
+.mtop{display:flex;align-items:center;justify-content:space-between;gap:16px 40px;flex-wrap:wrap;margin-bottom:clamp(18px,3.4vh,36px);position:relative;z-index:1}
+.mtop h2{font-size:clamp(38px,4.2vw,64px)}
+.tabs{display:flex;flex-wrap:wrap;gap:6px}
+.tabs button{font:600 18px/1 Barlow,sans-serif;color:var(--ink);background:none;border:0;min-height:46px;padding:0 20px;border-radius:23px;box-shadow:inset 0 0 0 2px var(--ink);cursor:pointer;transition:background .2s,color .2s}
+.tabs button:hover{background:rgba(255,255,255,.5)}
+.tabs button[aria-selected=true]{background:var(--ink);color:#fff}
+.cat{position:relative;display:grid;grid-template-columns:4.4fr 7.6fr;gap:clamp(24px,3.6vw,64px);align-items:center;min-height:min(60vh,500px)}
+.cat[hidden]{display:none}
+.pic{position:relative;aspect-ratio:1;max-height:min(60vh,500px);justify-self:center;width:100%;display:grid;place-items:center}
+.pic:before,.pic:after{content:"";position:absolute;inset:2%;margin:auto;aspect-ratio:1;max-height:96%;border-radius:50%;background:var(--c)}
+.pic:after{inset:-7%;max-height:114%;border-radius:0;background:#fff;-webkit-mask:var(--seeds) center/contain no-repeat;mask:var(--seeds) center/contain no-repeat;opacity:.35}
+.pic img{position:relative;z-index:1;width:88%;filter:drop-shadow(0 20px 14px rgba(70,35,0,.4))}
+.cat:not([hidden]) .pic img{animation:land .5s cubic-bezier(.2,1.4,.4,1)}
+@keyframes land{from{transform:translateY(-36px) rotate(-8deg);opacity:0}}
+.cat h3{position:absolute;left:0;right:0;top:-4px;z-index:2}
+.dishes{columns:2;column-gap:clamp(24px,3.4vw,60px)}
+.dishes li{display:flex;justify-content:space-between;gap:18px;padding:0 0 clamp(9px,1.7vh,16px);break-inside:avoid}
+.dishes.one{columns:1;max-width:560px}
+.dishes h4{font-weight:600;font-size:19px;line-height:1.25}
+.dishes p{line-height:1.28;font-size:17px}
+.dishes .price{font-weight:600;font-size:19px;line-height:1.25;white-space:nowrap}
+.dishes.one h4,.dishes.one .price{font-size:24px}.dishes.one p{font-size:19px}.dishes.one li{padding-bottom:22px}
+.note{font-weight:600;margin-top:6px}
 
 /* garden */
-.garden{--t:0;background:var(--sky);transition:background-color .7s,color .7s;padding:clamp(80px,8vw,130px) var(--pad)}
-.garden[data-p=dusk]{background:var(--pink)}
+.garden{--t:0;background:var(--sky);transition:background-color .7s,color .7s}
+.garden[data-p=dusk]{background:#f0a58f}
 .garden[data-p=night]{background:var(--night);color:#fff}
-.gwrap{display:grid;grid-template-columns:5fr 7fr;gap:clamp(32px,5vw,96px);align-items:stretch}
-.shots{position:relative;align-self:start;width:100%;aspect-ratio:4/5;overflow:hidden}
+.orb{position:absolute;left:calc(46% + 37%*var(--t));top:calc(32% - 112%*var(--t)*(1 - var(--t)));width:min(23vw,42vh);aspect-ratio:1;border-radius:50%;background:var(--sun);transition:background-color .7s}
+.garden[data-p=dusk] .orb{background:#e2553d}.garden[data-p=night] .orb{background:#dfe8f2}
+.stars{-webkit-mask:linear-gradient(90deg,transparent 48%,#000 62%);mask:linear-gradient(90deg,transparent 48%,#000 62%);position:absolute;inset:0;opacity:0;transition:opacity .9s;background:radial-gradient(circle,#fff 1.4px,transparent 2px) 0 0/173px 131px,radial-gradient(circle,#fff 1px,transparent 1.6px) 60px 40px/119px 97px,radial-gradient(circle,var(--sun) 1.6px,transparent 2.2px) 20px 80px/311px 227px}
+.garden[data-p=night] .stars{opacity:.75}
+.gwrap{position:relative;display:grid;grid-template-columns:7fr 5fr;gap:clamp(24px,4vw,72px);align-items:center}
+.shots{position:relative;justify-self:center;width:min(100%,60vh,540px);aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 10px #fff}
+.shots div{position:absolute;inset:0;border-radius:50%;overflow:hidden}
 .shots img{position:absolute;inset:0;height:100%;object-fit:cover}
 .shots img+img{clip-path:circle(calc(var(--n,0)*150%) at 88% 6%)}
-.gtxt{display:flex;flex-direction:column}
-.clock{font:400 clamp(110px,18.5vw,310px)/.76 Bebas,sans-serif;margin:auto 0 0 -.03em;padding-top:40px;font-variant-numeric:tabular-nums}
-.phase{font-size:clamp(21px,1.8vw,27px);line-height:1.3;min-height:2.6em;margin-top:26px;max-width:24em}
-.track{position:relative;margin-top:30px;height:64px}
+.garden h2{font-size:clamp(38px,4.2vw,64px)}
+.clock{font:400 clamp(110px,min(15vw,27vh),220px)/.76 Bebas,sans-serif;margin:clamp(18px,3.4vh,34px) 0 0 -.03em;font-variant-numeric:tabular-nums}
+.phase{font-size:clamp(20px,1.6vw,25px);line-height:1.3;min-height:1.3em;margin-top:clamp(10px,2vh,20px)}
+.track{position:relative;margin-top:clamp(8px,2vh,20px);height:64px}
 .track input{position:absolute;inset:0;width:100%;height:64px;-webkit-appearance:none;appearance:none;background:none;cursor:grab;opacity:0;z-index:2}
 .track input:active{cursor:grabbing}
-.track:before{content:"";position:absolute;left:32px;right:32px;top:31px;height:2px;background:currentColor}
-.track .seed{position:absolute;top:0;left:calc((100% - 64px)*var(--t));width:64px;height:64px;color:var(--sun);transform:rotate(calc(var(--t)*540deg))}
-.track .disc{position:absolute;top:3px;left:calc((100% - 64px)*var(--t) + 3px);width:58px;height:58px;border-radius:50%;background:var(--sky);transition:background-color .7s}
-.garden[data-p=day] .track .seed{color:#7a4a00}
-.garden[data-p=day] .disc{background:var(--sun)}
-.garden[data-p=dusk] .track .seed{color:#fff}.garden[data-p=dusk] .disc{background:#c9472f}
-.garden[data-p=night] .track .seed{color:#fff}.garden[data-p=night] .disc{background:var(--night)}
+.track:before{content:"";position:absolute;left:32px;right:32px;top:30px;height:4px;border-radius:2px;background:currentColor}
+.track .seed{position:absolute;top:0;left:calc((100% - 64px)*var(--t));width:64px;height:64px;color:#fff;transform:rotate(calc(var(--t)*540deg))}
+.track .disc{position:absolute;top:0;left:calc((100% - 64px)*var(--t));width:64px;height:64px;border-radius:50%;background:var(--ink)}
+.garden[data-p=night] .disc{background:#e2553d}
 .track input:focus-visible~.disc{outline:3px solid currentColor;outline-offset:3px}
-.ticks{position:relative;height:100px;margin:4px 32px 0;font-size:16px;line-height:1.25}
+.ticks{position:relative;height:98px;margin:4px 32px 0;font-size:16px;line-height:1.25}
 .ticks span{position:absolute;transform:translateX(-50%);text-align:center;white-space:nowrap}
 .ticks b{display:block;font-weight:600}
 .ticks span:first-child{transform:none;left:-32px!important;text-align:left}
 .ticks span:nth-child(2){transform:none;left:-32px!important;top:52px;text-align:left}
 .ticks span:nth-child(3){top:52px}
 .ticks span:last-child{transform:none;right:-32px;text-align:right}
-.week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:clamp(44px,5vw,80px)}
-.week li{padding-top:14px;border-top:6px solid var(--sun);line-height:1.3}
-.week b{display:block;font-weight:600;font-size:20px}
-.week .off{border-color:currentColor;opacity:.72}
+.week{position:relative;display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:clamp(16px,3vh,30px)}
+.week li{padding:9px 14px;border-radius:14px;background:#fff;color:var(--ink);line-height:1.25;font-size:16px}
+.week b{display:block;font-weight:600;font-size:18px}
+.week .off{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
 
-/* find */
-.find{position:relative;background:#fff}
-.find img{height:min(56vw,92vh);object-fit:cover;object-position:20% 60%}
-.addr{display:grid;grid-template-columns:repeat(12,1fr);gap:32px;align-items:end;padding:clamp(44px,5vw,80px) var(--pad) clamp(70px,8vw,130px)}
-.addr h2{grid-column:1/9}
-.addr div{grid-column:9/13}
-.addr p{font-size:20px;margin-bottom:24px}
+/* find + contact, under the awning */
+.visit{position:relative;display:grid;grid-template-columns:1fr 1fr;background:var(--coral);min-height:min(calc(100svh - 64px),780px)}
+.awning{position:absolute;inset:0 0 auto;height:74px;z-index:2;background:linear-gradient(90deg,#fff 50%,var(--sun) 0) 0 0/112px 100%;-webkit-mask:radial-gradient(circle 28px at 50% calc(100% - 28px),#000 98%,transparent) 0 0/56px 100%,linear-gradient(#000,#000) 0 0/100% calc(100% - 28px) no-repeat;mask:radial-gradient(circle 28px at 50% calc(100% - 28px),#000 98%,transparent) 0 0/56px 100%,linear-gradient(#000,#000) 0 0/100% calc(100% - 28px) no-repeat;filter:none}
+.find{position:relative;min-height:440px;color:#fff}
+.find img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:13% 50%}
+.card{position:absolute;left:var(--pad);bottom:clamp(84px,11vh,104px);width:min(380px,calc(100% - 2*var(--pad)));background:#fff;color:var(--ink);padding:22px 24px 24px;border-radius:22px}
+.card h2{font-size:34px}
+.card p{margin:8px 0 16px}
+.contact{color:#fff;padding:110px var(--pad) 100px clamp(24px,4.4vw,80px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.contact h2{font-size:clamp(38px,4.4vw,68px)}
+.contact .big{font:400 clamp(66px,min(9.4vw,19vh),150px)/.9 Bebas,sans-serif;text-decoration:none;white-space:nowrap;margin:16px 0 20px -.03em;color:#fff}
+.contact .big:hover{color:var(--sun)}
+.contact .btn.line{background:#fff;color:var(--ink);box-shadow:none}.contact .btn.line:hover{background:var(--sun)}
+.contact .row{display:flex;flex-wrap:wrap;gap:10px}
 
-/* contact + footer */
-.contact{background:var(--sun);padding:clamp(80px,9vw,150px) var(--pad) clamp(56px,6vw,90px)}
-.contact .big{display:inline-block;font:400 clamp(66px,15.6vw,260px)/.86 Bebas,sans-serif;text-decoration:none;white-space:nowrap;margin:18px 0 26px -.03em;font-variant-numeric:tabular-nums}
-.contact .big:hover{color:#000}
-.contact h2{font-size:clamp(36px,4vw,64px)}
-.contact .row{display:flex;flex-wrap:wrap;gap:12px}
-footer{background:var(--sun);padding:0 var(--pad) 110px}
-.fcols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:36px;padding:44px 0 clamp(50px,6vw,90px);border-top:2px solid var(--ink)}
-.fcols h3{font:600 18px/1.4 Barlow,sans-serif;letter-spacing:0;margin-bottom:10px}
-.fcols li{margin-bottom:4px}
+/* footer */
+footer{position:relative;background:var(--petrol);color:#fff;padding:clamp(40px,5vw,72px) var(--pad) 92px;overflow:hidden}
+footer .flora{position:absolute;right:0;bottom:0;width:clamp(220px,25vw,400px);transform:scaleX(-1)}
+.fcols{position:relative;display:grid;grid-template-columns:4fr 2fr 2.4fr 2.4fr 2.6fr;gap:32px}
+.fcols h3{font:600 18px/1.4 Barlow,sans-serif;letter-spacing:0;margin-bottom:8px;color:var(--sun)}
 .fcols a{text-decoration:none;display:inline-block;padding:3px 0}
+.fcols li:not(:has(a)){padding:3px 0}
 .fcols a:hover,.legal a:hover{text-decoration:underline;text-underline-offset:4px}
-.fcols .quote2{font:400 clamp(26px,2.3vw,36px)/1.12 Fraunces,serif;max-width:11em}
-.fword{display:flex;justify-content:space-between;align-items:center;font:400 27vw/.7 Bebas,sans-serif}
+.fword{display:flex;align-items:center;gap:.16em;font:400 clamp(64px,6.6vw,100px)/.7 Bebas,sans-serif}
 .fword span{height:.7em;line-height:.76em}
-.fword .seed{width:.7em;height:.7em}
-.legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 32px;margin-top:36px;font-size:16px}
+.fword .seed{width:.7em;height:.7em;color:var(--sun)}
+.quote2{font:400 24px/1.15 Fraunces,serif;max-width:12em;margin-top:22px}
+.legal{position:relative;display:flex;flex-wrap:wrap;gap:8px 32px;margin-top:clamp(28px,4vw,52px);font-size:16px}
 
 @media (max-width:1000px){
  .burgerbtn{display:grid;place-items:center;width:48px;height:48px;margin-right:-10px;border:0;background:none;color:inherit;cursor:pointer}
  .burgerbtn i,.burgerbtn i:before{display:block;width:26px;height:2px;background:currentColor;transition:transform .25s}
  .burgerbtn i{transform:translateY(-4px)}.burgerbtn i:before{content:"";transform:translateY(8px)}
  .open .burgerbtn i{transform:rotate(45deg)}.open .burgerbtn i:before{transform:rotate(-90deg)}
- .nav nav{position:fixed;inset:76px 0 0;background:#fff;flex-direction:column;align-items:flex-start;gap:4px;padding:20px var(--pad) 100px;overflow:auto;visibility:hidden;opacity:0;transition:opacity .2s,visibility .2s}
+ .nav nav{position:fixed;inset:64px 0 0;background:#fff;flex-direction:column;align-items:flex-start;gap:4px;padding:20px var(--pad) 100px;overflow:auto;visibility:hidden;opacity:0;transition:opacity .2s,visibility .2s}
  .nav.open nav{visibility:visible;opacity:1}
- .nav nav a:not(.btn){font:400 58px/1 Bebas,sans-serif;padding:6px 0}
+ .nav nav a:not(.btn){font:400 54px/1 Bebas,sans-serif;padding:6px 0}
  .nav nav .btn{margin-top:20px;min-height:52px}
- .about .owners{grid-column:1/13}.about .txt{grid-column:1/13;margin-top:20px}.about .board{grid-column:1/13}
- .blist .lead,.blist .main{grid-column:1/13}
- .blist aside{grid-column:1/13;margin-top:56px}.blist aside img{position:static;aspect-ratio:1}
- .cat{grid-template-columns:1fr 2fr}.cat img{grid-column:2;position:static;aspect-ratio:4/3;object-fit:cover}
- .gwrap{grid-template-columns:1fr}.shots{aspect-ratio:1}
- .addr{column-gap:16px}.addr h2,.addr div{grid-column:1/13}
- .fcols{grid-template-columns:1fr 1fr 1fr}.fcols .quote2{grid-column:1/-1;max-width:16em}
+ .scene{min-height:0;padding-top:48px;padding-bottom:84px}
+ .about{grid-template-columns:1fr;padding-bottom:0}.about .txt{padding-bottom:20px}.cast{order:2;height:440px}
+ .cast .owners{transform:translateX(-40%)}
+ .poster{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px 32px}.mid{grid-column:1/-1;order:-1;min-height:0}
+ .more{grid-template-columns:1fr 1fr}
+ .cat{grid-template-columns:1fr;min-height:0}.pic{max-width:320px;max-height:none}
+ .gwrap{grid-template-columns:1fr}.shots{order:-1;width:min(74vw,420px)}.orb{width:52vw;top:calc(13% - 40%*var(--t)*(1 - var(--t)))}
+ .visit{grid-template-columns:1fr}.find{min-height:520px}.contact{padding:56px var(--pad) 72px}
+ .fcols{grid-template-columns:1fr 1fr 1fr}.fcols>div:first-child{grid-column:1/-1}
 }
 @media (max-width:640px){
  body{font-size:17px}
- .blist ul.b,.cat{grid-template-columns:1fr}
+ .cast{height:380px}.cast .fern{height:44%}.cast .sun{height:92%}
+ .poster{grid-template-columns:minmax(0,1fr)}.dishes{columns:1}
+ .more{grid-template-columns:1fr}
+ .stack{height:230px}
+ .big180{font-size:44vw}
+ .tabs{flex-wrap:nowrap;overflow-x:auto;margin:0 calc(-1*var(--pad));padding:0 var(--pad) 4px;width:100vw;scrollbar-width:none}
+ .tabs button{flex:none}
+ .pic{max-width:240px}
+ .week{grid-template-columns:1fr;gap:6px}
+ .week li{display:flex;justify-content:space-between;align-items:center}
+ .ticks span:nth-child(3){transform:none;left:auto!important;right:-32px;top:52px;text-align:right}
  .fcols{grid-template-columns:1fr 1fr}
- .cat{gap:22px}.cat header{position:static}.cat img{grid-column:1}
- .plate img{height:135vw;object-position:56% 80%}
- .week{grid-template-columns:1fr;gap:0}
- .week li{display:flex;justify-content:space-between;border-top:2px solid currentColor;padding:11px 0}
- .week b{font-size:18px}
- .find img{height:88vw;object-position:22% 50%}
+ footer{padding-bottom:210px}
 }
-@media (max-width:374px){.fcols{grid-template-columns:1fr}.nav nav a:not(.btn){font-size:48px}.intro p{font-size:18px}}
+@media (max-width:374px){.fcols{grid-template-columns:1fr}.nav nav a:not(.btn){font-size:46px}.intro p{font-size:18px}}
 /* upright screens: the wordmark stacks around the O */
 @media (max-aspect-ratio:4/5){
- .word{--a:calc(100svh - 362px);top:calc(84px + (100% - 84px - 262px)/2);display:grid;grid-template-columns:repeat(6,1fr);justify-items:center;row-gap:min(4.5vw,var(--a)*.03);font-size:min(38vw,var(--a)*.28)}
+ .word{--a:calc(100svh - 356px);top:calc(76px + (100% - 76px - 262px)/2);display:grid;grid-template-columns:repeat(6,1fr);justify-items:center;row-gap:min(4.5vw,var(--a)*.03);font-size:min(38vw,var(--a)*.28)}
  .word span:nth-child(1){grid-column:1/4;justify-self:start}.word span:nth-child(2){grid-column:4/7;justify-self:end}
  .word .o{grid-column:1/7;width:min(76vw,var(--a)*.54);height:min(76vw,var(--a)*.54)}
  .word span:nth-child(4){grid-column:1/3;justify-self:start}.word span:nth-child(5){grid-column:3/5}.word span:nth-child(6){grid-column:5/7;justify-self:end}
- .intro{flex-direction:column;align-items:flex-start;gap:18px;bottom:78px}
+ .intro{right:var(--pad);flex-direction:column;align-items:flex-start;gap:18px;bottom:78px}
  .intro .btn{padding:0 20px}
+ .f1{width:52vw}.f2{width:36vw}
  .quote{width:auto;left:var(--pad);right:var(--pad);font-size:clamp(34px,9.6vw,70px)}
  .q1{top:92px}.q2{bottom:84px}
 }
-@media (max-height:520px){.intro{bottom:60px}.word{top:40%;font-size:min(29vw,52vh)}}
+@media (max-height:520px){.intro{bottom:60px}.word{top:40%;font-size:min(28vw,52vh)}}
 @media (prefers-reduced-motion:reduce){
- html{scroll-behavior:auto}*{transition:none!important}
+ html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}
  .hero{height:auto}.stage{position:relative}
 }
 </style>
@@ -232,8 +267,10 @@ footer{background:var(--sun);padding:0 var(--pad) 110px}
 <main id="top">
 <section class="hero" data-z="hero">
  <div class="stage">
+  <img class="flora f1" src="/preview/utopia-la-cala/photos/flowers.webp" alt="" width="900" height="356">
   <h1 class="word" aria-label="Utopia"><span aria-hidden="true">U</span><span aria-hidden="true">T</span><span class="o img" aria-hidden="true"></span><span aria-hidden="true">P</span><span aria-hidden="true">I</span><span aria-hidden="true">A</span></h1>
   <canvas aria-hidden="true"></canvas>
+  <img class="flora f2" src="/preview/utopia-la-cala/photos/flamingo.webp" alt="" width="620" height="716">
   <p class="quote q1">We believe in utopia</p>
   <p class="quote q2">because reality seems impossible to us</p>
   <div class="intro">
@@ -243,71 +280,70 @@ footer{background:var(--sun);padding:0 var(--pad) 110px}
  </div>
 </section>
 
-<section class="about" id="about">
- <img class="owners" src="/preview/utopia-la-cala/photos/owners.webp" alt="The two owners of Utopia in front of the bar" width="800" height="1000" loading="lazy">
+<section class="scene about" id="about">
+ <div class="cast"><span class="sun"></span><img class="flora fern" src="/preview/utopia-la-cala/photos/leaves.webp" alt="" width="820" height="666" loading="lazy"><img class="owners" src="/preview/utopia-la-cala/photos/owners.webp" alt="The two owners of Utopia" width="304" height="577" loading="lazy"></div>
  <div class="txt">
+  <img class="board" src="/preview/utopia-la-cala/photos/blackboard.webp" alt="The hand-lettered blackboard inside Utopia, with the motto along the bottom and a dogs friendly sign" width="1200" height="440" loading="lazy">
   <h2>We were there for every brick</h2>
-  <p>Utopia opened in 2017 as a very personal project. The two of us wanted to bring some fresh air to eating out in La Cala, and we had a hand in every corner of the place you see today.</p>
-  <p>Come for a quick beer or stay for a full dinner. Afternoons in the garden suit a cocktail or a glass of wine. At night, the terrace takes over.</p>
+  <p>Utopia opened in 2017 as a very personal project. The two of us had a hand in every corner of the place you see today.</p>
+  <p>Come for a quick beer or stay for a full dinner. Dogs are welcome too.</p>
  </div>
- <figure class="board"><img src="/preview/utopia-la-cala/photos/blackboard.webp" alt="The hand-lettered blackboard inside Utopia" width="1500" height="841" loading="lazy"><figcaption>The blackboard inside. Our motto runs along the bottom. The sign at the top right says dogs are welcome.</figcaption></figure>
+ <svg class="wave" viewBox="0 0 1440 56" preserveAspectRatio="none" aria-hidden="true"><path fill="#1f7270" d="M0 30C160-6 330-4 520 22s340 34 520 8 290-30 400-6v32H0z"/></svg>
 </section>
 
-<section class="burgers" id="burgers">
- <div class="plate"><h2>The burgers are the star</h2><img src="/preview/utopia-la-cala/photos/burger.webp" alt="A wagyu burger with fries, tartare sauce and two glasses of wine" width="1900" height="1911" loading="lazy"></div>
- <div class="blist">
-  <p class="lead">These ten are 180 g of pure wagyu beef, cooked on the grill. Every burger comes with fries and tartare sauce on the side.</p>
-  <div class="main">
-   <ul class="b"><li><h4>Classic</h4><span class="price">16,50 €</span><p>Tomato, lettuce, red onion, cheddar, burger sauce</p></li><li><h4>Old School</h4><span class="price">16,50 €</span><p>Cheddar, pickles, crispy onion, ketchup, mustard</p></li><li><h4>BBQ</h4><span class="price">16,50 €</span><p>Cheddar, bacon, red onion, BBQ sauce</p></li><li><h4>Chili Cheese <span class="heat" role="img" aria-label="Heat 3 of 5"><i></i><i></i><i></i></span></h4><span class="price">16,50 €</span><p>Spicy cheddar, pickled onion, jalapeños</p></li><li><h4>Chipotle <span class="heat" role="img" aria-label="Heat 1 of 5"><i></i></span></h4><span class="price">17 €</span><p>Cheddar, bacon, pickles, chipotle mayo</p></li><li><h4>Mexican <span class="heat" role="img" aria-label="Heat 3 of 5"><i></i><i></i><i></i></span></h4><span class="price">17 €</span><p>Guacamole, cheddar, jalapeños</p></li><li><h4>Blue</h4><span class="price">17 €</span><p>Gorgonzola, bacon, brandy caramelised onions</p></li><li><h4>Italian</h4><span class="price">17 €</span><p>Provolone, rocket, sautéed cherry tomatoes, basil mayo</p></li><li><h4>American</h4><span class="price">19 €</span><p>Pulled pork, bacon, pickles, brandy caramelised onion, BBQ sauce</p></li><li><h4>Cheese</h4><span class="price">15 €</span><p>Just the beef and cheddar</p></li></ul>
-   <h3>Not in the mood for beef</h3>
-   <ul class="b"><li><h4>Pulled Pork</h4><span class="price">14,50 €</span><p>Pickled red onion, BBQ sauce</p></li><li><h4>Pulled Pork Pro <span class="heat" role="img" aria-label="Heat 1 of 5"><i></i></span></h4><span class="price">15,50 €</span><p>Bacon, cheddar, BBQ sauce, jalapeños</p></li><li><h4>Chicken</h4><span class="price">15,50 €</span><p>Fried chicken, cheddar, pickles, red onion, tomato, lettuce, avocado, mustard mayo</p></li><li><h4>Veggie</h4><span class="price">15 €</span><p>Homemade vegetarian burger, cheddar, tomato, lettuce, red onion, burger sauce</p></li></ul>
-   <h3>Add to any burger</h3>
-   <ul class="extras"><li>Jalapeños <b>+1,50 €</b></li><li>Cheddar <b>+1,50 €</b></li><li>Hot sauce <b>+1,50 €</b></li><li>Bacon <b>+2 €</b></li><li>Fried egg <b>+2,50 €</b></li><li>Guacamole <b>+3,50 €</b></li><li>Pulled pork <b>+5 €</b></li><li>Double wagyu <b>+7 €</b></li></ul>
-  </div>
-  <aside><img src="/preview/utopia-la-cala/photos/burger-hands.webp" alt="Two hands holding out a burger with guacamole, cheddar and jalapeños" width="1000" height="1250" loading="lazy"></aside>
+<section class="scene burgers" id="burgers">
+ <div class="poster">
+  <ul class="b pl"><li><h4>Classic</h4><span class="price">16,50 €</span><p>Tomato, lettuce, red onion, cheddar, burger sauce</p></li><li><h4>Old School</h4><span class="price">16,50 €</span><p>Cheddar, pickles, crispy onion, ketchup, mustard</p></li><li><h4>BBQ</h4><span class="price">16,50 €</span><p>Cheddar, bacon, red onion, BBQ sauce</p></li><li><h4>Chili Cheese <span class="heat" role="img" aria-label="Heat 3 of 5"><i></i><i></i><i></i></span></h4><span class="price">16,50 €</span><p>Spicy cheddar, pickled onion, jalapeños</p></li><li><h4>Chipotle <span class="heat" role="img" aria-label="Heat 1 of 5"><i></i></span></h4><span class="price">17 €</span><p>Cheddar, bacon, pickles, chipotle mayo</p></li></ul>
+  <div class="mid"><div class="seeds" aria-hidden="true"><i></i></div><h2>The burgers are the star</h2><span class="big180" aria-hidden="true">Wagyu</span>
+   <div class="stack"><img class="on" src="/preview/utopia-la-cala/photos/plate.webp" alt="A grilled wagyu burger with fries" width="900" height="551" loading="lazy"><img src="/preview/utopia-la-cala/photos/bhand.webp" alt="" width="620" height="509" loading="lazy"><img src="/preview/utopia-la-cala/photos/bcut.webp" alt="" width="701" height="498" loading="lazy"></div>
+   <p>180 g of pure wagyu, cooked on the grill, with fries and tartare sauce on the side.</p></div>
+  <ul class="b pl"><li><h4>Mexican <span class="heat" role="img" aria-label="Heat 3 of 5"><i></i><i></i><i></i></span></h4><span class="price">17 €</span><p>Guacamole, cheddar, jalapeños</p></li><li><h4>Blue</h4><span class="price">17 €</span><p>Gorgonzola, bacon, brandy caramelised onions</p></li><li><h4>Italian</h4><span class="price">17 €</span><p>Provolone, rocket, sautéed cherry tomatoes, basil mayo</p></li><li><h4>American</h4><span class="price">19 €</span><p>Pulled pork, bacon, pickles, brandy caramelised onion, BBQ sauce</p></li><li><h4>Cheese</h4><span class="price">15 €</span><p>Just the beef and cheddar</p></li></ul>
  </div>
+ <ul class="b more"><li><h4>Pulled Pork</h4><span class="price">14,50 €</span><p>Pickled red onion, BBQ sauce</p></li><li><h4>Pulled Pork Pro <span class="heat" role="img" aria-label="Heat 1 of 5"><i></i></span></h4><span class="price">15,50 €</span><p>Bacon, cheddar, BBQ sauce, jalapeños</p></li><li><h4>Chicken</h4><span class="price">15,50 €</span><p>Fried chicken, cheddar, pickles, red onion, tomato, lettuce, avocado, mustard mayo</p></li><li><h4>Veggie</h4><span class="price">15 €</span><p>Homemade vegetarian burger, cheddar, tomato, lettuce, red onion, burger sauce</p></li></ul>
+ <ul class="extras"><li><strong>Add to any burger:</strong></li><li>Jalapeños <b>+1,50 €</b></li><li>Cheddar <b>+1,50 €</b></li><li>Hot sauce <b>+1,50 €</b></li><li>Bacon <b>+2 €</b></li><li>Fried egg <b>+2,50 €</b></li><li>Guacamole <b>+3,50 €</b></li><li>Pulled pork <b>+5 €</b></li><li>Double wagyu <b>+7 €</b></li></ul>
+ <svg class="wave" viewBox="0 0 1440 56" preserveAspectRatio="none" aria-hidden="true"><path fill="#f5b731" d="M0 30C160-6 330-4 520 22s340 34 520 8 290-30 400-6v32H0z"/></svg>
 </section>
 
-<section class="menu" id="menu" data-z="menu">
- <div class="mhead"><h2>The rest of the menu</h2><p>Mediterranean cooking with a twist. Red marks show the heat, from one to five.</p></div>
- <article class="cat" id="starters"><header><h3>Starters</h3></header><ul class="dishes"><li><div><h4>Hummus</h4><p>Vegetable crudités and pita bread</p></div><span class="price">8 €</span></li><li><div><h4>King prawn Russian salad</h4></div><span class="price">9 €</span></li><li><div><h4>Partridge pâté</h4><p>Jam and toast</p></div><span class="price">8 €</span></li><li><div><h4>Nachos</h4><p>Melted cheddar, guacamole, sour cream, tomato sauce, jalapeños</p></div><span class="price">12 €</span></li><li><div><h4>Nachos infierno <span class="heat" role="img" aria-label="Heat 5 of 5"><i></i><i></i><i></i><i></i><i></i></span></h4><p>Melted cheddar, guacamole, sour cream, hot sauce, jalapeños</p></div><span class="price">14 €</span></li><li><div><h4>Beef carpaccio</h4><p>Rocket and parmesan</p></div><span class="price">15 €</span></li><li><div><h4>Greek salad</h4><p>Tomato, red onion, cucumber, black olives, croutons, tzatziki</p></div><span class="price">11 €</span></li><li><div><h4>Caesar salad</h4><p>Mixed lettuce, crispy chicken, parmesan, bacon, croutons, homemade dressing</p></div><span class="price">13 €</span></li><li><div><h4>Burrata salad</h4><p>Injected with basil oil, on cherry tomatoes, radishes, rocket and cashews</p></div><span class="price">15 €</span></li></ul><img src="/preview/utopia-la-cala/photos/burrata.webp" alt="Burrata on cherry tomatoes with radish, rocket and cashews" width="800" height="1000" loading="lazy"></article><article class="cat" id="hot"><header><h3>Hot dishes</h3></header><ul class="dishes"><li><div><h4>Crispy chicken tacos</h4><p>Guacamole, chipotle mayo, pickled onion. Two per plate</p></div><span class="price">10 €</span></li><li><div><h4>King prawn tacos <span class="heat" role="img" aria-label="Heat 1 of 5"><i></i></span></h4><p>Pico de gallo and guacamole. Two per plate</p></div><span class="price">10 €</span></li><li><div><h4>Pastrami sandwich</h4><p>Pickles, mustard, fresh tomato, rocket, fries</p></div><span class="price">13,50 €</span></li><li><div><h4>Pulled pork sandwich</h4><p>Cheddar, cooked ham, pickles, brandy caramelised onion, chipotle mayo, fries</p></div><span class="price">13,50 €</span></li><li><div><h4>Crispy Japanese-style beef sandwich</h4><p>Red cabbage and homemade Japanese mayo</p></div><span class="price">14,50 €</span></li><li><div><h4>Homemade Neapolitan meatballs</h4><p>Parmesan and fries</p></div><span class="price">12,50 €</span></li><li><div><h4>Fried eggs with pil-pil king prawns</h4><p>Homemade potato chips</p></div><span class="price">14,50 €</span></li><li><div><h4>Homemade chili con carne <span class="heat" role="img" aria-label="Heat 2 of 5"><i></i><i></i></span></h4><p>Wagyu beef, pickled onions, jalapeños, sour cream</p></div><span class="price">16 €</span></li><li><div><h4>Pork secreto, 200 g</h4><p>Fries and romesco sauce</p></div><span class="price">16,50 €</span></li><li><div><h4>Wagyu steak, 200 g</h4><p>Vegetables and roasted baby potatoes</p></div><span class="price">39 €</span></li></ul><img src="/preview/utopia-la-cala/photos/tacos.webp" alt="Two king prawn tacos beside a bottle of white wine" width="800" height="1000" loading="lazy"></article><article class="cat" id="brioches"><header><h3>Brioches</h3><p>Filled hot dog buns, with deluxe potatoes and tartare sauce</p></header><ul class="dishes"><li><div><h4>Pork sirloin</h4><p>Roasted, with goat cheese, caramelised onion and romesco</p></div><span class="price">12 €</span></li><li><div><h4>Pork cheeks</h4><p>Braised, with apple compote, basil mayo and chives</p></div><span class="price">14 €</span></li><li><div><h4>Wagyu and mushroom</h4><p>With black garlic mayo</p></div><span class="price">16 €</span></li></ul><img src="/preview/utopia-la-cala/photos/brioche.webp" alt="Pork cheek brioche with potato wedges" width="800" height="1000" loading="lazy"></article><article class="cat" id="sweet"><header><h3>Desserts and kids</h3></header><ul class="dishes"><li><div><h4>Chocolate brownie</h4><p>Vanilla ice cream</p></div><span class="price">7 €</span></li><li><div><h4>Carrot cake</h4><p>Nougat ice cream</p></div><span class="price">8 €</span></li><li><div><h4>Homemade Baileys</h4><p>250 ml</p></div><span class="price">10 €</span></li><li><div><h4>Kids: fried egg and fries</h4></div><span class="price">8 €</span></li><li><div><h4>Kids: hot dog</h4><p>Fried onion, ketchup, fries</p></div><span class="price">8,50 €</span></li><li><div><h4>Kids: homemade chicken fingers</h4><p>Fries</p></div><span class="price">9,50 €</span></li></ul><img src="/preview/utopia-la-cala/photos/baileys.webp" alt="A carafe of homemade Baileys with two glasses and biscuits" width="800" height="1000" loading="lazy"></article>
+<section class="scene menu" id="menu" data-z="menu">
+ <div class="mtop"><h2>The rest of the menu</h2><div class="tabs" role="tablist" aria-label="Menu"><button role="tab" aria-controls="m-starters">Starters</button><button role="tab" aria-controls="m-hot">Hot dishes</button><button role="tab" aria-controls="m-brioches">Brioches</button><button role="tab" aria-controls="m-desserts">Desserts</button><button role="tab" aria-controls="m-kids">Kids</button></div></div>
+ <div class="cat" id="m-starters" role="tabpanel" aria-label="Starters"><div class="pic" style="--c:#1f7270"><img src="/preview/utopia-la-cala/photos/burrata.webp" alt="Burrata salad with cherry tomatoes, radish and cashews" loading="lazy"></div><div><ul class="dishes "><li><div><h4>Hummus</h4><p>Vegetable crudités and pita bread</p></div><span class="price">8 €</span></li><li><div><h4>King prawn Russian salad</h4></div><span class="price">9 €</span></li><li><div><h4>Partridge pâté</h4><p>Jam and toast</p></div><span class="price">8 €</span></li><li><div><h4>Nachos</h4><p>Melted cheddar, guacamole, sour cream, tomato sauce, jalapeños</p></div><span class="price">12 €</span></li><li><div><h4>Nachos infierno <span class="heat" role="img" aria-label="Heat 5 of 5"><i></i><i></i><i></i><i></i><i></i></span></h4><p>Melted cheddar, guacamole, sour cream, hot sauce, jalapeños</p></div><span class="price">14 €</span></li><li><div><h4>Beef carpaccio</h4><p>Rocket and parmesan</p></div><span class="price">15 €</span></li><li><div><h4>Greek salad</h4><p>Tomato, red onion, cucumber, black olives, croutons, tzatziki</p></div><span class="price">11 €</span></li><li><div><h4>Caesar salad</h4><p>Mixed lettuce, crispy chicken, parmesan, bacon, croutons, homemade dressing</p></div><span class="price">13 €</span></li><li><div><h4>Burrata salad</h4><p>Injected with basil oil, on cherry tomatoes, radishes, rocket and cashews</p></div><span class="price">15 €</span></li></ul></div></div><div class="cat" id="m-hot" role="tabpanel" aria-label="Hot dishes"><div class="pic" style="--c:#ee7a5f"><img src="/preview/utopia-la-cala/photos/steak.webp" alt="Grilled wagyu steak with roasted potatoes" loading="lazy"></div><div><ul class="dishes "><li><div><h4>Crispy chicken tacos</h4><p>Guacamole, chipotle mayo, pickled onion. Two per plate</p></div><span class="price">10 €</span></li><li><div><h4>King prawn tacos <span class="heat" role="img" aria-label="Heat 1 of 5"><i></i></span></h4><p>Pico de gallo and guacamole. Two per plate</p></div><span class="price">10 €</span></li><li><div><h4>Pastrami sandwich</h4><p>Pickles, mustard, fresh tomato, rocket, fries</p></div><span class="price">13,50 €</span></li><li><div><h4>Pulled pork sandwich</h4><p>Cheddar, cooked ham, pickles, brandy caramelised onion, chipotle mayo, fries</p></div><span class="price">13,50 €</span></li><li><div><h4>Crispy Japanese-style beef sandwich</h4><p>Red cabbage and homemade Japanese mayo</p></div><span class="price">14,50 €</span></li><li><div><h4>Homemade Neapolitan meatballs</h4><p>Parmesan and fries</p></div><span class="price">12,50 €</span></li><li><div><h4>Fried eggs with pil-pil king prawns</h4><p>Homemade potato chips</p></div><span class="price">14,50 €</span></li><li><div><h4>Homemade chili con carne <span class="heat" role="img" aria-label="Heat 2 of 5"><i></i><i></i></span></h4><p>Wagyu beef, pickled onions, jalapeños, sour cream</p></div><span class="price">16 €</span></li><li><div><h4>Pork secreto, 200 g</h4><p>Fries and romesco sauce</p></div><span class="price">16,50 €</span></li><li><div><h4>Wagyu steak, 200 g</h4><p>Vegetables and roasted baby potatoes</p></div><span class="price">39 €</span></li></ul></div></div><div class="cat" id="m-brioches" role="tabpanel" aria-label="Brioches"><div class="pic" style="--c:#a9cbe3"><img src="/preview/utopia-la-cala/photos/brioche.webp" alt="Pork cheek brioche with potato wedges" loading="lazy"></div><div><ul class="dishes one"><li><div><h4>Pork sirloin</h4><p>Roasted, with goat cheese, caramelised onion and romesco</p></div><span class="price">12 €</span></li><li><div><h4>Pork cheeks</h4><p>Braised, with apple compote, basil mayo and chives</p></div><span class="price">14 €</span></li><li><div><h4>Wagyu and mushroom</h4><p>With black garlic mayo</p></div><span class="price">16 €</span></li></ul><p class="note">All served with deluxe potatoes and tartare sauce.</p></div></div><div class="cat" id="m-desserts" role="tabpanel" aria-label="Desserts"><div class="pic" style="--c:#e6b9b5"><img src="/preview/utopia-la-cala/photos/baileys.webp" alt="A carafe of homemade Baileys with two glasses and biscuits" loading="lazy"></div><div><ul class="dishes one"><li><div><h4>Chocolate brownie</h4><p>Vanilla ice cream</p></div><span class="price">7 €</span></li><li><div><h4>Carrot cake</h4><p>Nougat ice cream</p></div><span class="price">8 €</span></li><li><div><h4>Homemade Baileys</h4><p>250 ml</p></div><span class="price">10 €</span></li></ul></div></div><div class="cat" id="m-kids" role="tabpanel" aria-label="Kids"><div class="pic" style="--c:#a9cbe3"><img src="/preview/utopia-la-cala/photos/flamingo.webp" alt="" loading="lazy" style="width:66%"></div><div><ul class="dishes one"><li><div><h4>Fried egg and fries</h4></div><span class="price">8 €</span></li><li><div><h4>Hot dog</h4><p>Fried onion, ketchup, fries</p></div><span class="price">8,50 €</span></li><li><div><h4>Homemade chicken fingers</h4><p>Fries</p></div><span class="price">9,50 €</span></li></ul></div></div>
 </section>
 
-<section class="garden" id="garden" data-z="hours" data-p="day">
+<section class="scene garden" id="garden" data-z="hours" data-p="day">
+ <div class="stars" aria-hidden="true"></div><div class="orb" aria-hidden="true"></div>
  <div class="gwrap">
-  <div class="shots"><img src="/preview/utopia-la-cala/photos/garden-day.webp" alt="The garden from above in daylight, with the painted mural along the stairs" width="720" height="900" loading="lazy"><img src="/preview/utopia-la-cala/photos/garden-night.webp" alt="The same garden at night, with tables lit" width="720" height="900" loading="lazy"></div>
-  <div class="gtxt">
+  <div>
    <h2>One garden, nine hours</h2>
    <div class="clock" aria-hidden="true">17:00</div>
    <p class="phase">Doors open. Start with a quick beer.</p>
    <div class="track"><input type="range" min="0" max="540" step="10" value="0" aria-label="Time of the evening" aria-valuetext="17:00"><span class="disc"></span><span class="seed"></span></div>
    <div class="ticks"><span style="left:0"><b>17:00</b>Open</span><span style="left:5.56%"><b>17:30</b>Kitchen opens</span><span style="left:72.2%"><b>23:30</b>Kitchen closes</span><span><b>02:00</b>Close</span></div>
   </div>
+  <div class="shots"><div><img src="/preview/utopia-la-cala/photos/garden-day.webp" alt="The garden from above in daylight, with the painted mural along the stairs" width="720" height="900" loading="lazy"><img src="/preview/utopia-la-cala/photos/garden-night.webp" alt="The garden at night, with tables lit" width="720" height="900" loading="lazy"></div></div>
  </div>
  <ul class="week" aria-label="Opening hours"><li class="off"><b>Monday</b>Closed</li><li class="off"><b>Tuesday</b>Closed</li><li><b>Wednesday</b>17:00 to 02:00</li><li><b>Thursday</b>17:00 to 02:00</li><li><b>Friday</b>17:00 to 02:00</li><li><b>Saturday</b>17:00 to 02:00</li><li><b>Sunday</b>17:00 to 02:00</li></ul>
 </section>
 
+<div class="visit"><div class="awning" aria-hidden="true"></div>
 <section class="find" id="find" data-z="find">
- <img src="/preview/utopia-la-cala/photos/front.webp" alt="Utopia from the street: the open bar hatch, wooden sign and garden steps" width="1920" height="847" loading="lazy">
- <div class="addr"><h2>Look for the wooden sign on Calle Fuengirola</h2>
- <div><p>C/ Fuengirola s/n, Local 8<br>29649 La Cala de Mijas, Málaga</p><a class="btn" href="https://www.google.com/maps?cid=13178421323865988363" target="_blank" rel="noopener">Get directions</a></div></div>
+ <img src="/preview/utopia-la-cala/photos/front.webp" alt="Utopia from the street: the open bar hatch and the wooden sign" width="1920" height="847" loading="lazy">
+ <div class="card"><h2>Look for the wooden sign</h2><p>C/ Fuengirola s/n, Local 8<br>29649 La Cala de Mijas, Málaga</p><a class="btn" href="https://www.google.com/maps?cid=13178421323865988363" target="_blank" rel="noopener">Get directions</a></div>
 </section>
-
 <section class="contact" id="contact" data-z="contact">
- <h2>Coming tonight? Call us</h2>
+ <h2>Coming tonight?<br>Call us</h2>
  <a class="big" href="tel:+34604347578">604 347 578</a>
  <div class="row"><a class="btn" href="mailto:utopialacala@gmail.com">Email us</a><a class="btn line" href="https://www.instagram.com/utopialacala/" target="_blank" rel="noopener">Instagram</a><a class="btn line" href="https://www.facebook.com/utopialacalademijas" target="_blank" rel="noopener">Facebook</a></div>
 </section>
+</div>
 </main>
 
 <footer>
- <div class="fcols">
-  <p class="quote2">Good company, good music and, of course, good food.</p>
+ <img class="flora" src="/preview/utopia-la-cala/photos/leaves.webp" alt="" width="820" height="666" loading="lazy">
+ <div class="fcols"><div><div class="fword" aria-label="Utopia" role="img"><span>U</span><span>T</span><span class="seed"></span><span>P</span><span>I</span><span>A</span></div><p class="quote2">Good company, good music and, of course, good food.</p></div>
   <div><h3>Explore</h3><ul><li><a href="#about">About</a></li><li><a href="#burgers">Burgers</a></li><li><a href="#menu">Menu</a></li><li><a href="#garden">Garden and hours</a></li><li><a href="https://utopialacala.com/wp-content/uploads/2026/07/Carta-espanol26.pdf" target="_blank" rel="noopener" lang="es">Carta en español (PDF)</a></li></ul></div>
   <div><h3>Visit</h3><ul><li>C/ Fuengirola s/n, Local 8</li><li>29649 La Cala de Mijas</li><li>Wednesday to Sunday</li><li>17:00 to 02:00</li><li>Kitchen 17:30 to 23:30</li></ul></div>
   <div><h3>Talk to us</h3><ul><li><a href="tel:+34604347578">+34 604 347 578</a></li><li><a href="mailto:utopialacala@gmail.com">utopialacala@gmail.com</a></li><li><a href="https://www.instagram.com/utopialacala/" target="_blank" rel="noopener">@utopialacala</a></li><li><a href="mailto:utopialacala@gmail.com?subject=Working%20at%20Utopia">Work with us</a></li></ul></div>
  </div>
- <div class="fword" aria-hidden="true"><span>U</span><span>T</span><span class="seed"></span><span>P</span><span>I</span><span>A</span></div>
  <div class="legal"><span>© Utopia La Cala</span><a href="https://utopialacala.com/en/" target="_blank" rel="noopener">Legal notice, privacy and cookies</a><a href="#top">Back to top</a></div>
 </footer>
 
@@ -333,7 +369,7 @@ footer{background:var(--sun);padding:0 var(--pad) 110px}
  $('.status span:last-child').textContent=open?(min<1050?'Open now, kitchen from 17:30':min<1410?'Open now, kitchen until 23:30':'Open now, drinks until 02:00'):works&&!late?'Opens today at 17:00':(day===6||day<1||(day===1&&late))?'Opens Wednesday at 17:00':day===1?'Opens tomorrow at 17:00':'Opens today at 17:00';
 
  // hero: the seeds of the O open up into the garden
- var hero=$('.hero'),stage=$('.stage'),cv=$('.stage canvas'),cx=cv.getContext('2d'),o=$('.word .o'),letters=[].slice.call(document.querySelectorAll('.word span:not(.o)')),intro=$('.intro'),q1=$('.q1'),q2=$('.q2');
+ var hero=$('.hero'),stage=$('.stage'),cv=$('.stage canvas'),cx=cv.getContext('2d'),o=$('.word .o'),letters=[].slice.call(document.querySelectorAll('.word span:not(.o)')),intro=$('.intro'),q1=$('.q1'),q2=$('.q2'),f1=$('.f1'),f2=$('.f2');
  var N=330,seeds=[];
  for(var n=4;n<N;n++){var r=Math.pow(n/N,.72)*.475;seeds.push([r*Math.cos(n*2.399963),r*Math.sin(n*2.399963),Math.sqrt(2*Math.PI*.72*r*r/n),n*2.399963])}
  var W,H,box,img=new Image(),t0=0,ready=false;
@@ -342,18 +378,19 @@ footer{background:var(--sun);padding:0 var(--pad) 110px}
  function draw(){
   var p=still?0:clamp(-hero.getBoundingClientRect().top/(hero.offsetHeight-H)),k=ease(clamp(p/.72)),up=W/H<.8;
   var bloom=still?1:clamp((performance.now()-t0)/1500);
-  var end=up?Math.min(W*.92,H*.56):Math.min(H*.86,W*.46),D=box.d+(end-box.d)*k,X=box.x+(W/2-box.x)*k,Y=box.y+(H*.5-box.y)*k;
+  var end=up?Math.min(W*.92,H*.56):Math.min(H*.78,W*.44),D=box.d+(end-box.d)*k,X=box.x+(W/2-box.x)*k,Y=box.y+(H*.5-box.y)*k;
   var grow=.7+1.07*Math.pow(k,1.6),turn=(1-k)*-.35+(1-Math.pow(1-bloom,3))*.35-0;
   cx.clearRect(0,0,W,H);cx.save();cx.translate(X,Y);
-  if(k>0){cx.beginPath();cx.arc(0,0,D*.5,0,7);cx.clip()}
+  
+  cx.fillStyle='#f5b731';cx.beginPath();cx.arc(0,0,D*.515*Math.min(1,bloom*1.6),0,7);cx.fill();
   cx.beginPath();
   for(var i=0;i<seeds.length;i++){var s=seeds[i],on=clamp(bloom*2-i/seeds.length);if(!on)continue;
    var h=s[2]*grow*D/2*on*(2-on),a=s[3]+turn,c=Math.cos(turn),q=Math.sin(turn),x=(s[0]*c-s[1]*q)*D,y=(s[0]*q+s[1]*c)*D,u=Math.cos(a)*h,v=Math.sin(a)*h;
    cx.moveTo(x-u+v,y-v-u);cx.lineTo(x+u+v,y+v-u);cx.lineTo(x+u-v,y+v+u);cx.lineTo(x-u-v,y-v+u);cx.closePath()}
   cx.clip();
-  var w=img.width,ih=img.height;cx.drawImage(img,0,(ih-w)*.35,w,w,-D/2,-D/2,D,D);
-  if(k<1){cx.globalCompositeOperation='multiply';cx.globalAlpha=.3*(1-k);cx.fillStyle='#8f8a86';cx.fillRect(-D/2,-D/2,D,D)}cx.restore();
+  var w=img.width,ih=img.height;cx.drawImage(img,0,(ih-w)*.35,w,w,-D/2,-D/2,D,D);cx.restore();
   letters.forEach(function(l,i){var left=i<2;l.style.transform='translateX('+(left?-1:1)*k*W*1.1+'px)'});
+  f1.style.transform='translate('+(-k*30)+'%,'+(-k*110)+'%) scaleX(-1)';f2.style.transform='translate('+k*110+'%,0)';
   var f=clamp(1-p/.2);intro.style.opacity=f;intro.style.visibility=f?'visible':'hidden';
   if(!still){q1.style.opacity=clamp((p-.55)/.12);q2.style.opacity=clamp((p-.66)/.12)}
   if(bloom<1)requestAnimationFrame(draw)}
@@ -364,6 +401,16 @@ footer{background:var(--sun);padding:0 var(--pad) 110px}
  addEventListener('resize',function(){if(ready)relayout()});
  img.onload=function(){(document.fonts?document.fonts.load('40px Bebas'):Promise.resolve()).then(function(){size();o.classList.remove('img');ready=true;t0=performance.now();req()})};
  img.src='/preview/utopia-la-cala/photos/garden-day.webp';req();
+
+ // burgers: hovering one that we have a photo of brings it up
+ var pics=[].slice.call(document.querySelectorAll('.stack img'));
+ function show(i){pics.forEach(function(x,j){x.classList.toggle('on',i===j)})}
+ document.querySelectorAll('.b li').forEach(function(li){li.addEventListener('pointerenter',function(){var n=li.querySelector('h4').textContent.trim();show(n==='Mexican'?1:n==='Classic'?2:0)})});
+
+ // menu tabs
+ var tabs=[].slice.call(document.querySelectorAll('.tabs button'));
+ function pick(i,focus){tabs.forEach(function(t,j){var on=i===j;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;document.getElementById(t.getAttribute('aria-controls')).hidden=!on});if(focus)tabs[i].focus()}
+ tabs.forEach(function(t,i){t.onclick=function(){pick(i)};t.onkeydown=function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d)pick((i+d+tabs.length)%tabs.length,true)}});pick(0);
 
  // garden: drag from five in the afternoon to two in the morning
  var g=$('.garden'),inp=$('.track input'),clock=$('.clock'),ph=$('.phase');
