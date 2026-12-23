@@ -18,3 +18,9 @@ out/
 *.pem
 .tmp-blog-schedule.json
 tsconfig.tsbuildinfo
+
+# Website previews: private lead material, never commit
+leads.csv
+/public/preview/*/brief.md
+/public/preview/*/research/
+/public/preview/*/photos/cut/

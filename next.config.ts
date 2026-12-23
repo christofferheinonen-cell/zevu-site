@@ -13,13 +13,29 @@ const SECURITY_HEADERS = [
   { key: 'Content-Security-Policy', value: "frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'" },
 ]
 
+// Don't also disallow /preview in robots.txt: crawlers must be able to read the noindex.
+const PREVIEW_HEADERS = [
+  { key: 'X-Robots-Tag', value: 'noindex, nofollow' },
+  { key: 'Cache-Control', value: 'public, max-age=300' },
+]
+
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   async headers() {
-    return [{ source: '/:path*', headers: SECURITY_HEADERS }]
+    return [
+      { source: '/:path*', headers: SECURITY_HEADERS },
+      { source: '/preview/:path*', headers: PREVIEW_HEADERS },
+    ]
+  },
+  // Lead previews are plain static pages in public/preview/<slug>/index.html.
+  async rewrites() {
+    return [{ source: '/preview/:slug', destination: '/preview/:slug/index.html' }]
   },
   async redirects() {
-    return RETIRED.map(source => ({ source, destination: '/', permanent: true }))
+    return [
+      ...RETIRED.map(source => ({ source, destination: '/', permanent: true })),
+      { source: '/preview', destination: '/', permanent: false },
+    ]
   },
 }
 

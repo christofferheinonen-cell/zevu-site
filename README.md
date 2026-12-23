@@ -12,6 +12,7 @@ Website studio for restaurants, bars and coffee shops in Spain. Next.js (App Rou
 | `components/site/views/` | Page layouts shared by both languages |
 | `lib/articles/` | Blog articles: model, storage, SEO checklist |
 | `lib/articles/seed/` | Articles shipped in code (one EN + ES pair per file) |
+| `public/preview/<slug>/` | Free website previews for leads, see below |
 | `app/admin/` | Admin panel: articles, enquiries, Analytics, Search Console |
 
 ## Articles
@@ -24,6 +25,30 @@ original" removes the copy.
 Each article has a language, a translation group (links the EN and ES versions for hreflang and the
 language switch), a sector, a focus keyword, SEO title and description, and FAQs (marked up as
 FAQPage). The editor scores each article against an on-page SEO checklist (`lib/articles/seo.ts`).
+
+## Website previews
+
+Free one-page previews for leads, at `https://www.zevu.cc/preview/<slug>`. Plain static HTML, no framework.
+
+**Add one:** create `public/preview/<slug>/index.html` with images in `public/preview/<slug>/photos/`, then
+push to `main`. Slugs use lowercase letters, digits and hyphens; `kit` is taken. Every page needs:
+
+- `<meta charset="utf-8">` and `<meta name="robots" content="noindex,nofollow">` in the head
+- sections marked `data-z="hero"`, `hours`, `menu`, `find` and `contact`
+- before `</body>`:
+  `<script src="/preview/kit/preview-bar.js"></script><script src="/preview/kit/qa.js"></script>`
+- full paths for its own files, e.g. `/preview/<slug>/photos/bar.jpg`. The URL has no trailing slash, so
+  `photos/bar.jpg` would not load.
+- no third-party scripts: previews share an origin with `/admin`, so a script there could act as a signed-in admin.
+
+**Check it:** open `/preview/<slug>?qa=1`. The page title must say `QA:PASS`; otherwise it lists what failed.
+
+**Take one down:** delete `public/preview/<slug>/` and push to `main`. Cached copies can last 5 minutes.
+
+**Private files:** never commit `leads.csv`, or a preview's `brief.md`, `research/` or `photos/cut/`. They are in
+`.gitignore`; don't override it with `git add -f`. Anything committed under `public/` is served publicly.
+
+`public/preview/test/` only tests the setup. Delete it once the first real preview is live.
 
 ## Environment
 
