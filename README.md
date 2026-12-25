@@ -41,7 +41,10 @@ push to `main`. Slugs use lowercase letters, digits and hyphens; `kit` is taken.
   `photos/bar.jpg` would not load.
 - no third-party scripts: previews share an origin with `/admin`, so a script there could act as a signed-in admin.
 
-**Check it:** open `/preview/<slug>?qa=1`. The page title must say `QA:PASS`; otherwise it lists what failed.
+**More pages:** add `public/preview/<slug>/<page>/index.html`, served at `/preview/<slug>/<page>`. Subpages follow the
+same rules, but only need the `data-z="hero"` section.
+
+**Check it:** open `/preview/<slug>?qa=1`, and each subpage the same way. The page title must say `QA:PASS`; otherwise it lists what failed.
 
 **Take one down:** delete `public/preview/<slug>/` and push to `main`. Cached copies can last 5 minutes.
 

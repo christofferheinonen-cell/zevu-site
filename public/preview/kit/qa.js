@@ -3,7 +3,9 @@
 (function () {
   if (new URLSearchParams(location.search).get('qa') !== '1') return;
 
-  var SECTIONS = ['hero', 'hours', 'menu', 'find', 'contact'];
+  // A preview's own subpages (/preview/<slug>/<page>) only need a hero; the front page needs all five.
+  var isSubpage = location.pathname.split('/').filter(Boolean).length > 2;
+  var SECTIONS = isSubpage ? ['hero'] : ['hero', 'hours', 'menu', 'find', 'contact'];
   var MIN_FONT = 12;
   var IMAGE_TIMEOUT = 10000;
 

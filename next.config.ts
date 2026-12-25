@@ -29,7 +29,10 @@ const nextConfig: NextConfig = {
   },
   // Lead previews are plain static pages in public/preview/<slug>/index.html.
   async rewrites() {
-    return [{ source: '/preview/:slug', destination: '/preview/:slug/index.html' }]
+    return [
+      { source: '/preview/:slug', destination: '/preview/:slug/index.html' },
+      { source: '/preview/:slug/:page([a-z0-9-]+)', destination: '/preview/:slug/:page/index.html' },
+    ]
   },
   async redirects() {
     return [
