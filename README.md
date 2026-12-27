@@ -72,7 +72,8 @@ same rules, but only need the `data-z="hero"` section.
 A contact or demo form accepted by the server sends the GA4 event `generate_lead`, and a click on a
 WhatsApp link sends `whatsapp_click` (`lib/ga.ts`), only if the visitor accepted analytics cookies. Use
 `WhatsAppLink` or `WhatsAppButton` (`components/site/WhatsApp.tsx`) for every WhatsApp link.
-With marketing consent the Meta Pixel gets `Lead` for a demo form and `Contact` for a WhatsApp click. `/admin/analytics` shows it by channel, landing page and
+With marketing consent the Meta Pixel gets `Lead` for a demo form and `Contact` for a WhatsApp click,
+plus the custom event `Enquiry` for both, so ads can optimise for the two together. `/admin/analytics` shows it by channel, landing page and
 conversion page, together with any other event marked as a key event in GA4.
 
 ## Develop
