@@ -31,6 +31,11 @@ export function trackLead() {
   if (active) fbq('track', 'Lead')
 }
 
+/** A WhatsApp link was clicked. Kept apart from Lead: a click is not a sent message. */
+export function trackContact() {
+  if (active) fbq('track', 'Contact')
+}
+
 /** Consent withdrawn: stop events and cookie writes from the loaded script. */
 export function stopPixel() {
   active = false

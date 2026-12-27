@@ -17,6 +17,8 @@ export interface DemoContent {
   from: string
   /** Floating bar on blog pages. */
   bar: { text: string; sub: string; cta: string; ctaShort: string; close: string }
+  /** WhatsApp option above the form. `message` is prefilled in the chat; the visitor completes and sends it. */
+  whatsapp: { title: string; sub: string; cta: string; message: string }
   form: {
     title: string
     kind: string
@@ -59,6 +61,12 @@ const en: DemoContent = {
   guarantee: 'You pay nothing to see your demo. If you don’t like it, you don’t pay, and we delete it.',
   from: 'If you go ahead, packages start at {price}.',
   bar: { text: 'See your new website in 24 hours.', sub: 'Free demo. Don’t like it? Don’t pay.', cta: 'Get my free demo', ctaShort: 'Free demo', close: 'Close' },
+  whatsapp: {
+    title: 'Prefer WhatsApp?',
+    sub: 'The message is already written. Or use the form below.',
+    cta: 'Ask on WhatsApp',
+    message: 'Hi Zevu! I’d like a free demo of my new website.\n\nBusiness name: \nWebsite, Instagram or Google Maps: ',
+  },
   form: {
     title: 'Get my free demo',
     kind: 'What kind of place?',
@@ -102,6 +110,12 @@ const es: DemoContent = {
   guarantee: 'Ver tu demo no cuesta nada. Si no te gusta, no pagas y la borramos.',
   from: 'Si seguimos adelante, los paquetes empiezan en {price}.',
   bar: { text: 'Ve tu nueva web en 24 horas.', sub: 'Demo gratis. ¿No te gusta? No pagas.', cta: 'Quiero mi demo', ctaShort: 'Demo gratis', close: 'Cerrar' },
+  whatsapp: {
+    title: '¿Prefieres WhatsApp?',
+    sub: 'El mensaje ya está escrito. O usa el formulario de abajo.',
+    cta: 'Pídela por WhatsApp',
+    message: '¡Hola, Zevu! Quiero una demo gratis de mi nueva web.\n\nNombre del local: \nWeb, Instagram o Google Maps: ',
+  },
   form: {
     title: 'Quiero mi demo gratis',
     kind: '¿Qué tipo de local?',

@@ -47,11 +47,11 @@ export default function DemoView({ locale }: { locale: Locale }) {
           </div>
           <div className="zv-demo-formcol">
             <div>
-              <DemoForm f={d.form} locale={locale} types={c.contact.types} />
               <div className="zv-demo-wa">
-                <span>{c.contact.skip}</span>
-                <WhatsAppButton label={c.contact.whatsapp} variant="light" />
+                <p><b>{d.whatsapp.title}</b> {d.whatsapp.sub}</p>
+                <WhatsAppButton label={d.whatsapp.cta} message={d.whatsapp.message} />
               </div>
+              <DemoForm f={d.form} locale={locale} types={c.contact.types} />
             </div>
           </div>
           <div className="zv-demo-more">

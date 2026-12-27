@@ -890,7 +890,9 @@ body:has(.zv)::before { display: none; }
 .zv-foot-legal a, .zv-cookie-settings { color: rgba(251, 248, 242, 0.75); transition: color 0.3s; }
 .zv-foot-legal a:hover, .zv-cookie-settings:hover { color: var(--saffron); }
 .zv-cookie-settings { font: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
-.zv-demo-wa { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 12px 18px; margin-top: 22px; font-size: 15px; color: var(--ink-2); }
+.zv-demo-wa { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px 24px; margin-bottom: 24px; }
+.zv-demo-wa p { flex: 1 1 220px; font-size: 15px; color: var(--ink-2); }
+.zv-demo-wa b { display: block; font-size: 17px; color: var(--ink); }
 .zv-demo-foot-links { display: flex; flex-wrap: wrap; gap: 6px 18px; }
 .zv-demo-foot .zv-cookie-settings { color: inherit; }
 .zv-demo-foot .zv-cookie-settings:hover { color: var(--tomato); }
