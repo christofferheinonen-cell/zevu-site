@@ -14,8 +14,8 @@ export const averageSpend: Article[] = [
     metaDescription: 'How to increase average spend per guest without raising prices: menu layout, descriptions, pairings, set menus and how your team suggests extras.',
     focusKeyword: 'increase average spend',
     excerpt: 'Filling more tables is hard. Earning a little more from each one is often easier. Here’s how menu design and small habits raise average spend without feeling pushy.',
-    publishAt: '2027-01-07T09:10:00.000Z',
-    updatedAt: '2027-01-07T09:10:00.000Z',
+    publishAt: '2027-01-04T09:10:00.000Z',
+    updatedAt: '2027-01-04T09:10:00.000Z',
     body: `
 <p><strong>Short answer:</strong> to increase average spend, make it easy for guests to discover the dishes you most want to sell, suggest natural additions like a starter to share, a pairing or a dessert, and offer set menus that feel like good value. A clear, well-designed menu and a team that recommends with confidence do more than raising prices.</p>
 
@@ -72,8 +72,8 @@ export const averageSpend: Article[] = [
     metaDescription: 'Cómo subir el ticket medio por cliente sin subir precios: diseño de la carta, descripciones, maridajes, menús cerrados y cómo sugiere extras tu equipo.',
     focusKeyword: 'subir el ticket medio',
     excerpt: 'Llenar más mesas cuesta. Ganar un poco más con cada una suele ser más fácil. Así el diseño de la carta y algunos hábitos suben el ticket medio sin resultar pesados.',
-    publishAt: '2027-01-07T09:15:00.000Z',
-    updatedAt: '2027-01-07T09:15:00.000Z',
+    publishAt: '2027-01-04T09:15:00.000Z',
+    updatedAt: '2027-01-04T09:15:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> para subir el ticket medio, pon fácil que el cliente descubra los platos que más te interesa vender, sugiere añadidos naturales como un entrante para compartir, un maridaje o un postre, y ofrece menús cerrados que parezcan una buena compra. Una carta clara y bien diseñada y un equipo que recomienda con seguridad hacen más que subir precios.</p>
 

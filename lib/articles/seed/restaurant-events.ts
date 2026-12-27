@@ -14,8 +14,8 @@ export const restaurantEvents: Article[] = [
     metaDescription: 'Restaurant events that bring guests in: which formats work, how to price them, how to take bookings, and how to promote them so they actually sell out.',
     focusKeyword: 'restaurant events',
     excerpt: 'A good event fills a quiet night and gives people a story to tell. A badly promoted one fills a WhatsApp group with apologies. Here’s how to run restaurant events that sell.',
-    publishAt: '2027-01-04T09:20:00.000Z',
-    updatedAt: '2027-01-04T09:20:00.000Z',
+    publishAt: '2027-01-03T09:10:00.000Z',
+    updatedAt: '2027-01-03T09:10:00.000Z',
     body: `
 <p><strong>Short answer:</strong> restaurant events work when they are easy to understand, happen regularly, can be booked in advance, and are promoted where guests decide: Google, Instagram and your website. Choose one or two formats that suit your place, run them on a fixed calendar, and sell places ahead so you know how many to cook for.</p>
 
@@ -74,8 +74,8 @@ export const restaurantEvents: Article[] = [
     metaDescription: 'Eventos en tu restaurante que atraen clientes: qué formatos funcionan, cómo ponerles precio, cómo recibir reservas y cómo promocionarlos para llenarlos.',
     focusKeyword: 'eventos en tu restaurante',
     excerpt: 'Un buen evento llena una noche floja y da a la gente algo que contar. Uno mal promocionado llena un grupo de WhatsApp de disculpas. Así se organizan eventos que se venden.',
-    publishAt: '2027-01-04T09:25:00.000Z',
-    updatedAt: '2027-01-04T09:25:00.000Z',
+    publishAt: '2027-01-03T09:15:00.000Z',
+    updatedAt: '2027-01-03T09:15:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> los eventos en tu restaurante funcionan cuando se entienden fácil, se repiten, se pueden reservar con antelación y se anuncian donde el cliente decide: Google, Instagram y tu web. Elige uno o dos formatos que encajen con tu local, sigue un calendario fijo y vende las plazas antes, para saber para cuántos cocinar.</p>
 

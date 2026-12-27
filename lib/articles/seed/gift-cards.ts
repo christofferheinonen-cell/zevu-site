@@ -14,8 +14,8 @@ export const giftCards: Article[] = [
     metaDescription: 'How to sell restaurant gift cards online: experiences rather than amounts, the dates that sell, clear terms, and how to make buying one take under a minute.',
     focusKeyword: 'restaurant gift cards',
     excerpt: 'Gift cards bring money in before the guest arrives, and often bring new guests too. Here’s how to sell more of them, starting with Valentine’s Day, Father’s Day and Mother’s Day.',
-    publishAt: '2027-01-11T09:10:00.000Z',
-    updatedAt: '2027-01-11T09:10:00.000Z',
+    publishAt: '2026-12-29T09:10:00.000Z',
+    updatedAt: '2026-12-29T09:10:00.000Z',
     body: `
 <p><strong>Short answer:</strong> to sell more restaurant gift cards, sell experiences rather than amounts, make them buyable online in under a minute with instant delivery by email, promote them before the dates people buy gifts, and state the terms clearly. A gift card is often a new guest brought to you by an existing one.</p>
 
@@ -73,8 +73,8 @@ export const giftCards: Article[] = [
     metaDescription: 'Cómo vender tarjetas regalo de tu restaurante online: experiencias en vez de importes, las fechas que venden, condiciones claras y compra en menos de un minuto.',
     focusKeyword: 'tarjetas regalo',
     excerpt: 'Las tarjetas regalo traen dinero antes de que llegue el cliente, y a menudo clientes nuevos. Así puedes vender más, empezando por San Valentín, el Día del Padre y el Día de la Madre.',
-    publishAt: '2027-01-11T09:15:00.000Z',
-    updatedAt: '2027-01-11T09:15:00.000Z',
+    publishAt: '2026-12-29T09:15:00.000Z',
+    updatedAt: '2026-12-29T09:15:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> para vender más tarjetas regalo, vende experiencias en vez de importes, que se puedan comprar online en menos de un minuto y lleguen al momento por email, promociónalas antes de las fechas en que la gente regala y explica las condiciones con claridad. Una tarjeta regalo suele ser un cliente nuevo que te trae uno que ya tienes.</p>
 

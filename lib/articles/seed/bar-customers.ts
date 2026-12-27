@@ -14,8 +14,8 @@ export const barCustomers: Article[] = [
     metaDescription: 'How to attract customers to a bar from Monday to Thursday: a reason to come, a fixed weekly calendar, a good happy hour, and making sure people hear about it.',
     focusKeyword: 'attract customers to a bar',
     excerpt: 'Friday sells itself. Tuesday needs a reason. Here’s how to build a weekly rhythm that brings people back, and how to make sure they know what’s on tonight.',
-    publishAt: '2026-12-28T09:20:00.000Z',
-    updatedAt: '2026-12-28T09:20:00.000Z',
+    publishAt: '2026-12-30T09:10:00.000Z',
+    updatedAt: '2026-12-30T09:10:00.000Z',
     body: `
 <p><strong>Short answer:</strong> to attract customers to a bar on weeknights, give each quiet night one clear reason to come, repeat it every week so it becomes a habit, and put “what’s on tonight” where people decide: Google, Instagram stories and your website. A bar that is predictable in a good way gets regulars.</p>
 
@@ -74,8 +74,8 @@ export const barCustomers: Article[] = [
     metaDescription: 'Cómo atraer clientes a un bar de lunes a jueves: un motivo para venir, un calendario semanal fijo, un happy hour bien hecho y que la gente se entere.',
     focusKeyword: 'atraer clientes a un bar',
     excerpt: 'El viernes se vende solo. El martes necesita un motivo. Así puedes crear un ritmo semanal que haga volver a la gente, y que sepa qué hay esta noche.',
-    publishAt: '2026-12-28T09:25:00.000Z',
-    updatedAt: '2026-12-28T09:25:00.000Z',
+    publishAt: '2026-12-30T09:15:00.000Z',
+    updatedAt: '2026-12-30T09:15:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> para atraer clientes a un bar entre semana, dale a cada noche floja un motivo claro, repítelo cada semana para que se convierta en costumbre y pon “qué hay esta noche” donde la gente decide: Google, las historias de Instagram y tu web. Un bar previsible, en el buen sentido, tiene habituales.</p>
 

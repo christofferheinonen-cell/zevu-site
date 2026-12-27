@@ -14,8 +14,8 @@ export const chatgptRecommendations: Article[] = [
     metaDescription: 'How to get your restaurant recommended by ChatGPT and other AI assistants: what these tools look at, what you can influence and what to fix first.',
     focusKeyword: 'recommended by ChatGPT',
     excerpt: '“Where should we eat tonight near the old town?” More and more guests ask an AI assistant instead of searching. Nobody can guarantee a mention, but you can make your place much easier to recommend.',
-    publishAt: '2026-12-31T09:20:00.000Z',
-    updatedAt: '2026-12-31T09:20:00.000Z',
+    publishAt: '2027-01-01T09:10:00.000Z',
+    updatedAt: '2027-01-01T09:10:00.000Z',
     body: `
 <p><strong>Short answer:</strong> nobody can promise that your restaurant will be recommended by ChatGPT or any other AI assistant. These tools build answers from what is published about you: your website, your Google listing, reviews, and mentions in guides and articles. Make that information clear, consistent and easy to quote, and you improve your chances.</p>
 
@@ -74,8 +74,8 @@ export const chatgptRecommendations: Article[] = [
     metaDescription: 'Cómo aparecer en ChatGPT y otros asistentes de IA cuando buscan dónde comer: qué miran estas herramientas, qué puedes influir y qué arreglar primero.',
     focusKeyword: 'aparecer en ChatGPT',
     excerpt: '“¿Dónde cenamos esta noche cerca del casco antiguo?” Cada vez más clientes se lo preguntan a un asistente de IA en vez de buscar. Nadie puede garantizar una mención, pero sí puedes ponérselo mucho más fácil.',
-    publishAt: '2026-12-31T09:25:00.000Z',
-    updatedAt: '2026-12-31T09:25:00.000Z',
+    publishAt: '2027-01-01T09:15:00.000Z',
+    updatedAt: '2027-01-01T09:15:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> nadie puede prometerte aparecer en ChatGPT ni en otro asistente de IA. Estas herramientas construyen sus respuestas con lo que hay publicado sobre ti: tu web, tu ficha de Google, las reseñas y las menciones en guías y artículos. Si esa información es clara, coherente y fácil de citar, mejoras tus posibilidades.</p>
 
