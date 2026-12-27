@@ -36,6 +36,10 @@ export const OWNER = {
 export const GA_MEASUREMENT_ID =
   process.env.NEXT_PUBLIC_GA_ID ?? 'G-38XEQS2TW3'
 
+/** Meta Pixel ID (overridable via NEXT_PUBLIC_META_PIXEL_ID; set it empty to turn the pixel off). */
+export const META_PIXEL_ID =
+  process.env.NEXT_PUBLIC_META_PIXEL_ID ?? '1694411069364257'
+
 /** Build an absolute URL from a site-relative path. */
 export function absoluteUrl(path = '/'): string {
   const clean = path.startsWith('/') ? path : `/${path}`

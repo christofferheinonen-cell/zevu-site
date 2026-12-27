@@ -82,7 +82,7 @@ export function PrivacyEs() {
       <h3>Clientes</h3>
       <p>Si contratas nuestros servicios, tratamos además los datos necesarios para prestarlos y facturarlos: datos de contacto y de facturación, los contenidos que nos envías para tu web y nuestras comunicaciones.</p>
       <h3>Datos técnicos</h3>
-      <p>Como en cualquier web, nuestro proveedor de alojamiento recibe tu dirección IP, los datos de tu navegador y las páginas que solicitas, para servir el sitio y protegerlo frente a abusos. Al enviar un formulario se guarda durante 10 minutos un resumen irreversible (hash) de tu dirección IP para limitar los envíos repetidos. Solo si lo consientes, Google Analytics recoge información sobre tu visita (consulta la <Link href={legalPath('es', 'cookies')}>política de cookies</Link>).</p>
+      <p>Como en cualquier web, nuestro proveedor de alojamiento recibe tu dirección IP, los datos de tu navegador y las páginas que solicitas, para servir el sitio y protegerlo frente a abusos. Al enviar un formulario se guarda durante 10 minutos un resumen irreversible (hash) de tu dirección IP para limitar los envíos repetidos. Solo si lo consientes, Google Analytics y el píxel de Meta recogen información sobre tu visita (consulta la <Link href={legalPath('es', 'cookies')}>política de cookies</Link>). Si aceptas las cookies de marketing, Meta recibe las páginas que visitas, tu dirección IP, los datos de tu navegador, los identificadores de sus cookies y el hecho de que se ha enviado una solicitud de demo. No enviamos a Meta nada de lo que escribes en nuestros formularios.</p>
       <h3>WhatsApp y correo electrónico</h3>
       <p>Si nos escribes por correo electrónico o por WhatsApp, recibimos tus datos de contacto y lo que nos envíes.</p>
 
@@ -97,6 +97,7 @@ export function PrivacyEs() {
             <tr><td>Llevar la contabilidad y conservar las facturas</td><td>Cumplimiento de obligaciones legales, en particular la normativa contable y tributaria finlandesa (art. 6.1.c)</td></tr>
             <tr><td>Mantener la seguridad del sitio, evitar el spam y el abuso de los formularios, y defendernos frente a reclamaciones</td><td>Interés legítimo en proteger el sitio web y nuestra actividad (art. 6.1.f)</td></tr>
             <tr><td>Medir las visitas con Google Analytics</td><td>Tu consentimiento (art. 6.1.a), que puedes retirar en cualquier momento</td></tr>
+            <tr><td>Medir y mejorar nuestros anuncios en Facebook e Instagram con el píxel de Meta</td><td>Tu consentimiento (art. 6.1.a), que puedes retirar en cualquier momento</td></tr>
           </tbody>
         </table>
       </div>
@@ -113,11 +114,13 @@ export function PrivacyEs() {
         <li><strong>Google Ireland Limited</strong> (Google Workspace, Gmail): buzón de correo de hey@zevu.cc y de los avisos de los formularios. Contiene los correos que nos envías y el aviso de cada formulario.</li>
         <li><strong>Stripe Payments Europe, Limited</strong> (Irlanda) y <strong>Stripe, LLC</strong> (EE. UU.): facturación y cobros a clientes. Para algunas finalidades, como la prevención del fraude y el cumplimiento de sus propias obligaciones legales, Stripe actúa como responsable independiente conforme a <a href="https://stripe.com/es/privacy" target="_blank" rel="noreferrer">su propia política de privacidad</a>.</li>
       </ul>
+      <p>Si aceptas las cookies de marketing, <strong>Meta Platforms Ireland Limited</strong> (Irlanda) recibe también datos de tu visita a través del píxel de Meta, para medir y mejorar nuestros anuncios. Meta utiliza además estos datos para sus propias finalidades, según explica en <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noreferrer">su política de privacidad</a>.</p>
       <p>Si nos contactas por WhatsApp, tus mensajes se tratan por WhatsApp (Meta) conforme a sus propias condiciones y política de privacidad.</p>
       <p>Podremos comunicar datos a las administraciones públicas, como la administración tributaria, cuando exista una obligación legal.</p>
 
       <h2>5. Transferencias internacionales</h2>
       <p>Vercel, Upstash, Resend, Google y Stripe tienen su sede en Estados Unidos o pertenecen a grupos con sede en ese país, por lo que tus datos pueden transferirse allí o ser accesibles desde allí, aunque se almacenen en la UE. Todos ellos están adheridos al Marco de Privacidad de Datos UE-EE. UU. (EU-U.S. Data Privacy Framework), respecto del cual la Comisión Europea ha adoptado una decisión de adecuación (art. 45 RGPD). Sus contratos de encargo incluyen además, como garantía adicional, las cláusulas contractuales tipo aprobadas por la Comisión Europea (art. 46 RGPD). Puedes solicitarnos una copia de estas garantías en <Mail />.</p>
+      <p>Si aceptas las cookies de marketing, Meta puede transferir datos a Meta Platforms, Inc., en Estados Unidos, también adherida al Marco de Privacidad de Datos UE-EE. UU.</p>
 
       <h2>6. Plazos de conservación</h2>
       <ul>
@@ -126,7 +129,7 @@ export function PrivacyEs() {
         <li><strong>Datos de clientes y contables:</strong> durante la vigencia del contrato y, después, durante los plazos que exige la Ley de Contabilidad finlandesa (kirjanpitolaki 1336/1997, capítulo 2, artículo 10): 10 años para los libros contables y las cuentas anuales, y 6 años para los justificantes, como las facturas, contados desde el final del año en que terminó el ejercicio. El resto de datos de clientes se conserva mientras puedan derivarse responsabilidades del contrato y después se suprime.</li>
         <li><strong>Resúmenes de direcciones IP para limitar envíos:</strong> 10 minutos.</li>
         <li><strong>Registros del alojamiento:</strong> el breve plazo que fija Vercel por motivos de seguridad y funcionamiento.</li>
-        <li><strong>Datos de análisis:</strong> consulta la <Link href={legalPath('es', 'cookies')}>política de cookies</Link>.</li>
+        <li><strong>Cookies de análisis y de marketing:</strong> consulta la <Link href={legalPath('es', 'cookies')}>política de cookies</Link>.</li>
       </ul>
 
       <h2>7. Tus derechos</h2>
@@ -138,7 +141,7 @@ export function PrivacyEs() {
         <li><strong>limitación</strong> del tratamiento, por ejemplo mientras se comprueba una reclamación</li>
         <li><strong>oposición</strong> al tratamiento basado en el interés legítimo</li>
         <li><strong>portabilidad</strong>: recibir los datos que nos facilitaste en un formato estructurado y de lectura mecánica, o que los transmitamos a otro responsable</li>
-        <li><strong>retirada del consentimiento</strong> en cualquier momento, sin que ello afecte a la licitud del tratamiento anterior. Para las cookies de análisis, usa <CookieSettingsButton label="Configurar cookies" className="zv-inline-btn" />.</li>
+        <li><strong>retirada del consentimiento</strong> en cualquier momento, sin que ello afecte a la licitud del tratamiento anterior. Para las cookies de análisis y de marketing, usa <CookieSettingsButton label="Configurar cookies" className="zv-inline-btn" />, enlace que también está en el pie de todas las páginas.</li>
       </ul>
       <p>Para ejercerlos, escríbenos a <Mail /> indicando el derecho que quieres ejercer. Podremos pedirte que acredites tu identidad. Te responderemos en el plazo de un mes, prorrogable dos meses más en solicitudes complejas, en cuyo caso te explicaremos el motivo.</p>
 
@@ -163,29 +166,35 @@ export function CookiesEs() {
       <p>Las cookies son pequeños archivos que una web guarda en tu navegador. Los navegadores tienen además sistemas de almacenamiento similares, llamados localStorage y sessionStorage. Esta política, elaborada conforme al artículo 22.2 de la LSSI-CE y a la Guía sobre el uso de las cookies de la Agencia Española de Protección de Datos, enumera todo lo que zevu.cc guarda en tu navegador.</p>
 
       <h2>1. Qué utilizamos</h2>
-      <p>Solo utilizamos almacenamiento estrictamente necesario y, si lo aceptas, Google Analytics. No usamos cookies publicitarias ni de redes sociales, ni insertamos mapas, vídeos o publicaciones de redes sociales que instalen sus propias cookies. Las tipografías se sirven desde nuestra propia web, no desde los servidores de Google.</p>
+      <p>Solo utilizamos almacenamiento estrictamente necesario y, si los aceptas, Google Analytics (análisis) y el píxel de Meta (marketing). No insertamos mapas, vídeos ni publicaciones de redes sociales que instalen sus propias cookies. Las tipografías se sirven desde nuestra propia web, no desde los servidores de Google.</p>
       <div className="zv-table">
         <table>
           <thead><tr><th>Nombre</th><th>Proveedor</th><th>Finalidad</th><th>Duración</th><th>Tipo</th></tr></thead>
           <tbody>
-            <tr><td><code>{CONSENT_KEY}</code></td><td>Zevu (zevu.cc)</td><td>Recuerda si has aceptado o rechazado las cookies de análisis, para no preguntarte en cada página.</td><td>{CONSENT_MONTHS} meses; después volvemos a preguntar</td><td>localStorage, propia. Técnica, estrictamente necesaria.</td></tr>
+            <tr><td><code>{CONSENT_KEY}</code></td><td>Zevu (zevu.cc)</td><td>Recuerda si has aceptado o rechazado las cookies de análisis y de marketing, para no preguntarte en cada página.</td><td>{CONSENT_MONTHS} meses; después volvemos a preguntar</td><td>localStorage, propia. Técnica, estrictamente necesaria.</td></tr>
             <tr><td><code>zv-demobar-closed</code></td><td>Zevu (zevu.cc)</td><td>Recuerda que has cerrado la barra de la demo gratuita en el blog.</td><td>Hasta que cierras la pestaña</td><td>sessionStorage, propia. Técnica, solicitada por ti.</td></tr>
             <tr><td><code>zevu_admin</code></td><td>Zevu (zevu.cc)</td><td>Mantiene la sesión del administrador del sitio en el área de administración. Nunca se instala a los visitantes.</td><td>7 días o hasta cerrar sesión</td><td>Cookie propia. Técnica, estrictamente necesaria.</td></tr>
             <tr><td><code>_ga</code></td><td>Google (Google Analytics)</td><td>Distingue a los visitantes para contar las visitas y saber qué páginas se usan.</td><td>2 años</td><td>Cookie instalada en zevu.cc por el código de Google. De análisis. <strong>Solo con tu consentimiento.</strong></td></tr>
             <tr><td><code>{gaCookie}</code></td><td>Google (Google Analytics)</td><td>Mantiene el estado de tu visita (sesión) para Google Analytics.</td><td>2 años</td><td>Cookie instalada en zevu.cc por el código de Google. De análisis. <strong>Solo con tu consentimiento.</strong></td></tr>
+            <tr><td><code>_fbp</code></td><td>Meta (píxel de Meta)</td><td>Identifica tu navegador para medir y mejorar nuestros anuncios en Facebook e Instagram.</td><td>Unos 90 días</td><td>Cookie instalada en zevu.cc por el código de Meta. De marketing. <strong>Solo con tu consentimiento.</strong></td></tr>
+            <tr><td><code>_fbc</code></td><td>Meta (píxel de Meta)</td><td>Recuerda el clic en el anuncio que te trajo aquí. Solo se instala si llegas desde un enlace de Facebook o Instagram.</td><td>Unos 90 días</td><td>Cookie instalada en zevu.cc por el código de Meta. De marketing. <strong>Solo con tu consentimiento.</strong></td></tr>
           </tbody>
         </table>
       </div>
 
       <h2>2. Tu elección</h2>
-      <p>En tu primera visita, un aviso te pregunta si aceptas las cookies de análisis. Hasta que pulses <strong>Aceptar</strong>, Google Analytics no se carga ni instala ninguna cookie. Si pulsas <strong>Rechazar</strong>, o ignoras el aviso, la web funciona exactamente igual.</p>
-      <p>Puedes cambiar tu elección en cualquier momento en <CookieSettingsButton label="Configurar cookies" className="zv-inline-btn" />, enlace que también está en el pie de todas las páginas. Si retiras el consentimiento, borramos las cookies de Google Analytics y dejamos de cargarlo.</p>
+      <p>En tu primera visita, un aviso te permite aceptar todo, rechazar todo o elegir. Análisis y marketing son elecciones independientes, y ambas están desactivadas hasta que las actives. Hasta que aceptes el análisis, Google Analytics no se carga ni instala ninguna cookie. Hasta que aceptes el marketing, el píxel de Meta no se carga, no instala ninguna cookie ni envía nada a Meta. Si pulsas <strong>Rechazar todo</strong>, o ignoras el aviso, la web funciona exactamente igual.</p>
+      <p>Puedes cambiar cada elección en cualquier momento en <CookieSettingsButton label="Configurar cookies" className="zv-inline-btn" />, enlace que también está en el pie de todas las páginas. Si retiras el consentimiento, borramos las cookies de Google Analytics o de Meta indicadas arriba y dejamos de cargar esa herramienta.</p>
       <p>También puedes bloquear o eliminar las cookies desde la configuración de tu navegador. Si bloqueas el almacenamiento técnico, es posible que la web no recuerde tus preferencias.</p>
 
       <h2>3. Google Analytics</h2>
       <p>Google Analytics es un servicio de Google Ireland Limited (Gordon House, Barrow Street, Dublín 4, Irlanda). Los datos pueden transferirse a Google LLC, en Estados Unidos, adherida al Marco de Privacidad de Datos UE-EE. UU. Google Analytics 4 no registra ni almacena direcciones IP. Más información en la <a href="https://policies.google.com/privacy?hl=es" target="_blank" rel="noreferrer">política de privacidad de Google</a> y en <a href="https://policies.google.com/technologies/partner-sites?hl=es" target="_blank" rel="noreferrer">cómo utiliza Google los datos de los sitios que usan sus servicios</a>. Hemos configurado Google Analytics para conservar los datos de las visitas durante 2 meses; transcurrido ese plazo, Google los elimina.</p>
 
-      <h2>4. Más información</h2>
+      <h2>4. Píxel de Meta</h2>
+      <p>Si aceptas las cookies de marketing, utilizamos el píxel de Meta, un servicio de Meta Platforms Ireland Limited (Merrion Road, Dublín 4, D04 X2K5, Irlanda), para medir y mejorar nuestros anuncios en Facebook e Instagram. Indica a Meta qué páginas visitas y que se ha enviado una solicitud de demo, junto con tu dirección IP, los datos de tu navegador y los identificadores de las cookies anteriores. No enviamos a Meta tu nombre, correo electrónico, teléfono, nombre del negocio, enlace ni mensaje.</p>
+      <p>Meta puede vincular esta información a tu cuenta de Facebook o Instagram, puede usar sus propias cookies en facebook.com y utiliza además los datos para sus propias finalidades. Los datos pueden transferirse a Meta Platforms, Inc., en Estados Unidos, adherida al Marco de Privacidad de Datos UE-EE. UU. Más información en la <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noreferrer">política de privacidad de Meta</a> y en <a href="https://www.facebook.com/privacy/policies/cookies" target="_blank" rel="noreferrer">su política de cookies</a>.</p>
+
+      <h2>5. Más información</h2>
       <p>El tratamiento de datos personales en general se explica en la <Link href={legalPath('es', 'privacy')}>política de privacidad</Link>. Dudas: <Mail />.</p>
     </>
   )

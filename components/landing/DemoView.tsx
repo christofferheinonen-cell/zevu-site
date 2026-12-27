@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { fraunces, interTight } from '@/lib/fonts'
 import { getContent, pathFor, type Locale } from '@/lib/content'
 import { DEMO, demoPath } from '@/lib/content/demo'
-import { CONTACT_EMAIL, GA_MEASUREMENT_ID, PHONE_DISPLAY, WHATSAPP_NUMBER } from '@/lib/seo'
+import { CONTACT_EMAIL, GA_MEASUREMENT_ID, META_PIXEL_ID, PHONE_DISPLAY, WHATSAPP_NUMBER } from '@/lib/seo'
 import { LEGAL_UI, legalPath } from '@/lib/content/legal'
 import { CookieSettingsButton } from '@/components/site/CookieConsent'
 import DemoForm from './DemoForm'
@@ -78,7 +78,7 @@ export default function DemoView({ locale }: { locale: Locale }) {
           <CookieSettingsButton label={l.settings} />
         </nav>
       </footer>
-      {GA_MEASUREMENT_ID ? <CookieConsent locale={locale} gaId={GA_MEASUREMENT_ID} /> : null}
+      {GA_MEASUREMENT_ID || META_PIXEL_ID ? <CookieConsent locale={locale} gaId={GA_MEASUREMENT_ID} pixelId={META_PIXEL_ID} /> : null}
     </div>
   )
 }

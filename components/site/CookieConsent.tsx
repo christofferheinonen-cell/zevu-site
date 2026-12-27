@@ -1,89 +1,120 @@
 'use client'
 import Script from 'next/script'
 import Link from 'next/link'
-import { useEffect, useState } from 'react'
-import { CONSENT_KEY, CONSENT_MONTHS, LEGAL_UI, legalPath } from '@/lib/content/legal'
+import { useEffect, useRef, useState } from 'react'
+import { clearRefusedCookies, readConsent, writeConsent, type Consent } from '@/lib/consent'
+import { CONSENT_KEY, LEGAL_UI, legalPath } from '@/lib/content/legal'
 import type { Locale } from '@/lib/content'
+import { stopPixel } from '@/lib/meta-pixel'
+import MetaPixel from './MetaPixel'
 
-type Choice = 'granted' | 'denied'
 export const OPEN_EVENT = 'zv:cookie-settings'
-
-function readChoice(): Choice | null {
-  try {
-    const raw = localStorage.getItem(CONSENT_KEY)
-    if (!raw) return null
-    const { v, t } = JSON.parse(raw) as { v: Choice; t: number }
-    const maxAge = CONSENT_MONTHS * 30 * 24 * 3600 * 1000
-    if ((v !== 'granted' && v !== 'denied') || !t || Date.now() - t > maxAge) return null
-    return v
-  } catch {
-    return null
-  }
-}
-
-/** Remove Google Analytics cookies (_ga, _ga_<id>) on this host and its parent domains. */
-function clearAnalyticsCookies() {
-  const names = document.cookie.split(';').map(c => c.split('=')[0].trim()).filter(n => n === '_ga' || n.startsWith('_ga_'))
-  const parts = location.hostname.split('.')
-  const domains = [''] // host-only
-  for (let i = 0; i < parts.length - 1; i++) domains.push(`; domain=.${parts.slice(i).join('.')}`)
-  for (const n of names) for (const d of domains) document.cookie = `${n}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/${d}`
-}
+const NONE: Consent = { analytics: false, marketing: false }
 
 /**
- * Cookie banner (AEPD guidance): Google Analytics is not loaded, and sets no
- * cookies, until the visitor clicks Accept. Accept and Reject have equal
- * weight. The choice is kept for CONSENT_MONTHS, and the footer's "Cookie
- * settings" link reopens the banner to change it.
+ * Cookie banner (AEPD guidance): Google Analytics and the Meta Pixel are not
+ * loaded, and set no cookies, until the visitor agrees to each purpose. Accept
+ * all and Reject all have equal weight. The choice is kept for CONSENT_MONTHS,
+ * and the footer's "Cookie settings" link opens the choices to change them.
  */
-export default function CookieConsent({ locale, gaId }: { locale: Locale; gaId: string }) {
+export default function CookieConsent({ locale, gaId, pixelId }: { locale: Locale; gaId: string; pixelId: string }) {
   const t = LEGAL_UI[locale].banner
-  const [choice, setChoice] = useState<Choice | null>(null)
-  const [open, setOpen] = useState(false)
+  const [consent, setConsent] = useState<Consent | null>(null)
+  const [view, setView] = useState<'closed' | 'intro' | 'choose'>('closed')
+  const [draft, setDraft] = useState<Consent>(NONE)
+  const panel = useRef<HTMLDivElement>(null)
+  const stopped = useRef(false)
 
   useEffect(() => {
-    const c = readChoice()
-    setChoice(c)
-    setOpen(c === null)
-    const onOpen = () => setOpen(true)
-    window.addEventListener(OPEN_EVENT, onOpen)
-    return () => window.removeEventListener(OPEN_EVENT, onOpen)
-  }, [])
+    const c = readConsent()
+    setConsent(c)
+    setView(c ? 'closed' : 'intro')
+    if (c) clearRefusedCookies(c)
 
-  function decide(v: Choice) {
-    try {
-      localStorage.setItem(CONSENT_KEY, JSON.stringify({ v, t: Date.now() }))
-    } catch {
-      /* storage blocked: the choice holds for this page view only */
+    const onOpen = () => {
+      setDraft(readConsent() ?? NONE)
+      setView('choose')
     }
-    setOpen(false)
-    if (v === 'denied' && choice === 'granted') {
-      // Withdrawal: stop the already-loaded tag, remove its cookies, start clean.
-      ;(window as unknown as Record<string, boolean>)[`ga-disable-${gaId}`] = true
-      clearAnalyticsCookies()
+    // Choice changed in another tab. No reload here: it could wipe a half-filled form.
+    const onStorage = (e: StorageEvent) => {
+      if (e.key !== CONSENT_KEY && e.key !== null) return
+      const next = readConsent()
+      if (!next?.analytics) disableAnalytics(gaId)
+      if (!next?.marketing) stopPixel()
+      if (next) clearRefusedCookies(next)
+      // Once stopped, the loaded scripts stay off until the next page load.
+      stopped.current = true
+      setConsent(prev => ({
+        analytics: !!next?.analytics && !!prev?.analytics,
+        marketing: !!next?.marketing && !!prev?.marketing,
+      }))
+      if (next) setView('closed')
+    }
+    window.addEventListener(OPEN_EVENT, onOpen)
+    window.addEventListener('storage', onStorage)
+    return () => {
+      window.removeEventListener(OPEN_EVENT, onOpen)
+      window.removeEventListener('storage', onStorage)
+    }
+  }, [gaId])
+
+  useEffect(() => {
+    if (view === 'choose') panel.current?.focus()
+  }, [view])
+
+  function decide(next: Consent) {
+    writeConsent(next)
+    setView('closed')
+    const analyticsWithdrawn = !!consent?.analytics && !next.analytics
+    const marketingWithdrawn = !!consent?.marketing && !next.marketing
+    if (analyticsWithdrawn) disableAnalytics(gaId)
+    if (marketingWithdrawn) stopPixel()
+    clearRefusedCookies(next)
+    if (analyticsWithdrawn || marketingWithdrawn || stopped.current) {
+      // Scripts already in memory can't be unloaded or restarted; reload to start clean.
       location.reload()
       return
     }
-    setChoice(v)
+    setConsent(next)
   }
+
+  const rejectAll = <button type="button" className="zv-consent-btn" onClick={() => decide(NONE)}>{t.reject}</button>
+  const acceptAll = <button type="button" className="zv-consent-btn" onClick={() => decide({ analytics: true, marketing: true })}>{t.accept}</button>
 
   return (
     <>
-      {open ? (
+      {view !== 'closed' ? (
         <div className="zv-consent" role="dialog" aria-label={t.label} aria-live="polite">
-          <div className="zv-consent-in">
+          <div className="zv-consent-in" ref={panel} tabIndex={-1}>
             <p>
               <b>{t.title}.</b> {t.body}{' '}
               <Link href={legalPath(locale, 'cookies')}>{t.policy}</Link>
             </p>
+            {view === 'choose' ? (
+              <div className="zv-consent-opts">
+                <label>
+                  <input type="checkbox" checked disabled />
+                  <span><b>{t.necessary.name}</b> {t.necessary.body}</span>
+                </label>
+                {(['analytics', 'marketing'] as const).map(k => (
+                  <label key={k}>
+                    <input type="checkbox" name={k} checked={draft[k]} onChange={e => setDraft({ ...draft, [k]: e.target.checked })} />
+                    <span><b>{t[k].name}</b> {t[k].body}</span>
+                  </label>
+                ))}
+              </div>
+            ) : null}
             <div className="zv-consent-btns">
-              <button type="button" className="zv-consent-btn" onClick={() => decide('denied')}>{t.reject}</button>
-              <button type="button" className="zv-consent-btn" onClick={() => decide('granted')}>{t.accept}</button>
+              {rejectAll}
+              {acceptAll}
+              {view === 'choose'
+                ? <button type="button" className="zv-consent-btn zv-consent-btn-alt" onClick={() => decide(draft)}>{t.save}</button>
+                : <button type="button" className="zv-consent-btn zv-consent-btn-alt" onClick={() => { setDraft(NONE); setView('choose') }}>{t.choose}</button>}
             </div>
           </div>
         </div>
       ) : null}
-      {choice === 'granted' && gaId ? (
+      {consent?.analytics && gaId ? (
         <>
           <Script src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`} strategy="afterInteractive" />
           <Script id="ga4-init" strategy="afterInteractive">
@@ -94,11 +125,17 @@ gtag('config', '${gaId}');`}
           </Script>
         </>
       ) : null}
+      {consent?.marketing && pixelId ? <MetaPixel pixelId={pixelId} /> : null}
     </>
   )
 }
 
-/** Footer link that reopens the cookie banner. */
+/** Stop an already-loaded Google tag from sending or setting anything. */
+function disableAnalytics(gaId: string) {
+  ;(window as unknown as Record<string, boolean>)[`ga-disable-${gaId}`] = true
+}
+
+/** Footer link that opens the cookie choices. */
 export function CookieSettingsButton({ label, className }: { label: string; className?: string }) {
   return (
     <button type="button" className={className ?? 'zv-cookie-settings'} onClick={() => window.dispatchEvent(new Event(OPEN_EVENT))}>

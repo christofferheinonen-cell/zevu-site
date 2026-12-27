@@ -1,0 +1,38 @@
+/**
+ * Calls to the Meta Pixel. Nothing is sent unless <MetaPixel> is mounted,
+ * which only happens with marketing consent. Never pass form data here.
+ */
+type Fbq = (...args: unknown[]) => void
+
+let active = false
+let lastPath: string | null = null
+
+function fbq(...args: unknown[]) {
+  try {
+    ;(window as unknown as { fbq?: Fbq }).fbq?.(...args)
+  } catch {
+    /* a broken or blocked pixel must never affect the site */
+  }
+}
+
+export function setPixelActive(on: boolean) {
+  active = on
+}
+
+/** One PageView per page: repeated calls for the same path (remounts) are ignored. */
+export function trackPageView(path: string) {
+  if (!active || path === lastPath) return
+  lastPath = path
+  fbq('track', 'PageView')
+}
+
+/** A demo request was accepted by the server. */
+export function trackLead() {
+  if (active) fbq('track', 'Lead')
+}
+
+/** Consent withdrawn: stop events and cookie writes from the loaded script. */
+export function stopPixel() {
+  active = false
+  fbq('consent', 'revoke')
+}

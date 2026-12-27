@@ -904,6 +904,8 @@ body:has(.zv)::before { display: none; }
   pointer-events: auto; max-width: 880px; margin: 0 auto; display: flex; align-items: center; gap: 20px 28px; flex-wrap: wrap;
   background: var(--ink); color: var(--cream); border-radius: 6px; padding: 18px 22px; box-shadow: 0 24px 60px -24px rgba(26, 22, 18, 0.6);
 }
+/* Focused by script when the choices open, so no visible ring on the panel itself. */
+.zv-consent-in:focus { outline: none; }
 .zv-consent-in p { flex: 1 1 380px; font-size: 14px; line-height: 1.5; color: rgba(251, 248, 242, 0.85); }
 .zv-consent-in p b { color: var(--cream); font-weight: 600; }
 .zv-consent-in a { color: var(--cream); text-decoration: underline; text-underline-offset: 3px; }
@@ -916,4 +918,16 @@ body:has(.zv)::before { display: none; }
 }
 .zv-consent-btn:hover { background: var(--saffron); border-color: var(--saffron); }
 .zv-consent-btn:focus-visible { outline: 2px solid var(--saffron); outline-offset: 2px; }
-@media (max-width: 560px) { .zv-consent-btns { width: 100%; } .zv-consent-btn { flex: 1; } }
+.zv-consent-btn-alt { background: transparent; color: var(--cream); }
+.zv-consent-btn-alt:hover { color: var(--ink); }
+.zv-consent-opts { flex: 1 1 100%; display: grid; gap: 12px; }
+.zv-consent-opts label { display: flex; align-items: flex-start; gap: 10px; font-size: 14px; line-height: 1.5; color: rgba(251, 248, 242, 0.85); cursor: pointer; }
+.zv-consent-opts b { color: var(--cream); font-weight: 600; }
+.zv-consent-opts input { flex: none; width: 18px; height: 18px; margin-top: 2px; accent-color: var(--saffron); cursor: pointer; }
+.zv-consent-opts input:focus-visible { outline: 2px solid var(--saffron); outline-offset: 2px; }
+.zv-consent-opts input:disabled { cursor: default; }
+@media (max-width: 560px) {
+  .zv-consent-btns { width: 100%; flex-wrap: wrap; }
+  .zv-consent-btn { flex: 1; padding: 0 12px; }
+  .zv-consent-btn-alt { flex-basis: 100%; }
+}
