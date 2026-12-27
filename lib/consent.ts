@@ -37,9 +37,11 @@ export function writeConsent(c: Consent) {
 
 const isAnalyticsCookie = (n: string) => n === '_ga' || n.startsWith('_ga_')
 const isMarketingCookie = (n: string) => n === '_fbp' || n === '_fbc'
+/** Written to localStorage by Meta's script. */
+const MARKETING_STORAGE = ['multiFbc', 'fbcEbpOrigin', 'lastExternalReferrer', 'lastExternalReferrerTime']
 
-/** Remove the cookies of every refused purpose, on this host and its parent domains. */
-export function clearRefusedCookies(c: Consent) {
+/** Remove the cookies (on this host and its parent domains) and storage of every refused purpose. */
+export function clearRefused(c: Consent) {
   const names = document.cookie
     .split(';')
     .map(x => x.split('=')[0].trim())
@@ -48,4 +50,11 @@ export function clearRefusedCookies(c: Consent) {
   const domains = [''] // host-only
   for (let i = 0; i < parts.length - 1; i++) domains.push(`; domain=.${parts.slice(i).join('.')}`)
   for (const n of names) for (const d of domains) document.cookie = `${n}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/${d}`
+  if (!c.marketing) {
+    try {
+      for (const k of MARKETING_STORAGE) localStorage.removeItem(k)
+    } catch {
+      /* storage blocked: nothing was stored */
+    }
+  }
 }

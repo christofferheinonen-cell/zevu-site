@@ -8,6 +8,8 @@ import { setPixelActive, trackPageView } from '@/lib/meta-pixel'
  * Meta Pixel. Render only with marketing consent.
  * - `disablePushState`: the script would otherwise send its own PageView on
  *   every history change, on top of the ones sent here.
+ * - `allowDuplicatePageViews`: without it the script drops every PageView after
+ *   the first, so client-side route changes would not be counted.
  * - `autoConfig: false`: no automatic button-click or page-metadata events.
  * - No <noscript> image: without JavaScript nobody can have consented.
  */
@@ -36,6 +38,7 @@ t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 fbq.disablePushState = true;
+fbq.allowDuplicatePageViews = true;
 fbq('set', 'autoConfig', false, '${pixelId}');
 fbq('init', '${pixelId}');`}
     </Script>

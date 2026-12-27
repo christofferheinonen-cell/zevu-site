@@ -2,7 +2,7 @@
 import Script from 'next/script'
 import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
-import { clearRefusedCookies, readConsent, writeConsent, type Consent } from '@/lib/consent'
+import { clearRefused, readConsent, writeConsent, type Consent } from '@/lib/consent'
 import { CONSENT_KEY, LEGAL_UI, legalPath } from '@/lib/content/legal'
 import type { Locale } from '@/lib/content'
 import { stopPixel } from '@/lib/meta-pixel'
@@ -29,7 +29,7 @@ export default function CookieConsent({ locale, gaId, pixelId }: { locale: Local
     const c = readConsent()
     setConsent(c)
     setView(c ? 'closed' : 'intro')
-    if (c) clearRefusedCookies(c)
+    if (c) clearRefused(c)
 
     const onOpen = () => {
       setDraft(readConsent() ?? NONE)
@@ -41,7 +41,7 @@ export default function CookieConsent({ locale, gaId, pixelId }: { locale: Local
       const next = readConsent()
       if (!next?.analytics) disableAnalytics(gaId)
       if (!next?.marketing) stopPixel()
-      if (next) clearRefusedCookies(next)
+      if (next) clearRefused(next)
       // Once stopped, the loaded scripts stay off until the next page load.
       stopped.current = true
       setConsent(prev => ({
@@ -69,7 +69,7 @@ export default function CookieConsent({ locale, gaId, pixelId }: { locale: Local
     const marketingWithdrawn = !!consent?.marketing && !next.marketing
     if (analyticsWithdrawn) disableAnalytics(gaId)
     if (marketingWithdrawn) stopPixel()
-    clearRefusedCookies(next)
+    clearRefused(next)
     if (analyticsWithdrawn || marketingWithdrawn || stopped.current) {
       // Scripts already in memory can't be unloaded or restarted; reload to start clean.
       location.reload()

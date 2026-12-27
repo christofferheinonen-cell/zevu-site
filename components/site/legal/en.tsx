@@ -179,13 +179,15 @@ export function CookiesEn() {
             <tr><td><code>{gaCookie}</code></td><td>Google (Google Analytics)</td><td>Keeps the state of your visit (session) for Google Analytics.</td><td>2 years</td><td>Cookie, set on zevu.cc by Google’s script. Analytics. <strong>Only with your consent.</strong></td></tr>
             <tr><td><code>_fbp</code></td><td>Meta (Meta Pixel)</td><td>Identifies your browser, to measure and improve our ads on Facebook and Instagram.</td><td>About 90 days</td><td>Cookie, set on zevu.cc by Meta’s script. Marketing. <strong>Only with your consent.</strong></td></tr>
             <tr><td><code>_fbc</code></td><td>Meta (Meta Pixel)</td><td>Remembers the ad click that brought you here. Only set if you arrive from a Facebook or Instagram link.</td><td>About 90 days</td><td>Cookie, set on zevu.cc by Meta’s script. Marketing. <strong>Only with your consent.</strong></td></tr>
+            <tr><td><code>multiFbc</code>, <code>fbcEbpOrigin</code></td><td>Meta (Meta Pixel)</td><td>Remember your recent ad clicks, like <code>_fbc</code>. Only set if you arrive from a Facebook or Instagram link.</td><td>Until you withdraw consent or clear your browser data. Meta’s script drops ad clicks older than 90 days.</td><td>localStorage, set on zevu.cc by Meta’s script. Marketing. <strong>Only with your consent.</strong></td></tr>
+            <tr><td><code>lastExternalReferrer</code>, <code>lastExternalReferrerTime</code></td><td>Meta (Meta Pixel)</td><td>Remember whether you last came from Facebook, Instagram or another site, and when.</td><td>Until you withdraw consent or clear your browser data. Meta’s script renews them after 90 days.</td><td>localStorage, set on zevu.cc by Meta’s script. Marketing. <strong>Only with your consent.</strong></td></tr>
           </tbody>
         </table>
       </div>
 
       <h2>2. Your choice</h2>
       <p>On your first visit a banner lets you accept all, reject all or choose. Analytics and marketing are separate choices, and both are off until you turn them on. Until you accept analytics, Google Analytics is not loaded and sets no cookies. Until you accept marketing, the Meta Pixel is not loaded, sets no cookies and sends nothing to Meta. If you click <strong>Reject all</strong>, or ignore the banner, the site works exactly the same.</p>
-      <p>You can change each choice at any time with <CookieSettingsButton label="Cookie settings" className="zv-inline-btn" />, also linked in the footer of every page. If you withdraw consent, we delete the Google Analytics or Meta cookies listed above and stop loading that tool.</p>
+      <p>You can change each choice at any time with <CookieSettingsButton label="Cookie settings" className="zv-inline-btn" />, also linked in the footer of every page. If you withdraw consent, we delete the Google Analytics or Meta cookies and storage listed above and stop loading that tool.</p>
       <p>You can also block or delete cookies in your browser settings. Blocking strictly necessary storage may stop parts of the site from remembering your choices.</p>
 
       <h2>3. Google Analytics</h2>
