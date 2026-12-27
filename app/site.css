@@ -841,6 +841,8 @@ body:has(.zv)::before { display: none; }
 }
 .zv-demobar.is-in { opacity: 1; transform: none; }
 .zv-demobar.is-in .zv-demobar-in { pointer-events: auto; }
+/* Same spot as the cookie banner: wait until that is answered. */
+.zv:has(.zv-consent) .zv-demobar { visibility: hidden; opacity: 0; transform: translateY(24px); }
 .zv-demobar-in {
   display: flex; align-items: center; gap: 20px; max-width: 760px; width: 100%;
   padding: 12px 12px 12px 32px; border-radius: 999px; background: var(--ink); color: var(--cream);
