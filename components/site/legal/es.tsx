@@ -114,7 +114,11 @@ export function PrivacyEs() {
         <li><strong>Google Ireland Limited</strong> (Google Workspace, Gmail): buzón de correo de hey@zevu.cc y de los avisos de los formularios. Contiene los correos que nos envías y el aviso de cada formulario.</li>
         <li><strong>Stripe Payments Europe, Limited</strong> (Irlanda) y <strong>Stripe, LLC</strong> (EE. UU.): facturación y cobros a clientes. Para algunas finalidades, como la prevención del fraude y el cumplimiento de sus propias obligaciones legales, Stripe actúa como responsable independiente conforme a <a href="https://stripe.com/es/privacy" target="_blank" rel="noreferrer">su propia política de privacidad</a>.</li>
       </ul>
-      <p>Si aceptas las cookies de marketing, <strong>Meta Platforms Ireland Limited</strong> (Irlanda) recibe también datos de tu visita a través del píxel de Meta, para medir y mejorar nuestros anuncios. Meta utiliza además estos datos para sus propias finalidades, según explica en <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noreferrer">su política de privacidad</a>.</p>
+      <p>Si aceptas las cookies de marketing, el píxel de Meta recoge datos de tu visita y los envía a <strong>Meta Platforms Ireland Limited</strong> (Merrion Road, Dublín 4, D04 X2K5, Irlanda), para medir y mejorar nuestros anuncios. En este caso Meta no actúa como encargado del tratamiento:</p>
+      <ul>
+        <li><strong>Recogida de los datos y envío a Meta:</strong> Meta y nosotros somos corresponsables del tratamiento (art. 26 RGPD). Según <a href="https://www.facebook.com/legal/controller_addendum" target="_blank" rel="noreferrer">nuestro acuerdo con Meta</a>, nosotros te informamos y Meta atiende las solicitudes sobre los datos que almacena. También somos nosotros quienes te pedimos el consentimiento. Puedes ejercer tus derechos ante cualquiera de los dos.</li>
+        <li><strong>Lo que Meta hace después con los datos:</strong> Meta es responsable independiente y los utiliza para sus propias finalidades, incluida la personalización de anuncios. La <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noreferrer">política de privacidad de Meta</a> lo explica, junto con sus bases jurídicas, cómo contactar con su delegado de protección de datos y cómo ejercer tus derechos ante Meta.</li>
+      </ul>
       <p>Si nos contactas por WhatsApp, tus mensajes se tratan por WhatsApp (Meta) conforme a sus propias condiciones y política de privacidad.</p>
       <p>Podremos comunicar datos a las administraciones públicas, como la administración tributaria, cuando exista una obligación legal.</p>
 
@@ -130,6 +134,7 @@ export function PrivacyEs() {
         <li><strong>Resúmenes de direcciones IP para limitar envíos:</strong> 10 minutos.</li>
         <li><strong>Registros del alojamiento:</strong> el breve plazo que fija Vercel por motivos de seguridad y funcionamiento.</li>
         <li><strong>Cookies de análisis y de marketing:</strong> consulta la <Link href={legalPath('es', 'cookies')}>política de cookies</Link>.</li>
+        <li><strong>Datos enviados a Meta con el píxel de Meta:</strong> las condiciones comerciales de Meta le permiten conservarlos hasta dos años. Su política de privacidad explica cuánto tiempo conserva los datos para sus propias finalidades.</li>
       </ul>
 
       <h2>7. Tus derechos</h2>
@@ -149,7 +154,7 @@ export function PrivacyEs() {
       <p>Si consideras que no hemos tratado tus datos correctamente, cuéntanoslo primero para que podamos solucionarlo. También tienes derecho a presentar una reclamación ante una autoridad de control. Nuestra autoridad principal es el Defensor de la Protección de Datos de Finlandia (Tietosuojavaltuutetun toimisto, <a href="https://tietosuoja.fi/en" target="_blank" rel="noreferrer">tietosuoja.fi</a>). Si resides en España, puedes dirigirte también a la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" target="_blank" rel="noreferrer">aepd.es</a>), o a la autoridad del país de la UE en el que residas o trabajes.</p>
 
       <h2>9. Decisiones automatizadas</h2>
-      <p>No tomamos decisiones basadas únicamente en el tratamiento automatizado ni elaboramos perfiles.</p>
+      <p>No tomamos decisiones sobre ti basadas únicamente en el tratamiento automatizado ni elaboramos perfiles tuyos por nuestra cuenta. Si aceptas las cookies de marketing, Meta puede combinar los datos de tu visita con otra información que tenga sobre ti para elaborar un perfil y decidir qué anuncios mostrarte. Puedes hacer que dejemos de enviar estos datos en cualquier momento retirando tu consentimiento.</p>
 
       <h2>10. Seguridad</h2>
       <p>Aplicamos medidas técnicas y organizativas para proteger tus datos, como conexiones cifradas (HTTPS), acceso restringido a nuestra área de administración y proveedores que cumplen estándares de seguridad reconocidos.</p>
@@ -194,7 +199,7 @@ export function CookiesEs() {
 
       <h2>4. Píxel de Meta</h2>
       <p>Si aceptas las cookies de marketing, utilizamos el píxel de Meta, un servicio de Meta Platforms Ireland Limited (Merrion Road, Dublín 4, D04 X2K5, Irlanda), para medir y mejorar nuestros anuncios en Facebook e Instagram. Indica a Meta qué páginas visitas y que se ha enviado una solicitud de demo, junto con tu dirección IP, los datos de tu navegador y los identificadores de las cookies anteriores. No enviamos a Meta tu nombre, correo electrónico, teléfono, nombre del negocio, enlace ni mensaje.</p>
-      <p>Meta puede vincular esta información a tu cuenta de Facebook o Instagram, puede usar sus propias cookies en facebook.com y utiliza además los datos para sus propias finalidades. Los datos pueden transferirse a Meta Platforms, Inc., en Estados Unidos, adherida al Marco de Privacidad de Datos UE-EE. UU. Más información en la <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noreferrer">política de privacidad de Meta</a> y en <a href="https://www.facebook.com/privacy/policies/cookies" target="_blank" rel="noreferrer">su política de cookies</a>.</p>
+      <p>Meta puede vincular esta información a tu cuenta de Facebook o Instagram, puede usar sus propias cookies en facebook.com y utiliza además los datos para sus propias finalidades, incluida la personalización de los anuncios que ves. Sus condiciones comerciales le permiten conservar los datos hasta dos años. Meta y nosotros somos corresponsables de la recogida de los datos y de su envío a Meta; consulta el apartado 4 de nuestra <Link href={legalPath('es', 'privacy')}>política de privacidad</Link>. Los datos pueden transferirse a Meta Platforms, Inc., en Estados Unidos, adherida al Marco de Privacidad de Datos UE-EE. UU. Más información en la <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noreferrer">política de privacidad de Meta</a> y en <a href="https://www.facebook.com/privacy/policies/cookies" target="_blank" rel="noreferrer">su política de cookies</a>.</p>
 
       <h2>5. Más información</h2>
       <p>El tratamiento de datos personales en general se explica en la <Link href={legalPath('es', 'privacy')}>política de privacidad</Link>. Dudas: <Mail />.</p>
