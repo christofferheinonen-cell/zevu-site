@@ -28,6 +28,16 @@ import { averageSpend } from './average-spend'
 import { competeWithChains } from './compete-with-chains'
 import { giftCards } from './gift-cards'
 import { groupBookings } from './group-bookings'
+import { valentinesDay } from './valentines-day'
+import { websiteNoCustomers } from './website-no-customers'
+import { restaurantAdvertising } from './restaurant-advertising'
+import { restaurantPromotions } from './restaurant-promotions'
+import { restaurantRegulars } from './restaurant-regulars'
+import { foodPhotos } from './food-photos'
+import { whatsappBookings } from './whatsapp-bookings'
+import { tripadvisor } from './tripadvisor'
+import { menuTranslation } from './menu-translation'
+import { restaurantTerrace } from './restaurant-terrace'
 
 /** Articles shipped with the code. Each file exports one EN + ES pair. */
 export const SEED_ARTICLES: Article[] = [
@@ -60,4 +70,14 @@ export const SEED_ARTICLES: Article[] = [
   ...competeWithChains,
   ...giftCards,
   ...groupBookings,
+  ...valentinesDay,
+  ...websiteNoCustomers,
+  ...restaurantAdvertising,
+  ...restaurantPromotions,
+  ...restaurantRegulars,
+  ...foodPhotos,
+  ...whatsappBookings,
+  ...tripadvisor,
+  ...menuTranslation,
+  ...restaurantTerrace,
 ]
