@@ -75,3 +75,25 @@ export async function appendLead(input: Omit<Lead, 'id' | 'createdAt'>): Promise
   }
   return lead
 }
+
+// Finds the entry by id and removes it in one step, so an enquiry arriving at
+// the same moment can't shift the list and cause the wrong one to be deleted.
+const DELETE_SCRIPT = `
+for _, raw in ipairs(redis.call('LRANGE', KEYS[1], 0, -1)) do
+  local ok, lead = pcall(cjson.decode, raw)
+  if ok and type(lead) == 'table' and lead.id == ARGV[1] then
+    return redis.call('LREM', KEYS[1], 1, raw)
+  end
+end
+return 0`
+
+/** Permanently deletes one enquiry. Returns false if there is none with this id. */
+export async function deleteLead(id: string): Promise<boolean> {
+  const redis = getRedis()
+  if (redis) return Number(await redis.eval(DELETE_SCRIPT, [REDIS_KEY], [id])) > 0
+  const leads = readFileLeads()
+  const rest = leads.filter(l => l.id !== id)
+  if (rest.length === leads.length) return false
+  writeFileLeads(rest)
+  return true
+}

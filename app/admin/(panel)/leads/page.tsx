@@ -1,3 +1,4 @@
+import DeleteLead from '@/components/admin/DeleteLead'
 import { getLeadsSafe } from '@/lib/leads'
 import { adminDateTime } from '@/lib/admin-format'
 
@@ -34,6 +35,7 @@ export default async function LeadsPage() {
                 <th>Type</th>
                 <th>Message</th>
                 <th>Source</th>
+                <th aria-label="Actions" />
               </tr>
             </thead>
             <tbody>
@@ -47,6 +49,7 @@ export default async function LeadsPage() {
                   <td>{l.industry || '—'}</td>
                   <td style={{ minWidth: 240, whiteSpace: 'pre-wrap' }}>{l.message || '—'}</td>
                   <td className="adm-nowrap">{l.source || '—'}</td>
+                  <td className="adm-nowrap"><DeleteLead id={l.id} name={l.name || l.email} /></td>
                 </tr>
               ))}
             </tbody>
