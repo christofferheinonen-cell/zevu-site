@@ -83,7 +83,7 @@ export function PrivacyEn() {
       <h3>Clients</h3>
       <p>If you hire us, we also handle the details needed to deliver and invoice the service: contact and billing details, the content you send us for your website, and our correspondence.</p>
       <h3>Technical data</h3>
-      <p>Like any website, our hosting provider receives your IP address, browser details and the pages you request, to deliver the site and protect it from abuse. When you send a form, a one-way hash of your IP address is stored for 10 minutes to limit repeated submissions. With your consent only, Google Analytics collects information about your visit (see the <Link href={legalPath('en', 'cookies')}>cookie policy</Link>).</p>
+      <p>Like any website, our hosting provider receives your IP address, browser details and the pages you request, to deliver the site and protect it from abuse. When you send a form, a one-way hash of your IP address is stored for 10 minutes to limit repeated submissions. With your consent only, Google Analytics and the Meta Pixel collect information about your visit (see the <Link href={legalPath('en', 'cookies')}>cookie policy</Link>). If you accept marketing cookies, Meta receives the pages you visit, your IP address, browser details, the identifiers in its cookies and the fact that a demo request was sent. We do not send Meta anything you type in our forms.</p>
       <h3>WhatsApp and email</h3>
       <p>If you write to us by email or WhatsApp, we receive your contact details and whatever you send us.</p>
 
@@ -98,6 +98,7 @@ export function PrivacyEn() {
             <tr><td>Keeping accounting records and invoices</td><td>Compliance with legal obligations, in particular Finnish accounting and tax law (Art. 6.1.c)</td></tr>
             <tr><td>Keeping the website secure, preventing spam and abuse of the forms, and defending legal claims</td><td>Our legitimate interest in protecting the website and our business (Art. 6.1.f)</td></tr>
             <tr><td>Measuring visits with Google Analytics</td><td>Your consent (Art. 6.1.a), which you can withdraw at any time</td></tr>
+            <tr><td>Measuring and improving our ads on Facebook and Instagram with the Meta Pixel</td><td>Your consent (Art. 6.1.a), which you can withdraw at any time</td></tr>
           </tbody>
         </table>
       </div>
@@ -114,11 +115,13 @@ export function PrivacyEn() {
         <li><strong>Google Ireland Limited</strong> (Google Workspace, Gmail): email inbox for hey@zevu.cc and for the form notifications. Holds your emails to us and the notification of each form you send.</li>
         <li><strong>Stripe Payments Europe, Limited</strong> (Ireland) and <strong>Stripe, LLC</strong> (USA): invoicing and payments for clients. For some purposes, such as fraud prevention and its own legal obligations, Stripe acts as an independent controller under <a href="https://stripe.com/privacy" target="_blank" rel="noreferrer">its own privacy policy</a>.</li>
       </ul>
+      <p>If you accept marketing cookies, <strong>Meta Platforms Ireland Limited</strong> (Ireland) also receives data about your visit through the Meta Pixel, to measure and improve our ads. Meta also uses this data for its own purposes, as explained in <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noreferrer">its privacy policy</a>.</p>
       <p>If you contact us on WhatsApp, your messages are handled by WhatsApp (Meta) under its own terms and privacy policy.</p>
       <p>We may also disclose data to public authorities, such as the tax administration, when the law requires it.</p>
 
       <h2>5. Transfers outside the EU/EEA</h2>
       <p>Vercel, Upstash, Resend, Google and Stripe are companies based in, or belonging to groups based in, the United States, so your data may be transferred there or accessed from there, even where it is stored in the EU. Each of them is certified under the EU-U.S. Data Privacy Framework, which the European Commission has recognised as giving an adequate level of protection (Art. 45 GDPR). Their data processing agreements also include the European Commission’s Standard Contractual Clauses (Art. 46 GDPR) as an additional safeguard. You can ask us for a copy of these safeguards at <Mail />.</p>
+      <p>If you accept marketing cookies, Meta may transfer data to Meta Platforms, Inc. in the United States, which is also certified under the EU-U.S. Data Privacy Framework.</p>
 
       <h2>6. How long we keep it</h2>
       <ul>
@@ -127,7 +130,7 @@ export function PrivacyEn() {
         <li><strong>Client and accounting data:</strong> for as long as the contract lasts, then for the periods the Finnish Accounting Act (kirjanpitolaki 1336/1997, chapter 2, section 10) requires: 10 years for the accounting books and financial statements, and 6 years for vouchers such as invoices, counted from the end of the year in which the financial year ended. Other client data is kept for as long as claims can be made under the contract, and then deleted.</li>
         <li><strong>Hashed IP addresses for form rate limiting:</strong> 10 minutes.</li>
         <li><strong>Hosting logs:</strong> for the short period set by Vercel for security and operations.</li>
-        <li><strong>Analytics data:</strong> see the <Link href={legalPath('en', 'cookies')}>cookie policy</Link>.</li>
+        <li><strong>Analytics and marketing cookies:</strong> see the <Link href={legalPath('en', 'cookies')}>cookie policy</Link>.</li>
       </ul>
 
       <h2>7. Your rights</h2>
@@ -139,7 +142,7 @@ export function PrivacyEn() {
         <li><strong>restrict</strong> processing, for example while we check a complaint</li>
         <li><strong>object</strong> to processing based on legitimate interest</li>
         <li><strong>portability</strong>: receive the data you gave us in a common machine-readable format, or have it sent to someone else</li>
-        <li><strong>withdraw consent</strong> at any time, without affecting processing done before. For analytics cookies, use <CookieSettingsButton label="Cookie settings" className="zv-inline-btn" />.</li>
+        <li><strong>withdraw consent</strong> at any time, without affecting processing done before. For analytics and marketing cookies, use <CookieSettingsButton label="Cookie settings" className="zv-inline-btn" />, also linked in the footer of every page.</li>
       </ul>
       <p>To use any of these rights, email <Mail /> and tell us which right you want to use. We may ask you to confirm your identity. We reply within one month, which can be extended by two more months for complex requests, in which case we will tell you why.</p>
 
@@ -164,29 +167,37 @@ export function CookiesEn() {
       <p>Cookies are small files a website stores in your browser. Browsers also have similar storage, called localStorage and sessionStorage. This policy lists everything zevu.cc stores in your browser, following the Spanish Data Protection Agency’s guidance on cookies.</p>
 
       <h2>1. What we use</h2>
-      <p>We only use strictly necessary storage plus, if you accept, Google Analytics. We use no advertising or social media cookies, and we embed no maps, videos or social media posts that would set cookies of their own. Our fonts are served from our own website, not from Google’s servers.</p>
+      <p>We only use strictly necessary storage plus, if you accept them, Google Analytics (analytics) and the Meta Pixel (marketing). We embed no maps, videos or social media posts that would set cookies of their own. Our fonts are served from our own website, not from Google’s servers.</p>
       <div className="zv-table">
         <table>
           <thead><tr><th>Name</th><th>Provider</th><th>Purpose</th><th>Duration</th><th>Type</th></tr></thead>
           <tbody>
-            <tr><td><code>{CONSENT_KEY}</code></td><td>Zevu (zevu.cc)</td><td>Remembers whether you accepted or rejected analytics cookies, so we don’t ask on every page.</td><td>{CONSENT_MONTHS} months, then we ask again</td><td>localStorage, first party. Strictly necessary.</td></tr>
+            <tr><td><code>{CONSENT_KEY}</code></td><td>Zevu (zevu.cc)</td><td>Remembers whether you accepted or rejected analytics and marketing cookies, so we don’t ask on every page.</td><td>{CONSENT_MONTHS} months, then we ask again</td><td>localStorage, first party. Strictly necessary.</td></tr>
             <tr><td><code>zv-demobar-closed</code></td><td>Zevu (zevu.cc)</td><td>Remembers that you closed the free-demo bar on blog pages.</td><td>Until you close the browser tab</td><td>sessionStorage, first party. Strictly necessary (requested by you).</td></tr>
             <tr><td><code>zevu_admin</code></td><td>Zevu (zevu.cc)</td><td>Keeps the site administrator logged in to the admin area. Never set for visitors.</td><td>7 days, or until logout</td><td>Cookie, first party. Strictly necessary.</td></tr>
             <tr><td><code>_ga</code></td><td>Google (Google Analytics)</td><td>Distinguishes visitors, to count visits and see which pages are used.</td><td>2 years</td><td>Cookie, set on zevu.cc by Google’s script. Analytics. <strong>Only with your consent.</strong></td></tr>
             <tr><td><code>{gaCookie}</code></td><td>Google (Google Analytics)</td><td>Keeps the state of your visit (session) for Google Analytics.</td><td>2 years</td><td>Cookie, set on zevu.cc by Google’s script. Analytics. <strong>Only with your consent.</strong></td></tr>
+            <tr><td><code>_fbp</code></td><td>Meta (Meta Pixel)</td><td>Identifies your browser, to measure and improve our ads on Facebook and Instagram.</td><td>About 90 days</td><td>Cookie, set on zevu.cc by Meta’s script. Marketing. <strong>Only with your consent.</strong></td></tr>
+            <tr><td><code>_fbc</code></td><td>Meta (Meta Pixel)</td><td>Remembers the ad click that brought you here. Only set if you arrive from a Facebook or Instagram link.</td><td>About 90 days</td><td>Cookie, set on zevu.cc by Meta’s script. Marketing. <strong>Only with your consent.</strong></td></tr>
+            <tr><td><code>multiFbc</code>, <code>fbcEbpOrigin</code></td><td>Meta (Meta Pixel)</td><td>Remember your recent ad clicks, like <code>_fbc</code>. Only set if you arrive from a Facebook or Instagram link.</td><td>Until you withdraw consent or clear your browser data. Meta’s script drops ad clicks older than 90 days.</td><td>localStorage, set on zevu.cc by Meta’s script. Marketing. <strong>Only with your consent.</strong></td></tr>
+            <tr><td><code>lastExternalReferrer</code>, <code>lastExternalReferrerTime</code></td><td>Meta (Meta Pixel)</td><td>Remember whether you last came from Facebook, Instagram or another site, and when.</td><td>Until you withdraw consent or clear your browser data. Meta’s script renews them after 90 days.</td><td>localStorage, set on zevu.cc by Meta’s script. Marketing. <strong>Only with your consent.</strong></td></tr>
           </tbody>
         </table>
       </div>
 
       <h2>2. Your choice</h2>
-      <p>On your first visit a banner asks whether you accept analytics cookies. Until you click <strong>Accept</strong>, Google Analytics is not loaded and sets no cookies. If you click <strong>Reject</strong>, or ignore the banner, the site works exactly the same.</p>
-      <p>You can change your choice at any time with <CookieSettingsButton label="Cookie settings" className="zv-inline-btn" />, also linked in the footer of every page. If you withdraw consent, we delete the Google Analytics cookies and stop loading it.</p>
+      <p>On your first visit a banner lets you accept all cookies, keep essentials only (nothing optional is loaded) or choose individually. Analytics and marketing are separate choices, and both are off until you turn them on. Until you accept analytics, Google Analytics is not loaded and sets no cookies. Until you accept marketing, the Meta Pixel is not loaded, sets no cookies and sends nothing to Meta. If you click <strong>Essentials only</strong>, or ignore the banner, the site works exactly the same.</p>
+      <p>You can change each choice at any time with <CookieSettingsButton label="Cookie settings" className="zv-inline-btn" />, also linked in the footer of every page. If you withdraw consent, we delete the Google Analytics or Meta cookies and storage listed above and stop loading that tool.</p>
       <p>You can also block or delete cookies in your browser settings. Blocking strictly necessary storage may stop parts of the site from remembering your choices.</p>
 
       <h2>3. Google Analytics</h2>
       <p>Google Analytics is provided by Google Ireland Limited (Gordon House, Barrow Street, Dublin 4, Ireland). Data may be transferred to Google LLC in the United States, which is certified under the EU-U.S. Data Privacy Framework. Google Analytics 4 does not log or store IP addresses. For more information see <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer">Google’s privacy policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noreferrer">how Google uses data from sites that use its services</a>. We have set Google Analytics to keep data about visits for 2 months, after which Google deletes it.</p>
 
-      <h2>4. More information</h2>
+      <h2>4. Meta Pixel</h2>
+      <p>If you accept marketing cookies, we use the Meta Pixel, provided by Meta Platforms Ireland Limited (Merrion Road, Dublin 4, D04 X2K5, Ireland), to measure and improve our ads on Facebook and Instagram. It tells Meta which pages you visit and that a demo request was sent, together with your IP address, browser details and the cookie identifiers above. We do not send Meta your name, email address, phone number, business name, link or message.</p>
+      <p>Meta may link this information to your Facebook or Instagram account, may use its own cookies on facebook.com, and also uses the data for its own purposes. Data may be transferred to Meta Platforms, Inc. in the United States, which is certified under the EU-U.S. Data Privacy Framework. For more information see <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noreferrer">Meta’s privacy policy</a> and <a href="https://www.facebook.com/privacy/policies/cookies" target="_blank" rel="noreferrer">its cookie policy</a>.</p>
+
+      <h2>5. More information</h2>
       <p>How we handle personal data in general is explained in our <Link href={legalPath('en', 'privacy')}>privacy policy</Link>. Questions: <Mail />.</p>
     </>
   )

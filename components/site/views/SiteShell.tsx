@@ -6,7 +6,7 @@ import JsonLd from '@/components/JsonLd'
 import { fraunces, interTight } from '@/lib/fonts'
 import { PATH_PAIRS, getContent, pathFor, type Locale } from '@/lib/content'
 import { demoPath } from '@/lib/content/demo'
-import { SITE_URL, SITE_NAME, CONTACT_EMAIL, GA_MEASUREMENT_ID, OWNER, absoluteUrl } from '@/lib/seo'
+import { SITE_URL, SITE_NAME, CONTACT_EMAIL, GA_MEASUREMENT_ID, META_PIXEL_ID, OWNER, absoluteUrl } from '@/lib/seo'
 import '@/app/site.css'
 import '@/app/prose.css'
 
@@ -59,7 +59,7 @@ export default function SiteShell({ locale, children }: { locale: Locale; childr
       <main id="main">{children}</main>
       <Footer c={c} />
       <Reveal />
-      {GA_MEASUREMENT_ID ? <CookieConsent locale={locale} gaId={GA_MEASUREMENT_ID} /> : null}
+      {GA_MEASUREMENT_ID || META_PIXEL_ID ? <CookieConsent locale={locale} gaId={GA_MEASUREMENT_ID} pixelId={META_PIXEL_ID} /> : null}
     </div>
   )
 }

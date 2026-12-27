@@ -1,5 +1,5 @@
 'use client'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import type { Locale, SiteContent } from '@/lib/content'
 import { LEGAL_UI } from '@/lib/content/legal'
 import FormPrivacy from './FormPrivacy'
@@ -11,6 +11,9 @@ export default function ContactForm({ t, locale, defaultType, pkg }: { t: SiteCo
   const f = t.form
   const [status, setStatus] = useState<Status>('idle')
   const [error, setError] = useState('')
+  // The button stays off until this script runs: a native submit would put the fields in the URL, which analytics tools read.
+  const [ready, setReady] = useState(false)
+  useEffect(() => setReady(true), [])
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault()
@@ -95,7 +98,7 @@ export default function ContactForm({ t, locale, defaultType, pkg }: { t: SiteCo
       <FormPrivacy locale={locale} id="contact-privacy" />
       <div className="zv-form-foot">
         <small>{f.foot}</small>
-        <button type="submit" className="zv-btn" disabled={status === 'sending'}>
+        <button type="submit" className="zv-btn" disabled={!ready || status === 'sending'}>
           {status === 'sending' ? f.sending : f.send}
           <span className="zv-btn-ico"><Arrow /></span>
         </button>

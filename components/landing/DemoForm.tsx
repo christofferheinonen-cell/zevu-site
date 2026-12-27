@@ -5,12 +5,16 @@ import { LEGAL_UI } from '@/lib/content/legal'
 import FormPrivacy from '@/components/site/FormPrivacy'
 import type { DemoContent } from '@/lib/content/demo'
 import { Arrow } from '@/components/site/Icons'
+import { trackLead } from '@/lib/meta-pixel'
 
 type Status = 'idle' | 'sending' | 'done' | 'error'
 
 export default function DemoForm({ f, locale, types, defaultType, headingId = 'demo-form-h' }: { f: DemoContent['form']; locale: Locale; types: SiteContent['contact']['types']; defaultType?: string; headingId?: string }) {
   const [status, setStatus] = useState<Status>('idle')
   const [error, setError] = useState('')
+  // The button stays off until this script runs: a native submit would put the fields in the URL, which analytics tools read.
+  const [ready, setReady] = useState(false)
+  useEffect(() => setReady(true), [])
   const [type, setType] = useState(types.some(t => t.value === defaultType) ? defaultType! : types[0].value)
   const [pkg, setPkg] = useState('')
 
@@ -62,6 +66,8 @@ export default function DemoForm({ f, locale, types, defaultType, headingId = 'd
       if (res.status === 429) throw new Error('rate')
       if (!res.ok) throw new Error(String(res.status))
       setStatus('done')
+      // The API also answers OK to honeypot submissions, so bots must be excluded here.
+      if (!get('website_hp')) trackLead()
     } catch (err) {
       setError(err instanceof Error && err.message === 'rate' ? f.errRate : f.errServer)
       setStatus('error')
@@ -110,7 +116,7 @@ export default function DemoForm({ f, locale, types, defaultType, headingId = 'd
       <FormPrivacy locale={locale} id={`${headingId}-privacy`} />
       <div className="zv-form-foot">
         <small>{f.foot}</small>
-        <button type="submit" className="zv-btn" disabled={status === 'sending'}>
+        <button type="submit" className="zv-btn" disabled={!ready || status === 'sending'}>
           {status === 'sending' ? f.sending : f.send}
           <span className="zv-btn-ico"><Arrow /></span>
         </button>
