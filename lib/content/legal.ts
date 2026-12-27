@@ -32,7 +32,7 @@ export interface LegalUi {
   /** First-layer notice above every form submit button. */
   formNotice: { lead: string; body: string; link: string }
   checkbox: { before: string; link: string; after: string; error: string }
-  banner: { label: string; title: string; body: string; policy: string; accept: string; essentials: string; reject: string; choose: string; save: string; necessary: BannerOption; analytics: BannerOption; marketing: BannerOption }
+  banner: { label: string; title: string; body: string; policy: string; accept: string; essentials: string; choose: string; save: string; necessary: BannerOption; analytics: BannerOption; marketing: BannerOption }
 }
 
 export const LEGAL_UI: Record<Locale, LegalUi> = {
@@ -73,7 +73,6 @@ export const LEGAL_UI: Record<Locale, LegalUi> = {
       policy: 'Cookie policy',
       accept: 'Accept all',
       essentials: 'Essentials only',
-      reject: 'Decline',
       choose: 'Choose individually',
       save: 'Save my choice',
       necessary: { name: 'Essential.', body: 'Remembers your choices. Always on.' },
@@ -118,7 +117,6 @@ export const LEGAL_UI: Record<Locale, LegalUi> = {
       policy: 'Política de cookies',
       accept: 'Aceptar todo',
       essentials: 'Solo esenciales',
-      reject: 'Rechazar',
       choose: 'Elegir una a una',
       save: 'Guardar mi elección',
       necessary: { name: 'Esenciales.', body: 'Recuerdan tus elecciones. Siempre activas.' },

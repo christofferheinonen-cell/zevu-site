@@ -13,9 +13,8 @@ const NONE: Consent = { analytics: false, marketing: false }
 
 /**
  * Cookie banner (AEPD guidance): Google Analytics and the Meta Pixel are not
- * loaded, and set no cookies, until the visitor agrees. Accept all, Essentials
- * only and Decline have equal weight; the last two both refuse everything
- * optional. A text link and the footer's "Cookie settings" open the separate
+ * loaded, and set no cookies, until the visitor agrees. Accept all and
+ * Essentials only (refuses everything optional) have equal weight. A text link and the footer's "Cookie settings" open the separate
  * choice per purpose. The choice is kept for CONSENT_MONTHS.
  */
 export default function CookieConsent({ locale, gaId, pixelId }: { locale: Locale; gaId: string; pixelId: string }) {
@@ -112,8 +111,8 @@ export default function CookieConsent({ locale, gaId, pixelId }: { locale: Local
               <button type="button" className="zv-consent-btn" onClick={() => decide({ analytics: true, marketing: true })}>{t.accept}</button>
               {view === 'choose'
                 ? <button type="button" className="zv-consent-btn" onClick={() => decide(draft)}>{t.save}</button>
-                : <button type="button" className="zv-consent-btn" onClick={() => decide(NONE)}>{t.essentials}</button>}
-              <button type="button" className="zv-consent-btn" onClick={() => decide(NONE)}>{t.reject}</button>
+                : null}
+              <button type="button" className="zv-consent-btn" onClick={() => decide(NONE)}>{t.essentials}</button>
             </div>
           </div>
         </div>
