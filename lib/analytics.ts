@@ -1,6 +1,6 @@
 import 'server-only'
 import { createSign } from 'node:crypto'
-import { LEAD_EVENT } from './ga'
+import { LEAD_EVENT, WHATSAPP_EVENT } from './ga'
 
 function base64url(input: string | Buffer): string {
   const b64 = Buffer.isBuffer(input)
@@ -145,7 +145,7 @@ export async function fetchGa4Data(days = 28): Promise<Ga4Data> {
       orderBys: [{ metric: { metricName: 'sessions' }, desc: true }],
       limit: 20,
     }),
-    // Conversions: the site's own form event, plus anything marked as a key event in GA4
+    // Conversions: the site's own form and WhatsApp events, plus anything marked as a key event in GA4
     runReport({
       dimensions: [
         { name: 'eventName' },
@@ -158,7 +158,7 @@ export async function fetchGa4Data(days = 28): Promise<Ga4Data> {
       dimensionFilter: {
         orGroup: {
           expressions: [
-            { filter: { fieldName: 'eventName', stringFilter: { value: LEAD_EVENT } } },
+            { filter: { fieldName: 'eventName', inListFilter: { values: [LEAD_EVENT, WHATSAPP_EVENT] } } },
             { filter: { fieldName: 'isKeyEvent', stringFilter: { value: 'true' } } },
           ],
         },

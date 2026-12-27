@@ -1,6 +1,7 @@
 import type { SiteContent } from '@/lib/content'
 import { CONTACT_EMAIL, PHONE_DISPLAY, WHATSAPP_NUMBER } from '@/lib/seo'
 import Lines from './Lines'
+import { WhatsAppButton } from './WhatsApp'
 import ContactForm from './ContactForm'
 
 export default function Contact({
@@ -26,9 +27,10 @@ export default function Contact({
             <small>{t.skip}</small>
             <a href={`mailto:${CONTACT_EMAIL}`} className="zv-link" style={{ fontSize: 'inherit', fontWeight: 400 }}>{CONTACT_EMAIL}</a>
             {WHATSAPP_NUMBER ? (
-              <a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noreferrer" className="zv-link" style={{ fontSize: 'inherit', fontWeight: 400 }}>
-                {t.whatsapp}: {PHONE_DISPLAY}
-              </a>
+              <div className="zv-contact-wa">
+                <WhatsAppButton label={t.whatsapp} variant="light" />
+                <span>{PHONE_DISPLAY}</span>
+              </div>
             ) : null}
           </div>
         </div>

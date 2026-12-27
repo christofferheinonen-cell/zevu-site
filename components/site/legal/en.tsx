@@ -1,10 +1,11 @@
 import Link from 'next/link'
-import { CONTACT_EMAIL, GA_MEASUREMENT_ID, OWNER, PHONE_DISPLAY, WHATSAPP_NUMBER } from '@/lib/seo'
+import { WhatsAppLink } from '@/components/site/WhatsApp'
+import { CONTACT_EMAIL, GA_MEASUREMENT_ID, OWNER, PHONE_DISPLAY } from '@/lib/seo'
 import { CONSENT_KEY, CONSENT_MONTHS, legalPath } from '@/lib/content/legal'
 import { CookieSettingsButton } from '@/components/site/CookieConsent'
 
 const Mail = () => <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
-const Wa = () => <a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noreferrer">{PHONE_DISPLAY}</a>
+const Wa = () => <WhatsAppLink>{PHONE_DISPLAY}</WhatsAppLink>
 const gaCookie = `_ga_${GA_MEASUREMENT_ID.replace(/^G-/, '')}`
 
 function Owner() {

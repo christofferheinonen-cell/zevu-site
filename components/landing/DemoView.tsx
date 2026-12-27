@@ -3,15 +3,17 @@ import Link from 'next/link'
 import { fraunces, interTight } from '@/lib/fonts'
 import { getContent, pathFor, type Locale } from '@/lib/content'
 import { DEMO, demoPath } from '@/lib/content/demo'
-import { CONTACT_EMAIL, GA_MEASUREMENT_ID, META_PIXEL_ID, PHONE_DISPLAY, WHATSAPP_NUMBER } from '@/lib/seo'
+import { CONTACT_EMAIL, GA_MEASUREMENT_ID, META_PIXEL_ID, PHONE_DISPLAY } from '@/lib/seo'
 import { LEGAL_UI, legalPath } from '@/lib/content/legal'
 import { CookieSettingsButton } from '@/components/site/CookieConsent'
+import { WhatsAppButton, WhatsAppLink } from '@/components/site/WhatsApp'
 import DemoForm from './DemoForm'
 import '@/app/site.css'
 
 /**
  * Standalone landing page for the free 24-hour demo offer. Deliberately has
- * no site navigation, so the only thing to do here is fill in the form.
+ * no site navigation, so the only things to do here are fill in the form or
+ * write on WhatsApp.
  */
 export default function DemoView({ locale }: { locale: Locale }) {
   const c = getContent(locale)
@@ -44,7 +46,13 @@ export default function DemoView({ locale }: { locale: Locale }) {
             </ul>
           </div>
           <div className="zv-demo-formcol">
-            <DemoForm f={d.form} locale={locale} types={c.contact.types} />
+            <div>
+              <DemoForm f={d.form} locale={locale} types={c.contact.types} />
+              <div className="zv-demo-wa">
+                <span>{c.contact.skip}</span>
+                <WhatsAppButton label={c.contact.whatsapp} variant="light" />
+              </div>
+            </div>
           </div>
           <div className="zv-demo-more">
             <h2 className="zv-label zv-demo-steps-h">{d.stepsTitle}</h2>
@@ -69,7 +77,7 @@ export default function DemoView({ locale }: { locale: Locale }) {
         <span>© {new Date().getFullYear()} Zevu — Chris Group TMI</span>
         <span className="zv-demo-foot-links">
           <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
-          <a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noreferrer">WhatsApp {PHONE_DISPLAY}</a>
+          <WhatsAppLink>WhatsApp {PHONE_DISPLAY}</WhatsAppLink>
         </span>
         <nav className="zv-demo-foot-links" aria-label={l.title}>
           <Link href={legalPath(locale, 'legal-notice')}>{l.notice}</Link>

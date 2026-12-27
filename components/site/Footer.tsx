@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import Clock from './Clock'
 import { CookieSettingsButton } from './CookieConsent'
+import { WhatsAppLink } from './WhatsApp'
 import { CONTACT_EMAIL, PHONE_DISPLAY, WHATSAPP_NUMBER } from '@/lib/seo'
 import { PATH_PAIRS, pathFor, type SiteContent } from '@/lib/content'
 import { LEGAL_UI, legalPath } from '@/lib/content/legal'
@@ -42,7 +43,7 @@ export default function Footer({ c }: { c: SiteContent }) {
             <ul>
               <li><a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></li>
               {WHATSAPP_NUMBER ? (
-                <li><a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noreferrer">{c.footer.whatsapp} {PHONE_DISPLAY}</a></li>
+                <li><WhatsAppLink>{c.footer.whatsapp} {PHONE_DISPLAY}</WhatsAppLink></li>
               ) : null}
               <li style={{ marginTop: 14 }}><Clock label={c.footer.localTime} /></li>
             </ul>

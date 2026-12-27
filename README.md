@@ -69,9 +69,10 @@ same rules, but only need the `data-z="hero"` section.
 
 ## Conversions
 
-A contact or demo form accepted by the server sends the GA4 event `generate_lead` (`lib/ga.ts`), only if
-the visitor accepted analytics cookies. `/admin/analytics` shows it by channel, landing page and form
-page, together with any other event marked as a key event in GA4.
+A contact or demo form accepted by the server sends the GA4 event `generate_lead`, and a click on a
+WhatsApp link sends `whatsapp_click` (`lib/ga.ts`), only if the visitor accepted analytics cookies. Use
+`WhatsAppLink` or `WhatsAppButton` (`components/site/WhatsApp.tsx`) for every WhatsApp link. `/admin/analytics` shows it by channel, landing page and
+conversion page, together with any other event marked as a key event in GA4.
 
 ## Develop
 

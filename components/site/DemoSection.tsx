@@ -2,6 +2,7 @@ import type { SiteContent } from '@/lib/content'
 import { DEMO } from '@/lib/content/demo'
 import { CONTACT_EMAIL, PHONE_DISPLAY, WHATSAPP_NUMBER } from '@/lib/seo'
 import Lines from './Lines'
+import { WhatsAppButton } from './WhatsApp'
 import DemoForm from '@/components/landing/DemoForm'
 
 /** Closing section on the home and sector pages: the free 24-hour demo offer and its form. */
@@ -21,9 +22,10 @@ export default function DemoSection({ c, defaultType }: { c: SiteContent; defaul
             <small>{c.contact.skip}</small>
             <a href={`mailto:${CONTACT_EMAIL}`} className="zv-link" style={{ fontSize: 'inherit', fontWeight: 400 }}>{CONTACT_EMAIL}</a>
             {WHATSAPP_NUMBER ? (
-              <a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noreferrer" className="zv-link" style={{ fontSize: 'inherit', fontWeight: 400 }}>
-                {c.contact.whatsapp}: {PHONE_DISPLAY}
-              </a>
+              <div className="zv-contact-wa">
+                <WhatsAppButton label={c.contact.whatsapp} variant="light" />
+                <span>{PHONE_DISPLAY}</span>
+              </div>
             ) : null}
           </div>
         </div>
