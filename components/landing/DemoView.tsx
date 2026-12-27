@@ -1,39 +1,29 @@
 import CookieConsent from '@/components/site/CookieConsent'
 import Link from 'next/link'
 import { fraunces, interTight } from '@/lib/fonts'
-import { getContent, pathFor, type Locale } from '@/lib/content'
-import { DEMO, demoPath } from '@/lib/content/demo'
+import { getContent, type Locale } from '@/lib/content'
+import { DEMO } from '@/lib/content/demo'
 import { CONTACT_EMAIL, GA_MEASUREMENT_ID, META_PIXEL_ID, PHONE_DISPLAY } from '@/lib/seo'
 import { LEGAL_UI, legalPath } from '@/lib/content/legal'
 import { CookieSettingsButton } from '@/components/site/CookieConsent'
 import { WhatsAppButton, WhatsAppLink } from '@/components/site/WhatsApp'
+import SiteNav from '@/components/site/SiteNav'
 import DemoForm from './DemoForm'
 import '@/app/site.css'
 
 /**
- * Standalone landing page for the free 24-hour demo offer. Deliberately has
- * no site navigation, so the only things to do here are fill in the form or
- * write on WhatsApp.
+ * Standalone landing page for the free 24-hour demo offer. On desktop the
+ * header deliberately shows only the logo and language, so the form and
+ * WhatsApp stay the main things to do. Phones and tablets get the site menu.
  */
 export default function DemoView({ locale }: { locale: Locale }) {
   const c = getContent(locale)
   const d = DEMO[locale]
   const l = LEGAL_UI[locale].footer
   return (
-    <div className={`zv ${fraunces.variable} ${interTight.variable}`} lang={c.htmlLang}>
+    <div className={`zv zv-demopage ${fraunces.variable} ${interTight.variable}`} lang={c.htmlLang}>
       <script dangerouslySetInnerHTML={{ __html: `document.documentElement.lang=${JSON.stringify(c.htmlLang)};` }} />
-      <header className="zv-wrap zv-demo-top">
-        <Link href={pathFor(locale, 'home')} className="zv-logo" aria-label={d.home}>
-          zevu<i>.</i>
-        </Link>
-        <nav className="zv-lang" aria-label={d.langLabel}>
-          {locale === 'en' ? (
-            <><span aria-current="true">EN</span><Link href={demoPath('es')} hrefLang="es" lang="es">ES</Link></>
-          ) : (
-            <><Link href={demoPath('en')} hrefLang="en" lang="en">EN</Link><span aria-current="true">ES</span></>
-          )}
-        </nav>
-      </header>
+      <SiteNav locale={locale} />
 
       <main id="main" className="zv-demo">
         <div className="zv-wrap zv-demo-grid">

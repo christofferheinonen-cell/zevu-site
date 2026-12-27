@@ -229,9 +229,9 @@ export const es: SiteContent = {
     vat: '+ IVA', chef: ['Sugerencia', 'del chef'],
     order: 'Pide tu demo gratis',
     items: [
-      { name: 'La Tapa', price: '990 €', sub: 'Una página bien hecha', lines: ['Web de una sola página', 'Carta, horario, ubicación y contacto', 'Botón de reserva o WhatsApp', 'Lista en unas 2 semanas'] },
-      { name: 'El Menú', price: '1.690 €', sub: 'La mayoría empieza aquí', featured: true, lines: ['Hasta 6 páginas', 'Carta digital con alérgenos', 'Reservas online y grupos', 'Sección de eventos o sugerencias', 'Lista en unas 3–4 semanas'] },
-      { name: 'Degustación', price: '2.900 €+', sub: 'La experiencia completa', lines: ['Diseño totalmente a medida', 'Pedidos, tienda o tarjetas regalo', 'Dirección de sesión de fotos', 'Idiomas adicionales', 'Lista en unas 5–6 semanas'] },
+      { name: 'La Tapa', price: '990 €', sub: 'Una página bien hecha', lines: ['Web de una sola página', 'Carta, horario, ubicación y contacto', 'Botón de reserva o WhatsApp', 'Normalmente lista en 2–4 días'] },
+      { name: 'El Menú', price: '1.690 €', sub: 'La mayoría empieza aquí', featured: true, lines: ['Hasta 6 páginas', 'Carta digital con alérgenos', 'Reservas online y grupos', 'Sección de eventos o sugerencias', 'Normalmente lista en una semana'] },
+      { name: 'Degustación', price: '2.900 €+', sub: 'La experiencia completa', lines: ['Diseño totalmente a medida', 'Pedidos, tienda o tarjetas regalo', 'Dirección de sesión de fotos', 'Idiomas adicionales', 'Normalmente lista en unas semanas'] },
     ],
     care: { name: 'Mantenimiento', price: '39 € / mes', body: 'Hosting, seguridad, copias de seguridad y pequeños cambios cuando los necesites. Sin permanencia.' },
   },
@@ -257,7 +257,7 @@ export const es: SiteContent = {
     title: ['Preguntas', 'frecuentes.'],
     side: '¿Tienes otra duda? Pregúntanos. Recibirás una respuesta clara, no un discurso de ventas.',
     items: [
-      { q: '¿Cuánto se tarda?', a: 'Una web de una página suele estar lista en unas dos semanas. Una web completa con carta y reservas, en tres o cuatro. La mayor parte de ese tiempo es esperar fotos y textos, y te ayudamos con ambos.' },
+      { q: '¿Cuánto se tarda?', a: 'Una web de una página suele estar lista en 2–4 días. Una web completa con carta y reservas, en una semana, y una totalmente a medida, en unas semanas. La mayor parte de ese tiempo es esperar fotos y textos, y te ayudamos con ambos.' },
       { q: '¿Necesito saber algo técnico?', a: 'No. Nos encargamos del dominio, el hosting, el correo y Google. No tienes que tocar nada.' },
       { q: '¿Mi web estará en español y en inglés?', a: 'Sí. Todas las webs que hacemos tienen versión en español y en inglés, y podemos añadir más idiomas en zonas con mucho turismo.' },
       { q: '¿Podéis rediseñar mi web actual?', a: 'Claro. Mantenemos lo que funciona, trasladamos tu dominio sin cortes y nos aseguramos de que Google no te pierda la pista.' },

@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from 'react'
 import type { Locale, SiteContent } from '@/lib/content'
 import { LEGAL_UI } from '@/lib/content/legal'
+import FormDone from '@/components/site/FormDone'
 import FormPrivacy from '@/components/site/FormPrivacy'
 import type { DemoContent } from '@/lib/content/demo'
 import { Arrow } from '@/components/site/Icons'
@@ -83,17 +84,7 @@ export default function DemoForm({ f, locale, types, defaultType, headingId = 'd
     }
   }
 
-  if (status === 'done') {
-    return (
-      <div className="zv-form" role="status">
-        <div className="zv-form-done">
-          <span className="zv-eyebrow">{f.doneEyebrow}</span>
-          <h2 className="zv-h3">{f.doneTitle}</h2>
-          <p>{f.doneBody}</p>
-        </div>
-      </div>
-    )
-  }
+  if (status === 'done') return <FormDone eyebrow={f.doneEyebrow} title={f.doneTitle} body={f.doneBody} heading="h2" />
 
   return (
     <form className="zv-form" onSubmit={onSubmit} noValidate aria-labelledby={headingId}>

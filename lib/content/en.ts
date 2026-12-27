@@ -226,9 +226,9 @@ export const en: SiteContent = {
     vat: '+ IVA', chef: ['Chef’s', 'pick'],
     order: 'Get a free demo',
     items: [
-      { name: 'La Tapa', price: '€990', sub: 'One sharp page', lines: ['Single-page website', 'Menu, hours, location & contact', 'Booking or WhatsApp button', 'Live in about 2 weeks'] },
-      { name: 'El Menú', price: '€1,690', sub: 'Most places start here', featured: true, lines: ['Up to 6 pages', 'Digital menu with allergens', 'Online bookings & group enquiries', 'Events or specials section', 'Live in about 3–4 weeks'] },
-      { name: 'Degustación', price: '€2,900+', sub: 'The full experience', lines: ['Fully custom design', 'Ordering, shop or gift cards', 'Photo shoot direction', 'Extra languages', 'Live in about 5–6 weeks'] },
+      { name: 'La Tapa', price: '€990', sub: 'One sharp page', lines: ['Single-page website', 'Menu, hours, location & contact', 'Booking or WhatsApp button', 'Usually live in 2–4 days'] },
+      { name: 'El Menú', price: '€1,690', sub: 'Most places start here', featured: true, lines: ['Up to 6 pages', 'Digital menu with allergens', 'Online bookings & group enquiries', 'Events or specials section', 'Usually live in a week'] },
+      { name: 'Degustación', price: '€2,900+', sub: 'The full experience', lines: ['Fully custom design', 'Ordering, shop or gift cards', 'Photo shoot direction', 'Extra languages', 'Usually live in a few weeks'] },
     ],
     care: { name: 'Care plan', price: '€39 / month', body: 'Hosting, security, backups, and small edits whenever you need them. Cancel any time.' },
   },
@@ -254,7 +254,7 @@ export const en: SiteContent = {
     title: ['Questions,', 'answered.'],
     side: 'Something else on your mind? Ask us. You’ll get a straight answer, not a sales pitch.',
     items: [
-      { q: 'How long does it take?', a: 'A one-page site is usually live in about two weeks. A full site with menus and bookings takes three to four weeks. Most of that time is waiting for photos and text, and we help with both.' },
+      { q: 'How long does it take?', a: 'A one-page site is usually live in 2–4 days. A full site with menus and bookings usually takes a week, and a fully custom one a few weeks. Most of that time is waiting for photos and text, and we help with both.' },
       { q: 'Do I need to know anything technical?', a: 'No. We handle the domain, hosting, email setup and Google. You don’t need to touch any of it.' },
       { q: 'Will my site be in Spanish and English?', a: 'Yes. Every site we build has English and Spanish versions by default, and we can add other languages for tourist-heavy areas.' },
       { q: 'Can you redesign my existing website?', a: 'Of course. We keep what works, move your domain without downtime, and make sure Google doesn’t lose track of you.' },

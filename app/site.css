@@ -610,6 +610,9 @@ body:has(.zv)::before { display: none; }
 .zv-form-foot { display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap; margin-top: 10px; }
 .zv-form-foot small { color: var(--ink-3); font-size: 13px; max-width: 22em; }
 .zv-form-err { margin-top: 14px; color: var(--tomato-2); font-size: 14.5px; }
+/* Stops clear of the fixed header when scrolled to. */
+.zv-form--done { scroll-margin-top: 124px; }
+.zv-form--done:focus { outline: none; }
 .zv-form-done { text-align: left; padding: 24px 0; }
 .zv-form-done .zv-h3 { font-size: clamp(34px, 3.4vw, 48px); margin: 18px 0 14px; }
 .zv-form-done p { color: var(--ink-2); }
@@ -802,7 +805,12 @@ body:has(.zv)::before { display: none; }
 }
 
 /* ---------- /demo landing page ---------- */
-.zv-demo-top { display: flex; align-items: center; justify-content: space-between; padding-top: 24px; padding-bottom: 24px; }
+.zv-demopage .zv-nav-links, .zv-demopage .zv-clock-wrap, .zv-demopage .zv-nav-right .zv-btn { display: none; }
+@media (min-width: 1101px) {
+  /* The form column is sticky here, so the header scrolls away instead of covering it. */
+  .zv-demopage .zv-nav { position: absolute; transform: none; background: none; border-color: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; }
+}
+.zv-demopage .zv-demo { padding-top: calc(76px + clamp(24px, 4vw, 56px)); }
 .zv-demo { padding: clamp(24px, 4vw, 56px) 0 clamp(64px, 8vw, 120px); }
 .zv-demo-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: 'intro form' 'more form'; column-gap: clamp(40px, 6vw, 96px); align-items: start; }
 .zv-demo-grid > :first-child { grid-area: intro; }

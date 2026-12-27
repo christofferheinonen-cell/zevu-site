@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from 'react'
 import type { Locale, SiteContent } from '@/lib/content'
 import { LEGAL_UI } from '@/lib/content/legal'
 import { trackGaLead } from '@/lib/ga'
+import FormDone from './FormDone'
 import FormPrivacy from './FormPrivacy'
 import { Arrow } from './Icons'
 
@@ -69,17 +70,7 @@ export default function ContactForm({ t, locale, defaultType, pkg }: { t: SiteCo
     }
   }
 
-  if (status === 'done') {
-    return (
-      <div className="zv-form" role="status">
-        <div className="zv-form-done">
-          <span className="zv-eyebrow">{f.doneEyebrow}</span>
-          <h3 className="zv-h3">{f.doneTitle}</h3>
-          <p>{f.doneBody}</p>
-        </div>
-      </div>
-    )
-  }
+  if (status === 'done') return <FormDone eyebrow={f.doneEyebrow} title={f.doneTitle} body={f.doneBody} heading="h3" />
 
   return (
     <form className="zv-form" onSubmit={onSubmit} noValidate>
