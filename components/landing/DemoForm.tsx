@@ -1,5 +1,5 @@
 'use client'
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { Locale, SiteContent } from '@/lib/content'
 import { LEGAL_UI } from '@/lib/content/legal'
 import FormPrivacy from '@/components/site/FormPrivacy'
@@ -15,6 +15,11 @@ export default function DemoForm({ f, locale, types, defaultType, headingId = 'd
   // The button stays off until this script runs: a native submit would put the fields in the URL, which analytics tools read.
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
+  // Make sure the message is seen, also when submitting with Enter from a field further up.
+  const errorRef = useRef<HTMLParagraphElement>(null)
+  useEffect(() => {
+    if (status === 'error') errorRef.current?.scrollIntoView({ block: 'nearest' })
+  }, [status, error])
   const [type, setType] = useState(types.some(t => t.value === defaultType) ? defaultType! : types[0].value)
   const [pkg, setPkg] = useState('')
 
@@ -121,7 +126,7 @@ export default function DemoForm({ f, locale, types, defaultType, headingId = 'd
           <span className="zv-btn-ico"><Arrow /></span>
         </button>
       </div>
-      {status === 'error' && error ? <p className="zv-form-err" role="alert">{error}</p> : null}
+      {status === 'error' && error ? <p ref={errorRef} className="zv-form-err" role="alert">{error}</p> : null}
     </form>
   )
 }

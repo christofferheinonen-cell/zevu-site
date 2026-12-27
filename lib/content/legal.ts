@@ -69,7 +69,7 @@ export const LEGAL_UI: Record<Locale, LegalUi> = {
     banner: {
       label: 'Cookie choice',
       title: 'Cookies',
-      body: 'With your permission, we use Google Analytics cookies to count visits, and Meta (Facebook and Instagram) cookies to measure and improve our ads. Meta can also use this data to personalise the ads you see. Cookies are only set if you accept. The site works the same either way.',
+      body: 'We’d like to use Google Analytics cookies to count visits and Meta (Facebook, Instagram) cookies to measure and improve our ads. Meta can also use them to personalise the ads you see. Only if you accept.',
       policy: 'Cookie policy',
       accept: 'Accept all',
       essentials: 'Essentials only',
@@ -113,7 +113,7 @@ export const LEGAL_UI: Record<Locale, LegalUi> = {
     banner: {
       label: 'Elección de cookies',
       title: 'Cookies',
-      body: 'Con tu permiso, usamos cookies de Google Analytics para contar las visitas y cookies de Meta (Facebook e Instagram) para medir y mejorar nuestros anuncios. Meta también puede usar estos datos para personalizar los anuncios que ves. Las cookies solo se instalan si las aceptas. La web funciona igual en ambos casos.',
+      body: 'Queremos usar cookies de Google Analytics para contar visitas y de Meta (Facebook, Instagram) para medir y mejorar nuestros anuncios. Meta también puede usarlas para personalizar los anuncios que ves. Solo si aceptas.',
       policy: 'Política de cookies',
       accept: 'Aceptar todo',
       essentials: 'Solo esenciales',

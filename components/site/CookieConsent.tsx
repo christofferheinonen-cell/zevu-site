@@ -62,6 +62,26 @@ export default function CookieConsent({ locale, gaId, pixelId }: { locale: Local
     if (view === 'choose') panel.current?.focus()
   }, [view])
 
+  // Keep the banner from hiding what is behind it: focused fields and form
+  // errors scroll clear of it, and the end of the page stays reachable.
+  useEffect(() => {
+    const el = panel.current
+    if (view === 'closed' || !el) return
+    const root = document.documentElement
+    const update = () => {
+      const space = `${el.offsetHeight + 32}px`
+      root.style.scrollPaddingBottom = space
+      document.body.style.paddingBottom = space
+    }
+    const observer = new ResizeObserver(update)
+    observer.observe(el)
+    return () => {
+      observer.disconnect()
+      root.style.scrollPaddingBottom = ''
+      document.body.style.paddingBottom = ''
+    }
+  }, [view])
+
   function decide(next: Consent) {
     writeConsent(next)
     setView('closed')
