@@ -67,6 +67,12 @@ same rules, but only need the `data-z="hero"` section.
 | `NEXT_PUBLIC_META_PIXEL_ID` | Meta Pixel ID (public), defaults to Zevu's pixel. Loads only with marketing consent. Set it empty to turn the pixel off, e.g. on preview deployments. |
 | `GOOGLE_SERVICE_ACCOUNT_JSON`, `GOOGLE_GA4_PROPERTY_ID`, `GOOGLE_SEARCH_CONSOLE_SITE_URL` | Admin Analytics and Search Console pages |
 
+## Conversions
+
+A contact or demo form accepted by the server sends the GA4 event `generate_lead` (`lib/ga.ts`), only if
+the visitor accepted analytics cookies. `/admin/analytics` shows it by channel, landing page and form
+page, together with any other event marked as a key event in GA4.
+
 ## Develop
 
 ```bash

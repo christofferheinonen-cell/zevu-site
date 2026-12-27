@@ -1,5 +1,6 @@
 import 'server-only'
 import { createSign } from 'node:crypto'
+import { LEAD_EVENT } from './ga'
 
 function base64url(input: string | Buffer): string {
   const b64 = Buffer.isBuffer(input)
@@ -55,8 +56,16 @@ export type Ga4Summary = {
   bounceRate: number
 }
 
-export type Ga4ConversionEvent = {
-  name: string
+/** Conversions that share the same event, origin and pages. */
+export type Ga4Conversion = {
+  event: string
+  channel: string
+  /** e.g. "google / organic" */
+  source: string
+  /** First page of the visit. */
+  landingPage: string
+  /** Page the visitor was on when they converted. */
+  page: string
   count: number
 }
 
@@ -64,10 +73,14 @@ export type Ga4Data = {
   summary: Ga4Summary
   topPages: { path: string; pageviews: number; users: number }[]
   topSources: { source: string; sessions: number; users: number }[]
-  conversions: Ga4ConversionEvent[]
+  conversions: Ga4Conversion[]
+  /** Set when only the conversions report failed. */
+  conversionsError?: string
   startDate: string
   endDate: string
 }
+
+type Ga4Report = { rows?: { dimensionValues: { value: string }[]; metricValues: { value: string }[] }[] }
 
 function fmt(d: Date): string {
   return d.toISOString().slice(0, 10)
@@ -95,72 +108,67 @@ export async function fetchGa4Data(days = 28): Promise<Ga4Data> {
   const headers = { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' }
   const dateRange = { startDate: fmt(startDate), endDate: fmt(endDate) }
 
-  const [summaryRes, pagesRes, sourcesRes, convRes] = await Promise.all([
-    // Overall summary metrics
-    fetch(base, {
-      method: 'POST',
-      headers,
-      body: JSON.stringify({
-        dateRanges: [dateRange],
-        metrics: [
-          { name: 'sessions' },
-          { name: 'totalUsers' },
-          { name: 'newUsers' },
-          { name: 'screenPageViews' },
-          { name: 'averageSessionDuration' },
-          { name: 'bounceRate' },
-        ],
-      }),
-    }),
-    // Top pages
-    fetch(base, {
-      method: 'POST',
-      headers,
-      body: JSON.stringify({
-        dateRanges: [dateRange],
-        dimensions: [{ name: 'pagePath' }],
-        metrics: [{ name: 'screenPageViews' }, { name: 'totalUsers' }],
-        orderBys: [{ metric: { metricName: 'screenPageViews' }, desc: true }],
-        limit: 20,
-      }),
-    }),
-    // Traffic sources
-    fetch(base, {
-      method: 'POST',
-      headers,
-      body: JSON.stringify({
-        dateRanges: [dateRange],
-        dimensions: [{ name: 'sessionDefaultChannelGroup' }],
-        metrics: [{ name: 'sessions' }, { name: 'totalUsers' }],
-        orderBys: [{ metric: { metricName: 'sessions' }, desc: true }],
-        limit: 10,
-      }),
-    }),
-    // Conversion events
-    fetch(base, {
-      method: 'POST',
-      headers,
-      body: JSON.stringify({
-        dateRanges: [dateRange],
-        dimensions: [{ name: 'eventName' }],
-        metrics: [{ name: 'eventCount' }],
-        dimensionFilter: {
-          filter: {
-            fieldName: 'isKeyEvent',
-            stringFilter: { value: 'true' },
-          },
-        },
-        orderBys: [{ metric: { metricName: 'eventCount' }, desc: true }],
-        limit: 20,
-      }),
-    }),
-  ])
+  const runReport = async (body: object): Promise<Ga4Report> => {
+    const res = await fetch(base, { method: 'POST', headers, body: JSON.stringify({ dateRanges: [dateRange], ...body }) })
+    if (!res.ok) {
+      const err = (await res.json().catch(() => null)) as { error?: { message?: string } } | null
+      throw new Error(err?.error?.message ?? `GA4 report error ${res.status}`)
+    }
+    return res.json()
+  }
+
+  let conversionsError: string | undefined
 
   const [summaryData, pagesData, sourcesData, convData] = await Promise.all([
-    summaryRes.json() as Promise<{ rows?: { metricValues: { value: string }[] }[] }>,
-    pagesRes.json() as Promise<{ rows?: { dimensionValues: { value: string }[]; metricValues: { value: string }[] }[] }>,
-    sourcesRes.json() as Promise<{ rows?: { dimensionValues: { value: string }[]; metricValues: { value: string }[] }[] }>,
-    convRes.json() as Promise<{ rows?: { dimensionValues: { value: string }[]; metricValues: { value: string }[] }[] }>,
+    // Overall summary metrics
+    runReport({
+      metrics: [
+        { name: 'sessions' },
+        { name: 'totalUsers' },
+        { name: 'newUsers' },
+        { name: 'screenPageViews' },
+        { name: 'averageSessionDuration' },
+        { name: 'bounceRate' },
+      ],
+    }),
+    // Top pages
+    runReport({
+      dimensions: [{ name: 'pagePath' }],
+      metrics: [{ name: 'screenPageViews' }, { name: 'totalUsers' }],
+      orderBys: [{ metric: { metricName: 'screenPageViews' }, desc: true }],
+      limit: 20,
+    }),
+    // Traffic sources
+    runReport({
+      dimensions: [{ name: 'sessionDefaultChannelGroup' }],
+      metrics: [{ name: 'sessions' }, { name: 'totalUsers' }],
+      orderBys: [{ metric: { metricName: 'sessions' }, desc: true }],
+      limit: 20,
+    }),
+    // Conversions: the site's own form event, plus anything marked as a key event in GA4
+    runReport({
+      dimensions: [
+        { name: 'eventName' },
+        { name: 'sessionDefaultChannelGroup' },
+        { name: 'sessionSourceMedium' },
+        { name: 'landingPage' },
+        { name: 'pagePath' },
+      ],
+      metrics: [{ name: 'eventCount' }],
+      dimensionFilter: {
+        orGroup: {
+          expressions: [
+            { filter: { fieldName: 'eventName', stringFilter: { value: LEAD_EVENT } } },
+            { filter: { fieldName: 'isKeyEvent', stringFilter: { value: 'true' } } },
+          ],
+        },
+      },
+      orderBys: [{ metric: { metricName: 'eventCount' }, desc: true }],
+      limit: 10000,
+    }).catch((err): Ga4Report => {
+      conversionsError = err instanceof Error ? err.message : String(err)
+      return {}
+    }),
   ])
 
   const sr = summaryData.rows?.[0]
@@ -188,7 +196,11 @@ export async function fetchGa4Data(days = 28): Promise<Ga4Data> {
   }))
 
   const conversions = (convData.rows ?? []).map(r => ({
-    name: dimVal(r, 0),
+    event: dimVal(r, 0),
+    channel: dimVal(r, 1),
+    source: dimVal(r, 2),
+    landingPage: dimVal(r, 3),
+    page: dimVal(r, 4),
     count: metricVal(r, 0),
   }))
 
@@ -197,6 +209,7 @@ export async function fetchGa4Data(days = 28): Promise<Ga4Data> {
     topPages,
     topSources,
     conversions,
+    conversionsError,
     startDate: fmt(startDate),
     endDate: fmt(endDate),
   }

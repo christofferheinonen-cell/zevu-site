@@ -5,6 +5,7 @@ import { LEGAL_UI } from '@/lib/content/legal'
 import FormPrivacy from '@/components/site/FormPrivacy'
 import type { DemoContent } from '@/lib/content/demo'
 import { Arrow } from '@/components/site/Icons'
+import { trackGaLead } from '@/lib/ga'
 import { trackLead } from '@/lib/meta-pixel'
 
 type Status = 'idle' | 'sending' | 'done' | 'error'
@@ -72,7 +73,10 @@ export default function DemoForm({ f, locale, types, defaultType, headingId = 'd
       if (!res.ok) throw new Error(String(res.status))
       setStatus('done')
       // The API also answers OK to honeypot submissions, so bots must be excluded here.
-      if (!get('website_hp')) trackLead()
+      if (!get('website_hp')) {
+        trackLead()
+        trackGaLead('demo')
+      }
     } catch (err) {
       setError(err instanceof Error && err.message === 'rate' ? f.errRate : f.errServer)
       setStatus('error')
