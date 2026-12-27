@@ -928,5 +928,12 @@ body:has(.zv)::before { display: none; }
 .zv-consent-opts input:focus-visible { outline: 2px solid var(--saffron); outline-offset: 2px; }
 .zv-consent-opts input:disabled { cursor: default; }
 @media (max-width: 560px) {
-  .zv-consent-btns { width: 100%; grid-auto-flow: row; }
+  .zv-consent { padding-bottom: 10px; }
+  .zv-consent-in { padding: 14px 16px; gap: 12px; }
+  .zv-consent-in p { flex-basis: 100%; font-size: 13px; line-height: 1.4; }
+  .zv-consent-btns { width: 100%; gap: 8px; }
+  .zv-consent-btn { min-width: 0; padding: 0 8px; font-size: 14px; }
+  .zv-consent-opts { gap: 8px; }
+  .zv-consent-opts label { font-size: 13px; line-height: 1.4; }
+  .zv-consent-opts + .zv-consent-btns { grid-auto-flow: row; }
 }
