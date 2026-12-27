@@ -1,7 +1,7 @@
 import { CONSENT_KEY, CONSENT_MONTHS } from '@/lib/content/legal'
 
 /** Bump when a new purpose is added: older records are ignored and everyone is asked again. */
-const CONSENT_VERSION = 2
+const CONSENT_VERSION = 3
 
 export interface Consent {
   analytics: boolean
@@ -11,7 +11,8 @@ export interface Consent {
 /**
  * The stored choice, or null if there is none, it has expired or it was made
  * for an older version. Version 1 (`{ v: 'granted' | 'denied' }`) covered
- * Google Analytics only and never counts as consent here.
+ * Google Analytics only and never counts as consent here. Version 2 did not
+ * say that Meta can use the data to personalise ads.
  */
 export function readConsent(): Consent | null {
   try {

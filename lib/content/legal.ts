@@ -69,7 +69,7 @@ export const LEGAL_UI: Record<Locale, LegalUi> = {
     banner: {
       label: 'Cookie choice',
       title: 'Cookies',
-      body: 'With your permission, we use Google Analytics cookies to count visits, and Meta (Facebook and Instagram) cookies to measure and improve our ads. They are only set if you accept. The site works the same either way.',
+      body: 'With your permission, we use Google Analytics cookies to count visits, and Meta (Facebook and Instagram) cookies to measure and improve our ads. Meta can also use this data to personalise the ads you see. Cookies are only set if you accept. The site works the same either way.',
       policy: 'Cookie policy',
       accept: 'Accept all',
       essentials: 'Essentials only',
@@ -77,7 +77,7 @@ export const LEGAL_UI: Record<Locale, LegalUi> = {
       save: 'Save my choice',
       necessary: { name: 'Essential.', body: 'Remembers your choices. Always on.' },
       analytics: { name: 'Analytics (Google).', body: 'Counts visits and shows us which pages are useful.' },
-      marketing: { name: 'Marketing (Meta).', body: 'Tells us and Meta which ads lead to visits and preview requests, so we can improve our ads.' },
+      marketing: { name: 'Marketing (Meta).', body: 'Tells us and Meta which ads lead to visits and preview requests, so we can improve our ads. Meta can also use this to personalise the ads you see.' },
     },
   },
   es: {
@@ -113,7 +113,7 @@ export const LEGAL_UI: Record<Locale, LegalUi> = {
     banner: {
       label: 'Elección de cookies',
       title: 'Cookies',
-      body: 'Con tu permiso, usamos cookies de Google Analytics para contar las visitas y cookies de Meta (Facebook e Instagram) para medir y mejorar nuestros anuncios. Solo se instalan si las aceptas. La web funciona igual en ambos casos.',
+      body: 'Con tu permiso, usamos cookies de Google Analytics para contar las visitas y cookies de Meta (Facebook e Instagram) para medir y mejorar nuestros anuncios. Meta también puede usar estos datos para personalizar los anuncios que ves. Las cookies solo se instalan si las aceptas. La web funciona igual en ambos casos.',
       policy: 'Política de cookies',
       accept: 'Aceptar todo',
       essentials: 'Solo esenciales',
@@ -121,7 +121,7 @@ export const LEGAL_UI: Record<Locale, LegalUi> = {
       save: 'Guardar mi elección',
       necessary: { name: 'Esenciales.', body: 'Recuerdan tus elecciones. Siempre activas.' },
       analytics: { name: 'Análisis (Google).', body: 'Cuentan las visitas y nos indican qué páginas resultan útiles.' },
-      marketing: { name: 'Marketing (Meta).', body: 'Nos indican a nosotros y a Meta qué anuncios generan visitas y solicitudes de demo, para mejorar nuestros anuncios.' },
+      marketing: { name: 'Marketing (Meta).', body: 'Nos indican a nosotros y a Meta qué anuncios generan visitas y solicitudes de demo, para mejorar nuestros anuncios. Meta también puede usarlo para personalizar los anuncios que ves.' },
     },
   },
 }

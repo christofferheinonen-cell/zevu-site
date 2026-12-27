@@ -115,7 +115,11 @@ export function PrivacyEn() {
         <li><strong>Google Ireland Limited</strong> (Google Workspace, Gmail): email inbox for hey@zevu.cc and for the form notifications. Holds your emails to us and the notification of each form you send.</li>
         <li><strong>Stripe Payments Europe, Limited</strong> (Ireland) and <strong>Stripe, LLC</strong> (USA): invoicing and payments for clients. For some purposes, such as fraud prevention and its own legal obligations, Stripe acts as an independent controller under <a href="https://stripe.com/privacy" target="_blank" rel="noreferrer">its own privacy policy</a>.</li>
       </ul>
-      <p>If you accept marketing cookies, <strong>Meta Platforms Ireland Limited</strong> (Ireland) also receives data about your visit through the Meta Pixel, to measure and improve our ads. Meta also uses this data for its own purposes, as explained in <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noreferrer">its privacy policy</a>.</p>
+      <p>If you accept marketing cookies, the Meta Pixel collects data about your visit and sends it to <strong>Meta Platforms Ireland Limited</strong> (Merrion Road, Dublin 4, D04 X2K5, Ireland), to measure and improve our ads. Meta does not act as our processor here:</p>
+      <ul>
+        <li><strong>Collecting the data and sending it to Meta:</strong> Meta and we are joint controllers (Art. 26 GDPR). Under <a href="https://www.facebook.com/legal/controller_addendum" target="_blank" rel="noreferrer">our agreement with Meta</a>, we inform you and Meta answers requests about the data it stores. We are also the ones who ask for your consent. You can use your rights with either of us.</li>
+        <li><strong>What Meta does with the data afterwards:</strong> Meta is an independent controller and uses it for its own purposes, including personalising ads. <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noreferrer">Meta’s privacy policy</a> explains this, its legal bases, how to contact its data protection officer and how to use your rights with Meta.</li>
+      </ul>
       <p>If you contact us on WhatsApp, your messages are handled by WhatsApp (Meta) under its own terms and privacy policy.</p>
       <p>We may also disclose data to public authorities, such as the tax administration, when the law requires it.</p>
 
@@ -131,6 +135,7 @@ export function PrivacyEn() {
         <li><strong>Hashed IP addresses for form rate limiting:</strong> 10 minutes.</li>
         <li><strong>Hosting logs:</strong> for the short period set by Vercel for security and operations.</li>
         <li><strong>Analytics and marketing cookies:</strong> see the <Link href={legalPath('en', 'cookies')}>cookie policy</Link>.</li>
+        <li><strong>Data sent to Meta with the Meta Pixel:</strong> Meta’s business terms let it keep this data for up to two years. Meta’s privacy policy explains how long it keeps data for its own purposes.</li>
       </ul>
 
       <h2>7. Your rights</h2>
@@ -150,7 +155,7 @@ export function PrivacyEn() {
       <p>If you think we have not handled your data properly, please tell us first so we can fix it. You also have the right to complain to a data protection authority. Our lead authority is the Finnish Data Protection Ombudsman (Tietosuojavaltuutetun toimisto, <a href="https://tietosuoja.fi/en" target="_blank" rel="noreferrer">tietosuoja.fi</a>). If you live in Spain, you can also contact the Spanish Data Protection Agency (Agencia Española de Protección de Datos, <a href="https://www.aepd.es" target="_blank" rel="noreferrer">aepd.es</a>), or the authority of the EU country where you live or work.</p>
 
       <h2>9. Automated decisions</h2>
-      <p>We do not make decisions based solely on automated processing, and we do not profile you.</p>
+      <p>We do not make decisions about you based solely on automated processing, and we do not build profiles of you ourselves. If you accept marketing cookies, Meta may combine the data from your visit with other information it has about you to build a profile and decide which ads to show you. You can stop us sending this data at any time by withdrawing your consent.</p>
 
       <h2>10. Security</h2>
       <p>We use technical and organisational measures to protect your data, including encrypted connections (HTTPS), restricted access to our admin area, and providers that meet recognised security standards.</p>
@@ -195,7 +200,7 @@ export function CookiesEn() {
 
       <h2>4. Meta Pixel</h2>
       <p>If you accept marketing cookies, we use the Meta Pixel, provided by Meta Platforms Ireland Limited (Merrion Road, Dublin 4, D04 X2K5, Ireland), to measure and improve our ads on Facebook and Instagram. It tells Meta which pages you visit and that a demo request was sent, together with your IP address, browser details and the cookie identifiers above. We do not send Meta your name, email address, phone number, business name, link or message.</p>
-      <p>Meta may link this information to your Facebook or Instagram account, may use its own cookies on facebook.com, and also uses the data for its own purposes. Data may be transferred to Meta Platforms, Inc. in the United States, which is certified under the EU-U.S. Data Privacy Framework. For more information see <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noreferrer">Meta’s privacy policy</a> and <a href="https://www.facebook.com/privacy/policies/cookies" target="_blank" rel="noreferrer">its cookie policy</a>.</p>
+      <p>Meta may link this information to your Facebook or Instagram account, may use its own cookies on facebook.com, and also uses the data for its own purposes, including personalising the ads you see. Its business terms let it keep the data for up to two years. Meta and we are joint controllers for collecting the data and sending it to Meta; see section 4 of our <Link href={legalPath('en', 'privacy')}>privacy policy</Link>. Data may be transferred to Meta Platforms, Inc. in the United States, which is certified under the EU-U.S. Data Privacy Framework. For more information see <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noreferrer">Meta’s privacy policy</a> and <a href="https://www.facebook.com/privacy/policies/cookies" target="_blank" rel="noreferrer">its cookie policy</a>.</p>
 
       <h2>5. More information</h2>
       <p>How we handle personal data in general is explained in our <Link href={legalPath('en', 'privacy')}>privacy policy</Link>. Questions: <Mail />.</p>
