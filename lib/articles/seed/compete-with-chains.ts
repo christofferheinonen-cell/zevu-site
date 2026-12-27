@@ -14,8 +14,8 @@ export const competeWithChains: Article[] = [
     metaDescription: 'How an independent restaurant, bar or café can compete with chains and franchises: where you can’t win, where you always can, and how to show it online.',
     focusKeyword: 'independent restaurant',
     excerpt: 'A chain opens down the street with a bigger budget and a lower price. You can’t outspend it. You can make it irrelevant to the guests who matter most to you.',
-    publishAt: '2027-01-07T09:20:00.000Z',
-    updatedAt: '2027-01-07T09:20:00.000Z',
+    publishAt: '2027-01-05T09:10:00.000Z',
+    updatedAt: '2027-01-05T09:10:00.000Z',
     body: `
 <p><strong>Short answer:</strong> an independent restaurant should not try to beat a chain on price, speed or advertising. Compete where chains are weak: people, local produce, a real story, flexibility and the feeling of being known. Then make sure those strengths are visible online, because chains are very good at being easy to find and easy to book.</p>
 
@@ -71,8 +71,8 @@ export const competeWithChains: Article[] = [
     metaDescription: 'Cómo puede un restaurante, bar o cafetería independiente competir con las franquicias y cadenas: dónde no puedes ganar, dónde sí y cómo enseñarlo online.',
     focusKeyword: 'competir con las franquicias',
     excerpt: 'Abre una cadena en tu calle con más presupuesto y precios más bajos. No puedes gastar más que ella. Sí puedes hacer que no importe a los clientes que más te importan.',
-    publishAt: '2027-01-07T09:25:00.000Z',
-    updatedAt: '2027-01-07T09:25:00.000Z',
+    publishAt: '2027-01-05T09:15:00.000Z',
+    updatedAt: '2027-01-05T09:15:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> para competir con las franquicias, un local independiente no debe intentar ganarles en precio, rapidez o publicidad. Compite donde las cadenas son débiles: las personas, el producto local, una historia de verdad, la flexibilidad y la sensación de que te conocen. Después asegúrate de que eso se ve online, porque las cadenas son muy buenas siendo fáciles de encontrar y de reservar.</p>
 

@@ -14,8 +14,8 @@ export const restaurantOpening: Article[] = [
     metaDescription: 'How to promote a restaurant opening: what to set up online before the doors open, how to run a soft opening, and how to turn first guests into reviews.',
     focusKeyword: 'restaurant opening',
     excerpt: 'The weeks before and after a restaurant opening decide how quickly you fill up. Here’s a practical plan, starting six weeks before the doors open.',
-    publishAt: '2027-01-04T09:10:00.000Z',
-    updatedAt: '2027-01-04T09:10:00.000Z',
+    publishAt: '2027-01-02T09:10:00.000Z',
+    updatedAt: '2027-01-02T09:10:00.000Z',
     body: `
 <p><strong>Short answer:</strong> a successful restaurant opening starts online weeks before the doors open. Set up your Google listing and a simple website early, build a list of interested people, run a soft opening for neighbours, and ask your first guests for reviews. By opening day, people should already know your name.</p>
 
@@ -75,8 +75,8 @@ export const restaurantOpening: Article[] = [
     metaDescription: 'Cómo promocionar la apertura de un restaurante: qué preparar online antes de abrir, cómo hacer una apertura suave y cómo lograr las primeras reseñas.',
     focusKeyword: 'promocionar la apertura',
     excerpt: 'Las semanas antes y después de abrir deciden lo rápido que se llena un restaurante. Aquí tienes un plan práctico, empezando seis semanas antes de abrir las puertas.',
-    publishAt: '2027-01-04T09:15:00.000Z',
-    updatedAt: '2027-01-04T09:15:00.000Z',
+    publishAt: '2027-01-02T09:15:00.000Z',
+    updatedAt: '2027-01-02T09:15:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> para promocionar la apertura de un restaurante hay que empezar online semanas antes de abrir. Crea pronto tu ficha de Google y una web sencilla, reúne una lista de interesados, haz una apertura suave para los vecinos y pide reseña a tus primeros clientes. El día de la apertura, la gente ya debería conocer tu nombre.</p>
 

@@ -14,8 +14,8 @@ export const groupBookings: Article[] = [
     metaDescription: 'How to get more group bookings for your restaurant: birthdays, team lunches and company dinners, with set menus, a fast quote, a deposit and a group page.',
     focusKeyword: 'group bookings',
     excerpt: 'One group of twenty is worth more than ten tables of two, and it’s booked weeks ahead. Here’s how to win more of them, not just at Christmas.',
-    publishAt: '2027-01-11T09:20:00.000Z',
-    updatedAt: '2027-01-11T09:20:00.000Z',
+    publishAt: '2027-01-06T09:10:00.000Z',
+    updatedAt: '2027-01-06T09:10:00.000Z',
     body: `
 <p><strong>Short answer:</strong> to get more group bookings, make it obvious that you welcome groups, publish group menus with prices, answer enquiries the same day with a clear quote, and secure the booking with a deposit. Groups book with whoever replies first and makes it easy, and they book all year, not only for Christmas.</p>
 
@@ -72,8 +72,8 @@ export const groupBookings: Article[] = [
     metaDescription: 'Cómo conseguir más reservas de grupo en tu restaurante: cumpleaños, comidas de equipo y cenas de empresa, con menús cerrados, presupuesto rápido y señal.',
     focusKeyword: 'reservas de grupo',
     excerpt: 'Un grupo de veinte vale más que diez mesas de dos, y se reserva con semanas de antelación. Así puedes conseguir más, no solo en Navidad.',
-    publishAt: '2027-01-11T09:25:00.000Z',
-    updatedAt: '2027-01-11T09:25:00.000Z',
+    publishAt: '2027-01-06T09:15:00.000Z',
+    updatedAt: '2027-01-06T09:15:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> para conseguir más reservas de grupo, deja claro que los grupos son bienvenidos, publica menús de grupo con precio, responde a las consultas el mismo día con un presupuesto claro y asegura la reserva con una señal. Los grupos reservan con quien contesta primero y se lo pone fácil, y reservan todo el año, no solo en Navidad.</p>
 
