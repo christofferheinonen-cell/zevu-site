@@ -186,7 +186,7 @@ export function CookiesEn() {
       </div>
 
       <h2>2. Your choice</h2>
-      <p>On your first visit a banner lets you accept all, reject all or choose. Analytics and marketing are separate choices, and both are off until you turn them on. Until you accept analytics, Google Analytics is not loaded and sets no cookies. Until you accept marketing, the Meta Pixel is not loaded, sets no cookies and sends nothing to Meta. If you click <strong>Reject all</strong>, or ignore the banner, the site works exactly the same.</p>
+      <p>On your first visit a banner lets you accept all cookies, keep essentials only or decline. Essentials only and Decline do the same: nothing optional is loaded. You can also choose individually. Analytics and marketing are separate choices, and both are off until you turn them on. Until you accept analytics, Google Analytics is not loaded and sets no cookies. Until you accept marketing, the Meta Pixel is not loaded, sets no cookies and sends nothing to Meta. If you click <strong>Essentials only</strong> or <strong>Decline</strong>, or ignore the banner, the site works exactly the same.</p>
       <p>You can change each choice at any time with <CookieSettingsButton label="Cookie settings" className="zv-inline-btn" />, also linked in the footer of every page. If you withdraw consent, we delete the Google Analytics or Meta cookies and storage listed above and stop loading that tool.</p>
       <p>You can also block or delete cookies in your browser settings. Blocking strictly necessary storage may stop parts of the site from remembering your choices.</p>
 

@@ -32,7 +32,7 @@ export interface LegalUi {
   /** First-layer notice above every form submit button. */
   formNotice: { lead: string; body: string; link: string }
   checkbox: { before: string; link: string; after: string; error: string }
-  banner: { label: string; title: string; body: string; policy: string; accept: string; reject: string; choose: string; save: string; necessary: BannerOption; analytics: BannerOption; marketing: BannerOption }
+  banner: { label: string; title: string; body: string; policy: string; accept: string; essentials: string; reject: string; choose: string; save: string; necessary: BannerOption; analytics: BannerOption; marketing: BannerOption }
 }
 
 export const LEGAL_UI: Record<Locale, LegalUi> = {
@@ -72,10 +72,11 @@ export const LEGAL_UI: Record<Locale, LegalUi> = {
       body: 'With your permission, we use Google Analytics cookies to count visits, and Meta (Facebook and Instagram) cookies to measure and improve our ads. They are only set if you accept. The site works the same either way.',
       policy: 'Cookie policy',
       accept: 'Accept all',
-      reject: 'Reject all',
-      choose: 'Choose',
+      essentials: 'Essentials only',
+      reject: 'Decline',
+      choose: 'Choose individually',
       save: 'Save my choice',
-      necessary: { name: 'Necessary.', body: 'Remembers your choices. Always on.' },
+      necessary: { name: 'Essential.', body: 'Remembers your choices. Always on.' },
       analytics: { name: 'Analytics (Google).', body: 'Counts visits and shows us which pages are useful.' },
       marketing: { name: 'Marketing (Meta).', body: 'Tells us and Meta which ads lead to visits and preview requests, so we can improve our ads.' },
     },
@@ -116,10 +117,11 @@ export const LEGAL_UI: Record<Locale, LegalUi> = {
       body: 'Con tu permiso, usamos cookies de Google Analytics para contar las visitas y cookies de Meta (Facebook e Instagram) para medir y mejorar nuestros anuncios. Solo se instalan si las aceptas. La web funciona igual en ambos casos.',
       policy: 'Política de cookies',
       accept: 'Aceptar todo',
-      reject: 'Rechazar todo',
-      choose: 'Elegir',
+      essentials: 'Solo esenciales',
+      reject: 'Rechazar',
+      choose: 'Elegir una a una',
       save: 'Guardar mi elección',
-      necessary: { name: 'Necesarias.', body: 'Recuerdan tus elecciones. Siempre activas.' },
+      necessary: { name: 'Esenciales.', body: 'Recuerdan tus elecciones. Siempre activas.' },
       analytics: { name: 'Análisis (Google).', body: 'Cuentan las visitas y nos indican qué páginas resultan útiles.' },
       marketing: { name: 'Marketing (Meta).', body: 'Nos indican a nosotros y a Meta qué anuncios generan visitas y solicitudes de demo, para mejorar nuestros anuncios.' },
     },

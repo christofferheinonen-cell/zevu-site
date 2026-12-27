@@ -185,7 +185,7 @@ export function CookiesEs() {
       </div>
 
       <h2>2. Tu elección</h2>
-      <p>En tu primera visita, un aviso te permite aceptar todo, rechazar todo o elegir. Análisis y marketing son elecciones independientes, y ambas están desactivadas hasta que las actives. Hasta que aceptes el análisis, Google Analytics no se carga ni instala ninguna cookie. Hasta que aceptes el marketing, el píxel de Meta no se carga, no instala ninguna cookie ni envía nada a Meta. Si pulsas <strong>Rechazar todo</strong>, o ignoras el aviso, la web funciona exactamente igual.</p>
+      <p>En tu primera visita, un aviso te permite aceptar todas las cookies, dejar solo las esenciales o rechazar. Solo esenciales y Rechazar hacen lo mismo: no se carga nada opcional. También puedes elegir una a una. Análisis y marketing son elecciones independientes, y ambas están desactivadas hasta que las actives. Hasta que aceptes el análisis, Google Analytics no se carga ni instala ninguna cookie. Hasta que aceptes el marketing, el píxel de Meta no se carga, no instala ninguna cookie ni envía nada a Meta. Si pulsas <strong>Solo esenciales</strong> o <strong>Rechazar</strong>, o ignoras el aviso, la web funciona exactamente igual.</p>
       <p>Puedes cambiar cada elección en cualquier momento en <CookieSettingsButton label="Configurar cookies" className="zv-inline-btn" />, enlace que también está en el pie de todas las páginas. Si retiras el consentimiento, borramos las cookies y el almacenamiento de Google Analytics o de Meta indicados arriba y dejamos de cargar esa herramienta.</p>
       <p>También puedes bloquear o eliminar las cookies desde la configuración de tu navegador. Si bloqueas el almacenamiento técnico, es posible que la web no recuerde tus preferencias.</p>
 

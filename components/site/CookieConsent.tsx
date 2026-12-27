@@ -13,9 +13,10 @@ const NONE: Consent = { analytics: false, marketing: false }
 
 /**
  * Cookie banner (AEPD guidance): Google Analytics and the Meta Pixel are not
- * loaded, and set no cookies, until the visitor agrees to each purpose. Accept
- * all and Reject all have equal weight. The choice is kept for CONSENT_MONTHS,
- * and the footer's "Cookie settings" link opens the choices to change them.
+ * loaded, and set no cookies, until the visitor agrees. Accept all, Essentials
+ * only and Decline have equal weight; the last two both refuse everything
+ * optional. A text link and the footer's "Cookie settings" open the separate
+ * choice per purpose. The choice is kept for CONSENT_MONTHS.
  */
 export default function CookieConsent({ locale, gaId, pixelId }: { locale: Locale; gaId: string; pixelId: string }) {
   const t = LEGAL_UI[locale].banner
@@ -78,9 +79,6 @@ export default function CookieConsent({ locale, gaId, pixelId }: { locale: Local
     setConsent(next)
   }
 
-  const rejectAll = <button type="button" className="zv-consent-btn" onClick={() => decide(NONE)}>{t.reject}</button>
-  const acceptAll = <button type="button" className="zv-consent-btn" onClick={() => decide({ analytics: true, marketing: true })}>{t.accept}</button>
-
   return (
     <>
       {view !== 'closed' ? (
@@ -89,6 +87,12 @@ export default function CookieConsent({ locale, gaId, pixelId }: { locale: Local
             <p>
               <b>{t.title}.</b> {t.body}{' '}
               <Link href={legalPath(locale, 'cookies')}>{t.policy}</Link>
+              {view === 'intro' ? (
+                <>
+                  {' · '}
+                  <button type="button" className="zv-consent-link" onClick={() => { setDraft(NONE); setView('choose') }}>{t.choose}</button>
+                </>
+              ) : null}
             </p>
             {view === 'choose' ? (
               <div className="zv-consent-opts">
@@ -105,11 +109,11 @@ export default function CookieConsent({ locale, gaId, pixelId }: { locale: Local
               </div>
             ) : null}
             <div className="zv-consent-btns">
-              {rejectAll}
-              {acceptAll}
+              <button type="button" className="zv-consent-btn" onClick={() => decide({ analytics: true, marketing: true })}>{t.accept}</button>
               {view === 'choose'
-                ? <button type="button" className="zv-consent-btn zv-consent-btn-alt" onClick={() => decide(draft)}>{t.save}</button>
-                : <button type="button" className="zv-consent-btn zv-consent-btn-alt" onClick={() => { setDraft(NONE); setView('choose') }}>{t.choose}</button>}
+                ? <button type="button" className="zv-consent-btn" onClick={() => decide(draft)}>{t.save}</button>
+                : <button type="button" className="zv-consent-btn" onClick={() => decide(NONE)}>{t.essentials}</button>}
+              <button type="button" className="zv-consent-btn" onClick={() => decide(NONE)}>{t.reject}</button>
             </div>
           </div>
         </div>
