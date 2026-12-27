@@ -1,10 +1,11 @@
 import Link from 'next/link'
-import { CONTACT_EMAIL, GA_MEASUREMENT_ID, OWNER, PHONE_DISPLAY, WHATSAPP_NUMBER } from '@/lib/seo'
+import { WhatsAppLink } from '@/components/site/WhatsApp'
+import { CONTACT_EMAIL, GA_MEASUREMENT_ID, OWNER, PHONE_DISPLAY } from '@/lib/seo'
 import { CONSENT_KEY, CONSENT_MONTHS, legalPath } from '@/lib/content/legal'
 import { CookieSettingsButton } from '@/components/site/CookieConsent'
 
 const Mail = () => <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
-const Wa = () => <a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noreferrer">{PHONE_DISPLAY}</a>
+const Wa = () => <WhatsAppLink>{PHONE_DISPLAY}</WhatsAppLink>
 const gaCookie = `_ga_${GA_MEASUREMENT_ID.replace(/^G-/, '')}`
 
 function Owner() {
@@ -83,7 +84,7 @@ export function PrivacyEn() {
       <h3>Clients</h3>
       <p>If you hire us, we also handle the details needed to deliver and invoice the service: contact and billing details, the content you send us for your website, and our correspondence.</p>
       <h3>Technical data</h3>
-      <p>Like any website, our hosting provider receives your IP address, browser details and the pages you request, to deliver the site and protect it from abuse. When you send a form, a one-way hash of your IP address is stored for 10 minutes to limit repeated submissions. With your consent only, Google Analytics and the Meta Pixel collect information about your visit (see the <Link href={legalPath('en', 'cookies')}>cookie policy</Link>). If you accept marketing cookies, Meta receives the pages you visit, your IP address, browser details, the identifiers in its cookies and the fact that a demo request was sent. We do not send Meta anything you type in our forms.</p>
+      <p>Like any website, our hosting provider receives your IP address, browser details and the pages you request, to deliver the site and protect it from abuse. When you send a form, a one-way hash of your IP address is stored for 10 minutes to limit repeated submissions. With your consent only, Google Analytics and the Meta Pixel collect information about your visit (see the <Link href={legalPath('en', 'cookies')}>cookie policy</Link>). If you accept marketing cookies, Meta receives the pages you visit, your IP address, browser details, the identifiers in its cookies and the fact that a demo request was sent or a WhatsApp link was clicked. We do not send Meta anything you type in our forms.</p>
       <h3>WhatsApp and email</h3>
       <p>If you write to us by email or WhatsApp, we receive your contact details and whatever you send us.</p>
 
@@ -199,7 +200,7 @@ export function CookiesEn() {
       <p>Google Analytics is provided by Google Ireland Limited (Gordon House, Barrow Street, Dublin 4, Ireland). Data may be transferred to Google LLC in the United States, which is certified under the EU-U.S. Data Privacy Framework. Google Analytics 4 does not log or store IP addresses. For more information see <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer">Google’s privacy policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noreferrer">how Google uses data from sites that use its services</a>. We have set Google Analytics to keep data about visits for 2 months, after which Google deletes it.</p>
 
       <h2>4. Meta Pixel</h2>
-      <p>If you accept marketing cookies, we use the Meta Pixel, provided by Meta Platforms Ireland Limited (Merrion Road, Dublin 4, D04 X2K5, Ireland), to measure and improve our ads on Facebook and Instagram. It tells Meta which pages you visit and that a demo request was sent, together with your IP address, browser details and the cookie identifiers above. We do not send Meta your name, email address, phone number, business name, link or message.</p>
+      <p>If you accept marketing cookies, we use the Meta Pixel, provided by Meta Platforms Ireland Limited (Merrion Road, Dublin 4, D04 X2K5, Ireland), to measure and improve our ads on Facebook and Instagram. It tells Meta which pages you visit and that a demo request was sent or a WhatsApp link was clicked, together with your IP address, browser details and the cookie identifiers above. We do not send Meta your name, email address, phone number, business name, link or message.</p>
       <p>Meta may link this information to your Facebook or Instagram account, may use its own cookies on facebook.com, and also uses the data for its own purposes, including personalising the ads you see. Its business terms let it keep the data for up to two years. Meta and we are joint controllers for collecting the data and sending it to Meta; see section 4 of our <Link href={legalPath('en', 'privacy')}>privacy policy</Link>. Data may be transferred to Meta Platforms, Inc. in the United States, which is certified under the EU-U.S. Data Privacy Framework. For more information see <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noreferrer">Meta’s privacy policy</a> and <a href="https://www.facebook.com/privacy/policies/cookies" target="_blank" rel="noreferrer">its cookie policy</a>.</p>
 
       <h2>5. More information</h2>

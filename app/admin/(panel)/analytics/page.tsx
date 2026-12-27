@@ -1,5 +1,7 @@
 import Link from 'next/link'
 import { fetchGa4Data } from '@/lib/analytics'
+import { getLeadsSafe } from '@/lib/leads'
+import Conversions from '@/components/admin/Conversions'
 
 export const dynamic = 'force-dynamic'
 
@@ -37,6 +39,19 @@ export default async function AnalyticsPage({ searchParams }: Props) {
     data = await fetchGa4Data(validDays)
   } catch (err) {
     error = err instanceof Error ? err.message : 'Unknown error'
+  }
+
+  // Every form received in the same period, to show how many Analytics missed.
+  let enquiries: number | null = null
+  if (data) {
+    const { startDate, endDate } = data
+    const { leads, error: leadsError } = await getLeadsSafe()
+    if (!leadsError) {
+      enquiries = leads.filter(l => {
+        const day = l.createdAt.slice(0, 10)
+        return day >= startDate && day <= endDate
+      }).length
+    }
   }
 
   return (
@@ -104,44 +119,7 @@ export default async function AnalyticsPage({ searchParams }: Props) {
             </div>
           </div>
 
-          {/* Conversions */}
-          {data.conversions.length > 0 && (
-            <section className="adm-panel" style={{ marginBottom: '16px' }}>
-              <div className="adm-panel-head">
-                <h2>Conversion events</h2>
-              </div>
-              <div className="adm-tablewrap">
-                <table className="adm-table">
-                  <thead>
-                    <tr>
-                      <th>Event</th>
-                      <th className="adm-num">Count</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {data.conversions.map((c, i) => (
-                      <tr key={i}>
-                        <td><code>{c.name}</code></td>
-                        <td className="adm-num">{num(c.count)}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            </section>
-          )}
-
-          {data.conversions.length === 0 && (
-            <section className="adm-panel" style={{ marginBottom: '16px' }}>
-              <div className="adm-panel-head">
-                <h2>Conversion events</h2>
-              </div>
-              <p className="adm-empty">
-                No conversion events in this period. Mark events as key events
-                in GA4 (Admin → Events → Mark as key event).
-              </p>
-            </section>
-          )}
+          <Conversions data={data} enquiries={enquiries} />
 
           <div className="adm-grid2">
             {/* Top pages */}

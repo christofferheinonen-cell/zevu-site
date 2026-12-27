@@ -4,6 +4,7 @@ import { usePathname } from 'next/navigation'
 import { useEffect, useRef, useState } from 'react'
 import Clock from './Clock'
 import { Arrow } from './Icons'
+import { WhatsAppButton } from './WhatsApp'
 import { CONTACT_EMAIL } from '@/lib/seo'
 import type { Locale } from '@/lib/content'
 
@@ -13,7 +14,7 @@ export interface NavProps {
   contactHref: string
   links: { href: string; label: string }[]
   sheetExtra: { href: string; label: string }[]
-  t: { start: string; menu: string; close: string; clock: string; home: string; langLabel: string }
+  t: { start: string; menu: string; close: string; clock: string; home: string; langLabel: string; whatsapp: string }
   /** [en, es] path pairs for the language switcher. */
   pairs: [string, string][]
 }
@@ -142,6 +143,7 @@ export default function Nav({ locale, homeHref, contactHref, links, sheetExtra, 
           ))}
         </nav>
         <div className="zv-sheet-foot">
+          <WhatsAppButton label={t.whatsapp} />
           <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
           <Clock label={t.clock} />
         </div>

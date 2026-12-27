@@ -1,10 +1,11 @@
 import Link from 'next/link'
-import { CONTACT_EMAIL, GA_MEASUREMENT_ID, OWNER, PHONE_DISPLAY, WHATSAPP_NUMBER } from '@/lib/seo'
+import { WhatsAppLink } from '@/components/site/WhatsApp'
+import { CONTACT_EMAIL, GA_MEASUREMENT_ID, OWNER, PHONE_DISPLAY } from '@/lib/seo'
 import { CONSENT_KEY, CONSENT_MONTHS, legalPath } from '@/lib/content/legal'
 import { CookieSettingsButton } from '@/components/site/CookieConsent'
 
 const Mail = () => <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
-const Wa = () => <a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noreferrer">{PHONE_DISPLAY}</a>
+const Wa = () => <WhatsAppLink>{PHONE_DISPLAY}</WhatsAppLink>
 const gaCookie = `_ga_${GA_MEASUREMENT_ID.replace(/^G-/, '')}`
 
 function Titular() {
@@ -82,7 +83,7 @@ export function PrivacyEs() {
       <h3>Clientes</h3>
       <p>Si contratas nuestros servicios, tratamos además los datos necesarios para prestarlos y facturarlos: datos de contacto y de facturación, los contenidos que nos envías para tu web y nuestras comunicaciones.</p>
       <h3>Datos técnicos</h3>
-      <p>Como en cualquier web, nuestro proveedor de alojamiento recibe tu dirección IP, los datos de tu navegador y las páginas que solicitas, para servir el sitio y protegerlo frente a abusos. Al enviar un formulario se guarda durante 10 minutos un resumen irreversible (hash) de tu dirección IP para limitar los envíos repetidos. Solo si lo consientes, Google Analytics y el píxel de Meta recogen información sobre tu visita (consulta la <Link href={legalPath('es', 'cookies')}>política de cookies</Link>). Si aceptas las cookies de marketing, Meta recibe las páginas que visitas, tu dirección IP, los datos de tu navegador, los identificadores de sus cookies y el hecho de que se ha enviado una solicitud de demo. No enviamos a Meta nada de lo que escribes en nuestros formularios.</p>
+      <p>Como en cualquier web, nuestro proveedor de alojamiento recibe tu dirección IP, los datos de tu navegador y las páginas que solicitas, para servir el sitio y protegerlo frente a abusos. Al enviar un formulario se guarda durante 10 minutos un resumen irreversible (hash) de tu dirección IP para limitar los envíos repetidos. Solo si lo consientes, Google Analytics y el píxel de Meta recogen información sobre tu visita (consulta la <Link href={legalPath('es', 'cookies')}>política de cookies</Link>). Si aceptas las cookies de marketing, Meta recibe las páginas que visitas, tu dirección IP, los datos de tu navegador, los identificadores de sus cookies y el hecho de que se ha enviado una solicitud de demo o se ha pulsado un enlace de WhatsApp. No enviamos a Meta nada de lo que escribes en nuestros formularios.</p>
       <h3>WhatsApp y correo electrónico</h3>
       <p>Si nos escribes por correo electrónico o por WhatsApp, recibimos tus datos de contacto y lo que nos envíes.</p>
 
@@ -198,7 +199,7 @@ export function CookiesEs() {
       <p>Google Analytics es un servicio de Google Ireland Limited (Gordon House, Barrow Street, Dublín 4, Irlanda). Los datos pueden transferirse a Google LLC, en Estados Unidos, adherida al Marco de Privacidad de Datos UE-EE. UU. Google Analytics 4 no registra ni almacena direcciones IP. Más información en la <a href="https://policies.google.com/privacy?hl=es" target="_blank" rel="noreferrer">política de privacidad de Google</a> y en <a href="https://policies.google.com/technologies/partner-sites?hl=es" target="_blank" rel="noreferrer">cómo utiliza Google los datos de los sitios que usan sus servicios</a>. Hemos configurado Google Analytics para conservar los datos de las visitas durante 2 meses; transcurrido ese plazo, Google los elimina.</p>
 
       <h2>4. Píxel de Meta</h2>
-      <p>Si aceptas las cookies de marketing, utilizamos el píxel de Meta, un servicio de Meta Platforms Ireland Limited (Merrion Road, Dublín 4, D04 X2K5, Irlanda), para medir y mejorar nuestros anuncios en Facebook e Instagram. Indica a Meta qué páginas visitas y que se ha enviado una solicitud de demo, junto con tu dirección IP, los datos de tu navegador y los identificadores de las cookies anteriores. No enviamos a Meta tu nombre, correo electrónico, teléfono, nombre del negocio, enlace ni mensaje.</p>
+      <p>Si aceptas las cookies de marketing, utilizamos el píxel de Meta, un servicio de Meta Platforms Ireland Limited (Merrion Road, Dublín 4, D04 X2K5, Irlanda), para medir y mejorar nuestros anuncios en Facebook e Instagram. Indica a Meta qué páginas visitas y que se ha enviado una solicitud de demo o se ha pulsado un enlace de WhatsApp, junto con tu dirección IP, los datos de tu navegador y los identificadores de las cookies anteriores. No enviamos a Meta tu nombre, correo electrónico, teléfono, nombre del negocio, enlace ni mensaje.</p>
       <p>Meta puede vincular esta información a tu cuenta de Facebook o Instagram, puede usar sus propias cookies en facebook.com y utiliza además los datos para sus propias finalidades, incluida la personalización de los anuncios que ves. Sus condiciones comerciales le permiten conservar los datos hasta dos años. Meta y nosotros somos corresponsables de la recogida de los datos y de su envío a Meta; consulta el apartado 4 de nuestra <Link href={legalPath('es', 'privacy')}>política de privacidad</Link>. Los datos pueden transferirse a Meta Platforms, Inc., en Estados Unidos, adherida al Marco de Privacidad de Datos UE-EE. UU. Más información en la <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noreferrer">política de privacidad de Meta</a> y en <a href="https://www.facebook.com/privacy/policies/cookies" target="_blank" rel="noreferrer">su política de cookies</a>.</p>
 
       <h2>5. Más información</h2>

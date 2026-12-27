@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from 'react'
 import type { Locale, SiteContent } from '@/lib/content'
 import { LEGAL_UI } from '@/lib/content/legal'
+import { trackGaLead } from '@/lib/ga'
 import FormPrivacy from './FormPrivacy'
 import { Arrow } from './Icons'
 
@@ -60,6 +61,8 @@ export default function ContactForm({ t, locale, defaultType, pkg }: { t: SiteCo
       if (res.status === 429) throw new Error('rate')
       if (!res.ok) throw new Error(String(res.status))
       setStatus('done')
+      // The API also answers OK to honeypot submissions, so bots must be excluded here.
+      if (!String(fd.get('website_hp') ?? '').trim()) trackGaLead('contact')
     } catch (err) {
       setError(err instanceof Error && err.message === 'rate' ? f.errRate : f.errServer)
       setStatus('error')

@@ -26,9 +26,26 @@ export function trackPageView(path: string) {
   fbq('track', 'PageView')
 }
 
+/**
+ * Sent along with both Lead and Contact, so an ad set, which optimises for a
+ * single event, can count demo forms and WhatsApp clicks together.
+ */
+function trackEnquiry() {
+  fbq('trackCustom', 'Enquiry')
+}
+
 /** A demo request was accepted by the server. */
 export function trackLead() {
-  if (active) fbq('track', 'Lead')
+  if (!active) return
+  fbq('track', 'Lead')
+  trackEnquiry()
+}
+
+/** A WhatsApp link was clicked. Kept apart from Lead: a click is not a sent message. */
+export function trackContact() {
+  if (!active) return
+  fbq('track', 'Contact')
+  trackEnquiry()
 }
 
 /** Consent withdrawn: stop events and cookie writes from the loaded script. */

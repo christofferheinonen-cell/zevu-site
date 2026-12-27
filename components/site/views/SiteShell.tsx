@@ -53,7 +53,7 @@ export default function SiteShell({ locale, children }: { locale: Locale; childr
         contactHref={demoPath(locale)}
         links={[...sectorLinks, { href: anchor('work'), label: c.nav.links.work }, { href: anchor('prices'), label: c.nav.links.prices }, { href: pathFor(locale, 'blog'), label: c.blog.nav }]}
         sheetExtra={[{ href: pathFor(locale, 'other-businesses'), label: other.label }, { href: pathFor(locale, 'contact'), label: c.nav.contact }]}
-        t={{ start: c.nav.start, menu: c.nav.menu, close: c.nav.close, clock: c.nav.clock, home: c.nav.home, langLabel: c.nav.langLabel }}
+        t={{ start: c.nav.start, menu: c.nav.menu, close: c.nav.close, clock: c.nav.clock, home: c.nav.home, langLabel: c.nav.langLabel, whatsapp: c.contact.whatsapp }}
         pairs={PATH_PAIRS}
       />
       <main id="main">{children}</main>

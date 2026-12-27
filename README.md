@@ -67,6 +67,15 @@ same rules, but only need the `data-z="hero"` section.
 | `NEXT_PUBLIC_META_PIXEL_ID` | Meta Pixel ID (public), defaults to Zevu's pixel. Loads only with marketing consent. Set it empty to turn the pixel off, e.g. on preview deployments. |
 | `GOOGLE_SERVICE_ACCOUNT_JSON`, `GOOGLE_GA4_PROPERTY_ID`, `GOOGLE_SEARCH_CONSOLE_SITE_URL` | Admin Analytics and Search Console pages |
 
+## Conversions
+
+A contact or demo form accepted by the server sends the GA4 event `generate_lead`, and a click on a
+WhatsApp link sends `whatsapp_click` (`lib/ga.ts`), only if the visitor accepted analytics cookies. Use
+`WhatsAppLink` or `WhatsAppButton` (`components/site/WhatsApp.tsx`) for every WhatsApp link.
+With marketing consent the Meta Pixel gets `Lead` for a demo form and `Contact` for a WhatsApp click,
+plus the custom event `Enquiry` for both, so ads can optimise for the two together. `/admin/analytics` shows it by channel, landing page and
+conversion page, together with any other event marked as a key event in GA4.
+
 ## Develop
 
 ```bash
