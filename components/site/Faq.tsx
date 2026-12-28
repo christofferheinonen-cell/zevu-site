@@ -5,11 +5,14 @@ export default function Faq({
   title,
   eyebrow,
   side,
+  headings = false,
 }: {
   items: { q: string; a: string }[]
   title: [string, string]
   eyebrow: string
   side: string
+  /** Mark each question up as an h3. */
+  headings?: boolean
 }) {
   return (
     <section className="zv-section" aria-labelledby="faq-h">
@@ -22,7 +25,7 @@ export default function Faq({
         <div className="zv-faq" data-rv="">
           {items.map(f => (
             <details key={f.q} name="faq">
-              <summary>{f.q}<span className="zv-faq-plus" aria-hidden="true" /></summary>
+              <summary>{headings ? <h3>{f.q}</h3> : f.q}<span className="zv-faq-plus" aria-hidden="true" /></summary>
               <div className="zv-faq-a"><div><p>{f.a}</p></div></div>
             </details>
           ))}

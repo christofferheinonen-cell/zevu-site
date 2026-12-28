@@ -1,6 +1,7 @@
 import Nav from './Nav'
 import { PATH_PAIRS, getContent, pathFor, type Locale } from '@/lib/content'
 import { demoPath } from '@/lib/content/demo'
+import { MALAGA_PATHS } from '@/lib/content/malaga'
 
 /** The site navigation with its links filled in, shared by the normal pages and the demo landing page. */
 export default function SiteNav({ locale }: { locale: Locale }) {
@@ -20,7 +21,7 @@ export default function SiteNav({ locale }: { locale: Locale }) {
       links={[...sectorLinks, { href: anchor('work'), label: c.nav.links.work }, { href: anchor('prices'), label: c.nav.links.prices }, { href: pathFor(locale, 'blog'), label: c.blog.nav }]}
       sheetExtra={[{ href: pathFor(locale, 'other-businesses'), label: other.label }, { href: pathFor(locale, 'contact'), label: c.nav.contact }]}
       t={{ start: c.nav.start, menu: c.nav.menu, close: c.nav.close, clock: c.nav.clock, home: c.nav.home, langLabel: c.nav.langLabel, whatsapp: c.contact.whatsapp }}
-      pairs={[...PATH_PAIRS, [demoPath('en'), demoPath('es')]]}
+      pairs={[...PATH_PAIRS, [demoPath('en'), demoPath('es')], [MALAGA_PATHS.en, MALAGA_PATHS.es]]}
     />
   )
 }
