@@ -13,6 +13,7 @@ import { relatedArticles } from '@/lib/articles/related'
 import { readingTime, type Article } from '@/lib/articles/types'
 import { withHeadingIds } from '@/lib/articles/render'
 import { blogPath } from '@/lib/articles/validate'
+import { businessRef } from '@/lib/business'
 import { SITE_NAME, absoluteUrl } from '@/lib/seo'
 import { formatDate, sectorLabel } from './BlogIndexView'
 
@@ -36,8 +37,8 @@ export default async function ArticleView({ locale, a }: { locale: Locale; a: Ar
       mainEntityOfPage: url,
       url,
       image: a.coverImage ? absoluteUrl(a.coverImage) : `${url}/opengraph-image`,
-      author: { '@type': 'Organization', name: a.author || SITE_NAME, url: absoluteUrl('/') },
-      publisher: { '@type': 'Organization', name: SITE_NAME, logo: { '@type': 'ImageObject', url: absoluteUrl('/icon') } },
+      author: !a.author || a.author === SITE_NAME ? businessRef('Organization') : { '@type': 'Organization', name: a.author, url: absoluteUrl('/') },
+      publisher: { ...businessRef('Organization'), logo: { '@type': 'ImageObject', url: absoluteUrl('/icon') } },
       keywords: a.focusKeyword || undefined,
       wordCount: html.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length,
     },

@@ -10,6 +10,7 @@ import { Arrow } from '@/components/site/Icons'
 import { getContent, pathFor, type Locale } from '@/lib/content'
 import { demoPath } from '@/lib/content/demo'
 import { MALAGA } from '@/lib/content/malaga'
+import { businessRef } from '@/lib/business'
 import { absoluteUrl } from '@/lib/seo'
 
 /** Local page for restaurants in Málaga, in the layout of the service pages. */
@@ -30,7 +31,7 @@ export default function MalagaView({ locale }: { locale: Locale }) {
       name: m.metaTitle.replace(' | Zevu', ''),
       description: m.metaDescription,
       inLanguage: c.htmlLang,
-      provider: { '@type': 'ProfessionalService', name: 'Zevu', url: absoluteUrl('/') },
+      provider: businessRef('ProfessionalService'),
       areaServed: { '@type': 'City', name: 'Málaga', containedInPlace: { '@type': 'Country', name: 'Spain' } },
       url,
     },

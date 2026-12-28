@@ -15,9 +15,20 @@ export const websiteCost: Article[] = [
     focusKeyword: 'restaurant website cost',
     excerpt: 'Quotes for the same restaurant website can range from a few hundred euros to several thousand. Here’s what drives the price, what the running costs are, and how to tell a fair quote from a bad one.',
     publishAt: '2026-12-21T09:10:00.000Z',
-    updatedAt: '2026-12-28T12:34:00.000Z',
+    updatedAt: '2026-12-28T22:53:00.000Z',
     body: `
 <p><strong>Short answer:</strong> in Spain, the typical restaurant website cost is between about 900 € and 3,000 € + IVA to build, plus somewhere between 100 € and 500 € a year to keep online and up to date. A DIY website builder costs less in cash but more in your own time. Large agencies often quote well above that range.</p>
+<p>This is roughly what each option costs over the first two years:</p>
+<div class="zv-atable"><table>
+<thead><tr><th>Option</th><th>Build</th><th>Running cost</th><th>Total over two years</th></tr></thead>
+<tbody>
+<tr><th>Website builder</th><td>0 €, plus your time</td><td>15–40 € a month</td><td>360–960 €</td></tr>
+<tr><th>Freelancer or small studio</th><td>700–3,000 €</td><td>100–500 € a year</td><td>900–4,000 €</td></tr>
+<tr><th>Agency</th><td>from 3,000 €</td><td>100–500 € a year</td><td>from 3,200 €</td></tr>
+</tbody>
+</table></div>
+<p>These market ranges are our own estimate. We checked them against two Spanish guides from 2026, both from companies that sell restaurant software, and they don’t match ours exactly. <a href="https://menuveo.es/guias/cuanto-cuesta-web-restaurante" target="_blank" rel="noopener noreferrer">Menuveo’s guide</a> puts a website builder at 10–30 € a month, a freelancer at 400–800 € and an agency at 850–2,500 €. <a href="https://wmenu.eu/es/blog/cuanto-cuesta-una-pagina-web-para-un-restaurante" target="_blank" rel="noopener noreferrer">WMenu’s guide</a> gives 400–1,000 € for a freelancer working from a template, 1,500–4,000 € for a small agency and from 5,000 € with full branding. So you can find a freelancer or a small agency for less than our table says.</p>
+<p>Running costs vary too. WMenu puts the domain and hosting at 47–154 € a year with IVA, and a site made by a freelancer or agency at 250–950 € a year once menu changes are included. Menuveo puts agency maintenance at 360–1,200 € a year.</p>
 <p>The spread is wide because “a website” can mean very different things. This guide explains what moves the price, so you can compare quotes properly.</p>
 
 <h2>The three ways to get a restaurant website</h2>
@@ -52,6 +63,15 @@ export const websiteCost: Article[] = [
 <li><strong>Degustación, from 2,900 € + IVA:</strong> fully custom design, ordering or gift cards, and extra languages.</li>
 <li><strong>Care plan, 39 € + IVA a month:</strong> hosting, security, backups and small changes, with no minimum term.</li>
 </ul>
+<p>The care plan is optional. If you take it for two years, the totals look like this. All prices exclude IVA.</p>
+<div class="zv-atable"><table>
+<thead><tr><th>Package</th><th>Build</th><th>Care plan, 24 months</th><th>Total over two years</th></tr></thead>
+<tbody>
+<tr><th>La Tapa</th><td>990 €</td><td>936 €</td><td>1,926 €</td></tr>
+<tr><th>El Menú</th><td>1,690 €</td><td>936 €</td><td>2,626 €</td></tr>
+<tr><th>Degustación</th><td>from 2,900 €</td><td>936 €</td><td>from 3,836 €</td></tr>
+</tbody>
+</table></div>
 <p>If your restaurant is in Málaga, see our page on <a href="/restaurant-website-design-malaga">restaurant website design in Málaga</a>.</p>
 
 <h2>How to spot a bad quote</h2>
@@ -82,9 +102,20 @@ export const websiteCost: Article[] = [
     focusKeyword: 'cuánto cuesta una página web para un restaurante',
     excerpt: 'Los presupuestos para la misma web de restaurante van de unos cientos de euros a varios miles. Te explicamos qué hace subir el precio, cuánto cuesta mantenerla y cómo distinguir un presupuesto justo de uno malo.',
     publishAt: '2026-12-21T09:15:00.000Z',
-    updatedAt: '2026-12-28T12:34:00.000Z',
+    updatedAt: '2026-12-28T22:53:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> ¿cuánto cuesta una página web para un restaurante en España? Una web profesional para un restaurante, bar o cafetería suele costar entre unos 900 € y 3.000 € + IVA, más entre 100 € y 500 € al año para mantenerla online y al día. Un creador de webs para hacerla tú mismo cuesta menos dinero pero mucho más tiempo. Las agencias grandes suelen pedir bastante más.</p>
+<p>Esto es, más o menos, lo que cuesta cada opción en los dos primeros años:</p>
+<div class="zv-atable"><table>
+<thead><tr><th>Opción</th><th>Hacer la web</th><th>Mantenerla</th><th>Total en dos años</th></tr></thead>
+<tbody>
+<tr><th>Creador de webs</th><td>0 €, más tu tiempo</td><td>15–40 € al mes</td><td>360–960 €</td></tr>
+<tr><th>Freelance o estudio pequeño</th><td>700–3.000 €</td><td>100–500 € al año</td><td>900–4.000 €</td></tr>
+<tr><th>Agencia</th><td>desde 3.000 €</td><td>100–500 € al año</td><td>desde 3.200 €</td></tr>
+</tbody>
+</table></div>
+<p>Estos rangos de mercado son una estimación nuestra. Los hemos comparado con dos guías españolas de 2026, las dos de empresas que venden software para restaurantes, y no coinciden del todo. La <a href="https://menuveo.es/guias/cuanto-cuesta-web-restaurante" target="_blank" rel="noopener noreferrer">guía de Menuveo</a> da 10–30 € al mes para un creador de webs, 400–800 € para un freelance y 850–2.500 € para una agencia. La <a href="https://wmenu.eu/es/blog/cuanto-cuesta-una-pagina-web-para-un-restaurante" target="_blank" rel="noopener noreferrer">guía de WMenu</a> da 400–1.000 € para un freelance que parte de una plantilla, 1.500–4.000 € para una agencia pequeña y desde 5.000 € con identidad de marca completa. Es decir, puedes encontrar un freelance o una agencia pequeña por menos de lo que dice nuestra tabla.</p>
+<p>El coste de mantenerla también varía. WMenu calcula 47–154 € al año de dominio y hosting, con IVA, y 250–950 € al año para una web hecha por un freelance o una agencia si se cuentan los cambios de carta. Menuveo sitúa el mantenimiento con una agencia en 360–1.200 € al año.</p>
 <p>La diferencia es tan grande porque “una web” puede significar cosas muy distintas. Esta guía explica qué hace subir el precio, para que puedas comparar presupuestos con criterio.</p>
 
 <h2>Las tres formas de tener la web de tu restaurante</h2>
@@ -119,6 +150,15 @@ export const websiteCost: Article[] = [
 <li><strong>Degustación, desde 2.900 € + IVA:</strong> diseño totalmente a medida, pedidos o tarjetas regalo e idiomas adicionales.</li>
 <li><strong>Mantenimiento, 39 € + IVA al mes:</strong> alojamiento, seguridad, copias de seguridad y pequeños cambios, sin permanencia.</li>
 </ul>
+<p>El mantenimiento es opcional. Si lo contratas durante dos años, los totales quedan así. Todos los precios son sin IVA.</p>
+<div class="zv-atable"><table>
+<thead><tr><th>Paquete</th><th>Hacer la web</th><th>Mantenimiento, 24 meses</th><th>Total en dos años</th></tr></thead>
+<tbody>
+<tr><th>La Tapa</th><td>990 €</td><td>936 €</td><td>1.926 €</td></tr>
+<tr><th>El Menú</th><td>1.690 €</td><td>936 €</td><td>2.626 €</td></tr>
+<tr><th>Degustación</th><td>desde 2.900 €</td><td>936 €</td><td>desde 3.836 €</td></tr>
+</tbody>
+</table></div>
 <p>Si tu restaurante está en Málaga, mira nuestra página de <a href="/es/diseno-web-restaurantes-malaga">diseño web para restaurantes en Málaga</a>.</p>
 
 <h2>Cómo detectar un mal presupuesto</h2>

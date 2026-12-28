@@ -13,7 +13,7 @@ export function sanitizeArticleHtml(html: string): string {
       div: ['class'],
       th: ['colspan', 'rowspan'], td: ['colspan', 'rowspan'],
     },
-    allowedClasses: { div: ['zv-callout'] },
+    allowedClasses: { div: ['zv-callout', 'zv-atable'] },
     // Only the text formatting the editor produces.
     allowedStyles: {
       '*': {

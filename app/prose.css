@@ -45,6 +45,19 @@
 .zv-prose table { width: 100%; border-collapse: collapse; font-size: 0.85em; }
 .zv-prose th, .zv-prose td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--p-line); vertical-align: top; }
 .zv-prose th { font-size: 0.78em; letter-spacing: 0.12em; text-transform: uppercase; color: var(--p-sub); border-bottom-color: var(--p-ink); }
+.zv-prose tbody th { font-size: 1em; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--p-ink); border-bottom-color: var(--p-line); }
+.zv-prose .zv-atable { overflow-x: auto; margin: 1.6em 0; }
+.zv-prose .zv-atable table { line-height: 1.45; }
+.zv-prose .zv-atable th:first-child { padding-left: 0; }
+.zv-prose .zv-atable :is(th, td):last-child { padding-right: 0; }
+.zv-prose figure { margin: 2em 0; }
+.zv-prose figure img { display: block; margin: 0 auto; }
+.zv-prose figcaption { margin-top: 0.8em; font-size: 0.78em; line-height: 1.5; color: var(--p-sub); text-align: center; }
 .zv-prose .zv-callout { padding: 22px 24px; border-radius: 6px; background: rgba(212, 69, 42, 0.07); border: 1px solid rgba(212, 69, 42, 0.25); }
 .zv-prose .zv-callout > * + * { margin-top: 0.6em; }
 @media (max-width: 760px) { .zv-prose { font-size: 17.5px; } }
+@media (max-width: 560px) {
+  .zv-prose .zv-atable table { font-size: 14px; line-height: 1.35; }
+  .zv-prose .zv-atable :is(th, td) { padding: 9px 5px; }
+  .zv-prose .zv-atable thead th { font-size: 12px; letter-spacing: 0; text-transform: none; }
+}

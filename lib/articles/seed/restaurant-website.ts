@@ -15,7 +15,7 @@ export const restaurantWebsite: Article[] = [
     focusKeyword: 'restaurant website',
     excerpt: 'Most guests decide where to eat on their phone, in under a minute. Here’s what your restaurant website needs to win that minute, and what you can safely leave out.',
     publishAt: '2026-11-02T09:10:00.000Z',
-    updatedAt: '2026-12-28T12:24:00.000Z',
+    updatedAt: '2026-12-28T22:53:00.000Z',
     body: `
 <p>A restaurant website has one job: turn someone who is hungry and curious into someone who has booked a table, or is walking through your door. Everything on the page should help with that, and anything that doesn’t is clutter.</p>
 <p>That sounds obvious, yet most restaurant sites in Spain still make guests work far too hard. The menu is a PDF that takes ages to load, the booking button is hidden, and the opening hours say one thing while Google says another. This guide covers what actually matters, in the order guests look for it.</p>
@@ -31,6 +31,14 @@ export const restaurantWebsite: Article[] = [
 <li><strong>Opening hours you can trust.</strong> Including holidays and summer changes. Wrong hours are one of the fastest ways to lose a guest for good.</li>
 <li><strong>Location and how to get there.</strong> A map, the nearest landmark, and parking or public transport tips if they help.</li>
 <li><strong>Proper photos.</strong> Your food, your room and your people. Good photography does more for bookings than almost any other change.</li>
+</ol>
+<p>This is how the first four can fit on one phone screen:</p>
+<figure><img src="/articles/concept-phone-en.webp" alt="Phone screen of the Taberna Oleaje concept website with four numbered points: 1, a dark Book a table button; 2, a See the menu button; 3, today’s opening hours; 4, the address with a Directions link and a map." width="480" height="760" loading="lazy"><figcaption>Concept: Taberna Oleaje is an imaginary seafood restaurant we designed a site for, not a client.</figcaption></figure>
+<ol>
+<li><strong>Main button.</strong> “Book a table” is the strongest thing on the screen, within reach of a thumb.</li>
+<li><strong>Menu.</strong> One tap away, right under the main button.</li>
+<li><strong>Hours.</strong> Today’s hours, not a table for the whole week.</li>
+<li><strong>Directions.</strong> The address, a map and a link that opens the route.</li>
 </ol>
 
 <h2>Speak your guests’ language</h2>
@@ -64,7 +72,7 @@ export const restaurantWebsite: Article[] = [
     faqs: [
       { q: 'Does a restaurant still need its own website if it has Instagram?', a: 'Yes. Instagram is great for atmosphere, but it is a poor place to check opening hours, read a menu or book a table, and you don’t control it. A website is the one place you own, and it is what Google links to from your listing.' },
       { q: 'Should my menu be a PDF or a web page?', a: 'A web page. PDFs are slow and awkward on phones, hard for Google to read, and painful to update. A web page menu loads instantly and is easy to keep current.' },
-      { q: 'How long does it take to build a restaurant website?', a: 'Usually it takes 2–4 weeks, but we get a one-page site done in 2–4 days and a full site with menu, bookings and two languages in a week, without compromising quality. Fully custom sites usually take a few weeks. Having your photos and text ready is what speeds it up most.' },
+      { q: 'How long does it take to build a restaurant website?', a: 'A one-page site is usually live in 2–4 days, a full site with menus and bookings in about a week, and a fully custom one in a few weeks. Most of that time is waiting for photos and text, so having them ready is what speeds it up most.' },
       { q: 'Does my website need to be in English and Spanish?', a: 'In most of Spain, yes. Locals and visitors both search for places to eat, and each group is more likely to book when the site speaks their language.' },
     ],
   },
@@ -79,7 +87,7 @@ export const restaurantWebsite: Article[] = [
     focusKeyword: 'página web para restaurante',
     excerpt: 'Casi todo el mundo decide dónde comer con el móvil, en menos de un minuto. Esto es lo que necesita la página web de tu restaurante para ganar ese minuto, y lo que puedes dejar fuera.',
     publishAt: '2026-11-02T09:15:00.000Z',
-    updatedAt: '2026-12-28T12:24:00.000Z',
+    updatedAt: '2026-12-28T22:53:00.000Z',
     body: `
 <p>Una página web para restaurante tiene un único trabajo: convertir a alguien con hambre y curiosidad en alguien que ha reservado mesa o que ya está entrando por la puerta. Todo lo que aparece en la página debería ayudar a eso, y lo que no ayuda, estorba.</p>
 <p>Parece evidente, pero muchas webs de restaurantes en España siguen poniéndoselo difícil al cliente. La carta es un PDF que tarda una eternidad, el botón de reservar está escondido y el horario dice una cosa mientras Google dice otra. Esta guía repasa lo que de verdad importa, en el orden en que lo busca el cliente.</p>
@@ -95,6 +103,14 @@ export const restaurantWebsite: Article[] = [
 <li><strong>Un horario del que fiarse.</strong> Con festivos y cambios de verano incluidos. Un horario equivocado es una de las formas más rápidas de perder a un cliente para siempre.</li>
 <li><strong>Dónde estás y cómo llegar.</strong> Un mapa, la referencia más cercana y, si ayuda, dónde aparcar o qué transporte público coger.</li>
 <li><strong>Buenas fotos.</strong> Tus platos, tu sala y tu equipo. Una buena fotografía hace más por las reservas que casi cualquier otro cambio.</li>
+</ol>
+<p>Así pueden caber las cuatro primeras en una sola pantalla del móvil:</p>
+<figure><img src="/articles/concept-phone-es.webp" alt="Pantalla de móvil de la web de concepto Taberna Oleaje con cuatro puntos numerados: 1, un botón oscuro para reservar mesa; 2, un botón para ver la carta; 3, el horario de hoy; 4, la dirección con un enlace para saber cómo llegar y un mapa." width="480" height="760" loading="lazy"><figcaption>Concepto: Taberna Oleaje es una marisquería imaginaria para la que diseñamos una web, no un cliente.</figcaption></figure>
+<ol>
+<li><strong>Botón principal.</strong> “Reservar mesa” es lo que más destaca en la pantalla y queda al alcance del pulgar.</li>
+<li><strong>Carta.</strong> A un toque, justo debajo del botón principal.</li>
+<li><strong>Horario.</strong> El de hoy, no una tabla con toda la semana.</li>
+<li><strong>Cómo llegar.</strong> La dirección, un mapa y un enlace que abre la ruta.</li>
 </ol>
 
 <h2>Habla el idioma de tus clientes</h2>
@@ -128,7 +144,7 @@ export const restaurantWebsite: Article[] = [
     faqs: [
       { q: '¿Un restaurante necesita web propia si ya tiene Instagram?', a: 'Sí. Instagram está muy bien para transmitir ambiente, pero es un mal sitio para consultar el horario, leer la carta o reservar, y no lo controlas tú. La web es el único espacio que es tuyo, y es lo que enlaza Google desde tu ficha.' },
       { q: '¿La carta debe ser un PDF o una página web?', a: 'Una página web. Los PDF son lentos e incómodos en el móvil, Google los lee mal y cuesta actualizarlos. Una carta en la web carga al instante y es fácil de mantener al día.' },
-      { q: '¿Cuánto se tarda en hacer la web de un restaurante?', a: 'Lo habitual son de 2 a 4 semanas, pero nosotros terminamos una web de una página en 2–4 días y una web completa con carta, reservas y dos idiomas en una semana, sin renunciar a la calidad. Las webs totalmente a medida suelen llevar unas semanas. Lo que más acelera el proceso es tener listas las fotos y los textos.' },
+      { q: '¿Cuánto se tarda en hacer la web de un restaurante?', a: 'Una web de una página suele estar lista en 2–4 días, una web completa con carta y reservas en una semana más o menos, y una totalmente a medida en unas semanas. La mayor parte de ese tiempo es esperar fotos y textos, así que tenerlos listos es lo que más acelera el proceso.' },
       { q: '¿Mi web tiene que estar en español y en inglés?', a: 'En la mayor parte de España, sí. Tanto vecinos como visitantes buscan dónde comer, y cada grupo reserva más cuando la web habla su idioma.' },
     ],
   },

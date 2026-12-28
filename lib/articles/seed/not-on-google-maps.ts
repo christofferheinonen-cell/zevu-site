@@ -15,9 +15,20 @@ export const notOnGoogleMaps: Article[] = [
     focusKeyword: 'restaurant not showing on Google Maps',
     excerpt: 'Guests search for a place to eat on your street, and you don’t appear. Usually it’s one of a handful of fixable causes. Here’s how to find yours.',
     publishAt: '2026-12-21T12:39:00.000Z',
-    updatedAt: '2026-12-21T12:42:00.000Z',
+    updatedAt: '2026-12-28T22:53:00.000Z',
     body: `
 <p><strong>Short answer:</strong> a restaurant not showing on Google Maps is usually caused by one of five things: the listing isn’t verified, it’s in the wrong category, there’s a duplicate or a suspended profile, the details don’t match your website, or the listing simply looks less active than the competition. Work through them in that order.</p>
+<div class="zv-atable"><table>
+<thead><tr><th>What you see</th><th>Likely cause</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><th>Nothing, even when you search your exact name</th><td>The listing isn’t verified</td><td>Finish verification in Google Business Profile</td></tr>
+<tr><th>Nothing, and your dashboard says suspended</th><td>A suspended profile</td><td>Appeal from the dashboard</td></tr>
+<tr><th>Two listings for your restaurant</th><td>A duplicate</td><td>Report or merge the extra one</td></tr>
+<tr><th>You appear by name, but not for the food you serve</th><td>The wrong primary category</td><td>Choose the most specific one that is true</td></tr>
+<tr><th>Different hours or phone on Google and your website</th><td>Details that don’t match</td><td>Make them identical everywhere</td></tr>
+<tr><th>You appear, but below others nearby</th><td>A less active listing</td><td>Add recent photos, reply to reviews, keep hours and menu current</td></tr>
+</tbody>
+</table></div>
 
 <h2>First, check what “not showing” means</h2>
 <p>Search your exact business name and town on Google Maps, on your phone, ideally signed out.</p>
@@ -40,7 +51,7 @@ export const notOnGoogleMaps: Article[] = [
 <p>Google cross-checks your name, address, phone number and hours across your listing, your website and other sites. If your website says one phone number and your listing another, Google trusts both a little less. Make them identical everywhere.</p>
 
 <h3>5. Your listing looks less active than others nearby</h3>
-<p>For searches like “dinner near me”, Google weighs distance, relevance and how prominent and trustworthy a place looks. You can’t move your restaurant, but you can improve the rest: recent photos, a steady flow of reviews with replies, current hours, the menu, and a website that loads quickly and confirms the same information.</p>
+<p>For searches like “dinner near me”, Google mainly weighs <a href="https://support.google.com/business/answer/7091" target="_blank" rel="noopener noreferrer">relevance, distance and prominence</a>, which means how well known a place is. You can’t move your restaurant, but you can improve the rest: recent photos, a steady flow of reviews with replies, current hours, the menu, and a website that loads quickly and confirms the same information.</p>
 
 <h2>What to do this week</h2>
 <ul>
@@ -71,9 +82,20 @@ export const notOnGoogleMaps: Article[] = [
     focusKeyword: 'restaurante no aparece en Google Maps',
     excerpt: 'Alguien busca dónde comer en tu calle y tú no sales. Casi siempre es una de unas pocas causas con solución. Así encuentras la tuya.',
     publishAt: '2026-12-21T12:45:00.000Z',
-    updatedAt: '2026-12-21T12:48:00.000Z',
+    updatedAt: '2026-12-28T22:53:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> cuando un restaurante no aparece en Google Maps, casi siempre es por una de cinco cosas: la ficha no está verificada, tiene la categoría equivocada, hay una ficha duplicada o suspendida, los datos no coinciden con tu web, o la ficha parece menos activa que la competencia. Revísalas en ese orden.</p>
+<div class="zv-atable"><table>
+<thead><tr><th>Qué ves</th><th>Causa probable</th><th>Qué hacer</th></tr></thead>
+<tbody>
+<tr><th>Nada, ni buscando el nombre exacto</th><td>La ficha no está verificada</td><td>Completa la verificación en Google Business Profile</td></tr>
+<tr><th>Nada, y el panel dice que está suspendida</th><td>Una ficha suspendida</td><td>Apela desde el panel</td></tr>
+<tr><th>Dos fichas de tu restaurante</th><td>Una ficha duplicada</td><td>Denuncia o fusiona la que sobra</td></tr>
+<tr><th>Sales por el nombre, pero no por lo que sirves</th><td>La categoría principal equivocada</td><td>Elige la más específica que sea cierta</td></tr>
+<tr><th>Un horario o teléfono distinto en Google y en tu web</th><td>Datos que no coinciden</td><td>Ponlos idénticos en todas partes</td></tr>
+<tr><th>Sales, pero por debajo de otros cercanos</th><td>Una ficha menos activa</td><td>Sube fotos recientes, responde a las reseñas y ten al día el horario y la carta</td></tr>
+</tbody>
+</table></div>
 
 <h2>Primero, comprueba qué significa “no aparecer”</h2>
 <p>Busca el nombre exacto de tu negocio y tu localidad en Google Maps, desde el móvil y, mejor, sin iniciar sesión.</p>
@@ -96,7 +118,7 @@ export const notOnGoogleMaps: Article[] = [
 <p>Google compara tu nombre, dirección, teléfono y horario entre tu ficha, tu web y otras páginas. Si tu web dice un teléfono y tu ficha otro, Google se fía un poco menos de los dos. Ponlos idénticos en todas partes.</p>
 
 <h3>5. Tu ficha parece menos activa que otras cercanas</h3>
-<p>En búsquedas como “cenar cerca de mí”, Google tiene en cuenta la distancia, la relevancia y lo conocido y fiable que parece un local. No puedes mover tu restaurante, pero sí mejorar lo demás: fotos recientes, reseñas constantes con respuesta, horario al día, la carta y una web que cargue rápido y confirme los mismos datos.</p>
+<p>En búsquedas como “cenar cerca de mí”, Google tiene en cuenta sobre todo <a href="https://support.google.com/business/answer/7091?hl=es" target="_blank" rel="noopener noreferrer">la relevancia, la distancia y la prominencia</a>, es decir, lo conocido que es un local. No puedes mover tu restaurante, pero sí mejorar lo demás: fotos recientes, reseñas constantes con respuesta, horario al día, la carta y una web que cargue rápido y confirme los mismos datos.</p>
 
 <h2>Qué hacer esta semana</h2>
 <ul>

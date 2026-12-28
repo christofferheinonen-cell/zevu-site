@@ -11,6 +11,7 @@ import { getContent, pathFor, type Locale, type Sector } from '@/lib/content'
 import { sectorGuides } from '@/lib/articles/guides'
 import { demoPath } from '@/lib/content/demo'
 import { MALAGA } from '@/lib/content/malaga'
+import { businessRef } from '@/lib/business'
 import { absoluteUrl } from '@/lib/seo'
 
 export default async function SectorView({ locale, sector: s }: { locale: Locale; sector: Sector }) {
@@ -29,7 +30,7 @@ export default async function SectorView({ locale, sector: s }: { locale: Locale
       name: s.metaTitle.replace(' | Zevu', ''),
       description: s.metaDescription,
       inLanguage: c.htmlLang,
-      provider: { '@type': 'ProfessionalService', name: 'Zevu', url: absoluteUrl('/') },
+      provider: businessRef('ProfessionalService'),
       areaServed: { '@type': 'Country', name: 'Spain' },
       url,
     },

@@ -6,6 +6,7 @@ import JsonLd from '@/components/JsonLd'
 import { fraunces, interTight } from '@/lib/fonts'
 import { getContent, pathFor, type Locale } from '@/lib/content'
 import { SITE_URL, SITE_NAME, CONTACT_EMAIL, GA_MEASUREMENT_ID, META_PIXEL_ID, OWNER, absoluteUrl } from '@/lib/seo'
+import { BUSINESS_DESCRIPTION, BUSINESS_ID, PROFILES } from '@/lib/business'
 import '@/app/site.css'
 import '@/app/prose.css'
 
@@ -16,6 +17,7 @@ export default function SiteShell({ locale, children }: { locale: Locale; childr
   const organizationLd = {
     '@context': 'https://schema.org',
     '@type': 'ProfessionalService',
+    '@id': BUSINESS_ID,
     name: SITE_NAME,
     url: SITE_URL,
     logo: absoluteUrl('/icon'),
@@ -23,7 +25,8 @@ export default function SiteShell({ locale, children }: { locale: Locale; childr
     email: CONTACT_EMAIL,
     telephone: '+358505700752',
     legalName: OWNER.name,
-    description: c.meta.homeDescription,
+    description: BUSINESS_DESCRIPTION[locale],
+    sameAs: PROFILES,
     areaServed: { '@type': 'Country', name: 'Spain' },
     serviceType: 'Website design and development',
     audience: c.sectors.map(s => ({ '@type': 'BusinessAudience', name: s.label })),

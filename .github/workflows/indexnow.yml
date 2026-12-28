@@ -1,0 +1,26 @@
+# After a production deploy on Vercel, tells search engines which pages changed.
+# Runs after the deploy has finished, so a failure here can't block it.
+name: IndexNow
+on: deployment_status
+permissions: {}
+jobs:
+  submit:
+    if: github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Production'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Submit changed pages
+        env:
+          SHA: ${{ github.event.deployment.sha }}
+        run: |
+          # 409: the new version isn't being served yet. 429: another run is busy.
+          for i in $(seq 1 20); do
+            code=$(curl -s -o out.json -w '%{http_code}' --max-time 30 -X POST "https://www.zevu.cc/api/indexnow?commit=$SHA" || true)
+            if [ "$code" = 200 ]; then
+              echo "::notice title=IndexNow::$(jq -c '{result, status, pages: (.urls // [] | length)}' out.json)"
+              jq -e '.result == "accepted" or .result == "nothing-new"' out.json >/dev/null && exit 0
+              break
+            fi
+            sleep 15
+          done
+          echo "::warning title=IndexNow::Not submitted (HTTP $code). The next deploy sends these pages again."

@@ -15,8 +15,9 @@ export const googleMaps: Article[] = [
     focusKeyword: 'restaurant on Google Maps',
     excerpt: 'For many guests, your Google listing is the first and only thing they see before they decide. Here’s how to set it up properly and keep it working for you.',
     publishAt: '2026-11-03T09:10:00.000Z',
-    updatedAt: '2026-12-28T12:24:00.000Z',
+    updatedAt: '2026-12-28T22:53:00.000Z',
     body: `
+<p><strong>Short answer:</strong> to get your restaurant on Google Maps, claim or create your free Google Business Profile, verify it, and choose the most specific category that is true. Then keep your hours, address and phone identical to your website, and add photos and reply to reviews every month.</p>
 <p>When someone searches “tapas near me” or “breakfast” on their phone, Google shows a map with a handful of places before any website. Getting your restaurant on Google Maps, with a listing that looks alive and trustworthy, is often the single biggest thing you can do for walk-ins and bookings.</p>
 <p>The listing is called a <strong>Google Business Profile</strong>. It is free, you control it, and it takes an afternoon to set up properly. Here is how to do it, and what keeps it working afterwards.</p>
 
@@ -28,9 +29,9 @@ export const googleMaps: Article[] = [
 <p>Your primary category tells Google what you are, and it strongly affects which searches you appear in. Be specific. “Seafood restaurant” or “Tapas bar” beats a generic “Restaurant” if that is what you do. You can add a few secondary categories, but only ones that are genuinely true.</p>
 
 <h2>Step 3: Get the basics exactly right</h2>
-<p>Google’s own guidance says local results are based on relevance, distance and prominence. You can’t change your distance from the searcher, but you can make your information complete and consistent:</p>
+<p><a href="https://support.google.com/business/answer/7091" target="_blank" rel="noopener noreferrer">Google’s own guidance</a> says local results are mainly based on relevance, distance and prominence. You can’t change your distance from the searcher, but you can make your information complete and consistent:</p>
 <ul>
-<li><strong>Name:</strong> your real business name, nothing added. Stuffing keywords into the name breaks Google’s rules and can get the profile suspended.</li>
+<li><strong>Name:</strong> your real business name, nothing added. Stuffing keywords into the name breaks <a href="https://support.google.com/business/answer/3038177" target="_blank" rel="noopener noreferrer">Google’s rules on business names</a> and can get the profile suspended.</li>
 <li><strong>Address and phone:</strong> identical to your website, character for character.</li>
 <li><strong>Opening hours:</strong> including special hours for holidays, August and any closures. This matters more than almost anything else.</li>
 <li><strong>Website, menu and booking links:</strong> point them to the right pages on your own site, not to a PDF.</li>
@@ -76,8 +77,9 @@ export const googleMaps: Article[] = [
     focusKeyword: 'aparecer en Google Maps',
     excerpt: 'Para muchos clientes, tu ficha de Google es lo primero y lo único que ven antes de decidir. Así se configura bien y se mantiene trabajando para ti.',
     publishAt: '2026-11-03T09:15:00.000Z',
-    updatedAt: '2026-12-28T12:24:00.000Z',
+    updatedAt: '2026-12-28T22:53:00.000Z',
     body: `
+<p><strong>Respuesta corta:</strong> para aparecer en Google Maps, reclama o crea tu Perfil de Empresa de Google, que es gratis, verifícalo y elige la categoría más concreta que sea verdad. Después, mantén el horario, la dirección y el teléfono idénticos a los de tu web, y cada mes sube fotos y responde a las reseñas.</p>
 <p>Cuando alguien busca “tapas cerca de mí” o “desayunos” en el móvil, Google enseña un mapa con unos cuantos locales antes que cualquier web. Aparecer en Google Maps con una ficha que se vea viva y fiable es, muchas veces, lo que más hace por los clientes que entran sin reserva y por las reservas.</p>
 <p>Esa ficha se llama <strong>Perfil de Empresa de Google</strong> (Google Business Profile). Es gratis, la controlas tú y se configura bien en una tarde. Así se hace, y esto es lo que la mantiene funcionando después.</p>
 
@@ -89,9 +91,9 @@ export const googleMaps: Article[] = [
 <p>La categoría principal le dice a Google qué eres y pesa mucho en las búsquedas en las que apareces. Sé concreto. “Marisquería” o “Bar de tapas” funciona mejor que un genérico “Restaurante” si es lo que haces. Puedes añadir alguna categoría secundaria, pero solo si es verdad.</p>
 
 <h2>Paso 3: los datos básicos, sin un error</h2>
-<p>Según la propia Google, los resultados locales dependen de la relevancia, la distancia y la prominencia. No puedes cambiar a qué distancia está quien busca, pero sí que tus datos estén completos y coherentes:</p>
+<p>Según <a href="https://support.google.com/business/answer/7091?hl=es" target="_blank" rel="noopener noreferrer">la propia ayuda de Google</a>, los resultados locales dependen sobre todo de la relevancia, la distancia y la prominencia. No puedes cambiar a qué distancia está quien busca, pero sí que tus datos estén completos y coherentes:</p>
 <ul>
-<li><strong>Nombre:</strong> el nombre real del negocio, sin añadidos. Meter palabras clave en el nombre va contra las normas de Google y puede suponer la suspensión de la ficha.</li>
+<li><strong>Nombre:</strong> el nombre real del negocio, sin añadidos. Meter palabras clave en el nombre va contra <a href="https://support.google.com/business/answer/3038177?hl=es" target="_blank" rel="noopener noreferrer">las normas de Google sobre el nombre</a> y puede suponer la suspensión de la ficha.</li>
 <li><strong>Dirección y teléfono:</strong> idénticos a los de tu web, letra por letra.</li>
 <li><strong>Horario:</strong> con horarios especiales para festivos, agosto y cualquier cierre. Esto importa más que casi cualquier otra cosa.</li>
 <li><strong>Enlaces a la web, la carta y las reservas:</strong> que lleven a las páginas correctas de tu propia web, no a un PDF.</li>

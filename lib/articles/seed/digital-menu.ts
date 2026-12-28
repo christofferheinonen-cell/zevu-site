@@ -15,7 +15,7 @@ export const digitalMenu: Article[] = [
     focusKeyword: 'digital menu for restaurants',
     excerpt: 'PDF, QR app or a page on your own website? Here’s how the options compare, what a good digital menu needs, what it costs, and how to set one up this week.',
     publishAt: '2026-11-04T09:10:00.000Z',
-    updatedAt: '2026-12-28T12:24:00.000Z',
+    updatedAt: '2026-12-28T22:53:00.000Z',
     body: `
 <p><strong>Short answer:</strong> the best digital menu for restaurants is a fast page on your own website, opened from a QR code on the table and linked from Google and Instagram. It should show prices and the fourteen allergens, come in Spanish and English, and be easy to update the same day. Avoid PDFs, and be careful with QR apps that keep your menu on someone else’s platform.</p>
 <p>Ask anyone who looks up restaurants on their phone and they will tell you the same thing: tapping “Menu” and waiting for a PDF to download is one of the most frustrating parts of choosing where to eat. A proper digital menu, built as a page on your website, fixes that and does a lot more besides.</p>
@@ -28,13 +28,20 @@ export const digitalMenu: Article[] = [
 <li><strong>Google can’t use it well.</strong> Search engines understand a normal web page far better, so your dishes are less likely to help people find you.</li>
 <li><strong>It goes out of date.</strong> Changing one price means editing the design file, exporting again and uploading it. So it doesn’t happen, and guests see old prices.</li>
 </ul>
+<figure><img src="/articles/pdf-vs-web-menu-en.webp" alt="Two phones showing the same menu. On the left, a PDF page shrunk to fit the screen, with text too small to read. On the right, a web page with large dish names, prices, short descriptions and allergens." width="640" height="640" loading="lazy"><figcaption>The same menu as a PDF and as a web page. Concept menu from Taberna Oleaje, an imaginary restaurant.</figcaption></figure>
 
 <h2>Digital menu for restaurants: the three options</h2>
-<ul>
-<li><strong>A PDF on your website or behind a QR code.</strong> Quick to set up and familiar, but slow on phones, hard to read, poor for Google and rarely kept up to date.</li>
-<li><strong>A QR menu app or platform.</strong> Easy to start, often with a free plan. The trade-offs: your menu lives on their domain, so it does little for your own website on Google; the look is generic; and if you stop paying or the service closes, every QR code on your tables stops working.</li>
-<li><strong>A menu page on your own website.</strong> Fast, in your own style, readable by Google, and the QR codes point to an address you own forever. It takes a little more work once, and is the option we recommend.</li>
-</ul>
+<div class="zv-atable"><table>
+<thead><tr><th>What to compare</th><th>PDF</th><th>QR menu app</th><th>Page on your own site</th></tr></thead>
+<tbody>
+<tr><th>Speed on a phone</th><td>Slow, often a heavy file</td><td>Depends on the app</td><td>Fast</td></tr>
+<tr><th>Readable by Google</th><td>Poorly</td><td>Does little for your own site</td><td>Yes</td></tr>
+<tr><th>Who owns the address</th><td>You, if it’s on your site</td><td>The platform</td><td>You</td></tr>
+<tr><th>Updating</th><td>Edit, export and upload again</td><td>Easy, in the app</td><td>Easy, same day</td></tr>
+<tr><th>Cost</th><td>Almost nothing</td><td>Often a free plan, then a monthly fee</td><td>A little work once, or part of a new website</td></tr>
+</tbody>
+</table></div>
+<p>A PDF is quick to set up, and that is its only real advantage. A QR app is an easy start, but your menu lives on the platform’s domain with a generic look, and if you stop paying or the service closes, every QR code on your tables stops working. A page on your own website takes a little more work once. After that it is in your own style, and the QR codes point to an address you control. That is the option we recommend.</p>
 
 <h2>What a good digital menu looks like</h2>
 <p>A good digital menu is simply a well-designed page: sections you can jump between, clear dish names, a short description where it helps, and prices that are easy to scan. It loads in a moment, reads comfortably with one hand, and matches the look of your restaurant.</p>
@@ -42,8 +49,8 @@ export const digitalMenu: Article[] = [
 <p>Most importantly, it stays current. Tonight’s special, a dish that’s sold out, a new price: a web page can reflect all of it the same day, without reprinting anything. An accurate menu builds trust.</p>
 
 <h2>Allergens: clear, not hidden</h2>
-<p>EU rules list fourteen allergens that must be declared, and in Spain this information has to be available to guests for food you serve, not only for packaged products. The fourteen are: cereals containing gluten, crustaceans, eggs, fish, peanuts, soybeans, milk, tree nuts, celery, mustard, sesame, sulphites, lupin and molluscs.</p>
-<p>A digital menu is the easiest place to show them. Small, consistent icons next to each dish, with a key that explains them, let guests check before they ask, and save your team from answering the same question during a busy service. Rules on exactly how you must present allergen information can vary, so confirm the details with your local authority. Our guide to <a href="/blog/allergen-menu-spain">allergen menu rules in Spain</a> explains what you have to show.</p>
+<p><a href="https://eur-lex.europa.eu/eli/reg/2011/1169/oj" target="_blank" rel="noopener noreferrer">Regulation (EU) 1169/2011</a> lists fourteen allergens that must be declared, and in Spain <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-2293" target="_blank" rel="noopener noreferrer">Royal Decree 126/2015</a> sets out how to give guests this information for the food you serve, not only for packaged products. The fourteen are: cereals containing gluten, crustaceans, eggs, fish, peanuts, soybeans, milk, tree nuts, celery, mustard, sesame, sulphites, lupin and molluscs.</p>
+<p>A digital menu is the easiest place to show them. Small, consistent icons next to each dish, with a key that explains them, let guests check before they ask, and save your team from answering the same question during a busy service. Our guide to <a href="/blog/allergen-menu-spain">allergen menu rules in Spain</a> explains what you have to show.</p>
 
 <h2>Two languages, one menu</h2>
 <p>If your guests include visitors, your digital menu should have English and Spanish versions, written properly rather than machine-translated. Dish names often work best kept in Spanish with a short English explanation underneath: <em>“Pulpo a la brasa, chargrilled octopus with paprika and potato”</em>. That keeps the character of your food and still helps people order with confidence.</p>
@@ -100,7 +107,7 @@ export const digitalMenu: Article[] = [
     focusKeyword: 'carta digital para restaurante',
     excerpt: '¿PDF, app de QR o una página en tu propia web? Así se comparan las opciones, qué necesita una buena carta digital, cuánto cuesta y cómo tenerla lista esta semana.',
     publishAt: '2026-11-04T09:15:00.000Z',
-    updatedAt: '2026-12-28T12:24:00.000Z',
+    updatedAt: '2026-12-28T22:53:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> la mejor carta digital para restaurante es una página rápida en tu propia web, que se abre desde un QR en la mesa y se enlaza desde Google e Instagram. Debe mostrar precios y los catorce alérgenos, estar en español y en inglés y poder actualizarse el mismo día. Evita los PDF y ten cuidado con las apps de QR que guardan tu carta en una plataforma ajena.</p>
 <p>Pregunta a cualquiera que busque restaurantes con el móvil y te dirá lo mismo: pulsar “Carta” y esperar a que se descargue un PDF es de lo más frustrante a la hora de elegir dónde comer. Una buena carta digital, hecha como una página de tu web, lo soluciona y aporta mucho más.</p>
@@ -113,13 +120,20 @@ export const digitalMenu: Article[] = [
 <li><strong>Google lo aprovecha mal.</strong> Los buscadores entienden mucho mejor una página normal, así que tus platos ayudan menos a que te encuentren.</li>
 <li><strong>Se queda desfasado.</strong> Cambiar un precio implica editar el diseño, exportar y volver a subirlo. Así que no se hace, y el cliente ve precios antiguos.</li>
 </ul>
+<figure><img src="/articles/pdf-vs-web-menu-es.webp" alt="Dos móviles con la misma carta. A la izquierda, un PDF reducido al ancho de la pantalla, con un texto demasiado pequeño para leerlo. A la derecha, una página web con los platos, los precios, una descripción breve y los alérgenos en letra grande." width="640" height="640" loading="lazy"><figcaption>La misma carta en PDF y como página web. Carta de concepto de Taberna Oleaje, un restaurante imaginario.</figcaption></figure>
 
 <h2>Carta digital para restaurante: las tres opciones</h2>
-<ul>
-<li><strong>Un PDF en tu web o detrás de un QR.</strong> Rápido de montar y conocido, pero lento en el móvil, difícil de leer, malo para Google y casi nunca actualizado.</li>
-<li><strong>Una app o plataforma de cartas QR.</strong> Fácil para empezar, a menudo con plan gratuito. Lo que pierdes: tu carta vive en su dominio, así que apenas ayuda a tu web en Google; el diseño es genérico; y si dejas de pagar o el servicio cierra, todos los QR de tus mesas dejan de funcionar.</li>
-<li><strong>Una página de carta en tu propia web.</strong> Rápida, con tu estilo, legible para Google, y los QR apuntan a una dirección que es tuya para siempre. Requiere un poco más de trabajo una vez, y es la opción que recomendamos.</li>
-</ul>
+<div class="zv-atable"><table>
+<thead><tr><th>Qué comparar</th><th>PDF</th><th>App de carta QR</th><th>Página en tu web</th></tr></thead>
+<tbody>
+<tr><th>Velocidad en el móvil</th><td>Lento, suele pesar mucho</td><td>Depende de la app</td><td>Rápida</td></tr>
+<tr><th>Google la lee</th><td>Mal</td><td>Ayuda poco a tu web</td><td>Sí</td></tr>
+<tr><th>De quién es la dirección</th><td>Tuya, si está en tu web</td><td>De la plataforma</td><td>Tuya</td></tr>
+<tr><th>Actualizarla</th><td>Editar, exportar y volver a subir</td><td>Fácil, en la app</td><td>Fácil, el mismo día</td></tr>
+<tr><th>Coste</th><td>Casi nada</td><td>Suele haber plan gratuito y luego cuota mensual</td><td>Un poco de trabajo una vez, o incluida en una web nueva</td></tr>
+</tbody>
+</table></div>
+<p>Un PDF se monta rápido, y esa es su única ventaja real. Una app de QR es fácil para empezar, pero tu carta vive en el dominio de la plataforma, con un diseño genérico, y si dejas de pagar o el servicio cierra, todos los QR de tus mesas dejan de funcionar. Una página en tu propia web da un poco más de trabajo una vez. Después tiene tu estilo y los QR apuntan a una dirección que controlas tú. Es la opción que recomendamos.</p>
 
 <h2>Cómo es una buena carta digital</h2>
 <p>Una buena carta digital es, sencillamente, una página bien diseñada: secciones entre las que saltar, nombres de platos claros, una breve descripción cuando hace falta y precios fáciles de leer. Carga en un momento, se lee cómodamente con una mano y tiene el mismo estilo que tu restaurante.</p>
@@ -127,8 +141,8 @@ export const digitalMenu: Article[] = [
 <p>Y, sobre todo, se mantiene al día. El plato del día, algo agotado, un precio nuevo: una página web puede reflejarlo el mismo día, sin reimprimir nada. Una carta al día genera confianza.</p>
 
 <h2>Alérgenos: a la vista, no escondidos</h2>
-<p>La normativa europea recoge catorce alérgenos que hay que declarar y, en España, esta información debe estar a disposición del cliente también en la comida que sirves, no solo en los productos envasados. Son estos catorce: cereales con gluten, crustáceos, huevos, pescado, cacahuetes, soja, leche, frutos de cáscara, apio, mostaza, sésamo, sulfitos, altramuces y moluscos.</p>
-<p>La carta digital es el sitio más sencillo para mostrarlos. Unos iconos pequeños y coherentes junto a cada plato, con una leyenda que los explique, permiten al cliente comprobarlo antes de preguntar y evitan que el equipo responda lo mismo en pleno servicio. Las normas sobre cómo presentar exactamente la información de alérgenos pueden variar, así que confirma los detalles con tu ayuntamiento o tu comunidad autónoma. En nuestra guía sobre la <a href="/es/blog/carta-de-alergenos-restaurante">carta de alérgenos</a> explicamos qué tienes que mostrar.</p>
+<p>El <a href="https://eur-lex.europa.eu/eli/reg/2011/1169/oj/spa" target="_blank" rel="noopener noreferrer">Reglamento (UE) 1169/2011</a> recoge catorce alérgenos que hay que declarar y, en España, el <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-2293" target="_blank" rel="noopener noreferrer">Real Decreto 126/2015</a> regula cómo dar esta información al cliente también en la comida que sirves, no solo en los productos envasados. Son estos catorce: cereales con gluten, crustáceos, huevos, pescado, cacahuetes, soja, leche, frutos de cáscara, apio, mostaza, sésamo, sulfitos, altramuces y moluscos.</p>
+<p>La carta digital es el sitio más sencillo para mostrarlos. Unos iconos pequeños y coherentes junto a cada plato, con una leyenda que los explique, permiten al cliente comprobarlo antes de preguntar y evitan que el equipo responda lo mismo en pleno servicio. En nuestra guía sobre la <a href="/es/blog/carta-de-alergenos-restaurante">carta de alérgenos</a> explicamos qué tienes que mostrar.</p>
 
 <h2>Dos idiomas, una carta</h2>
 <p>Si entre tus clientes hay visitantes, tu carta digital debería tener versión en español y en inglés, bien escrita y no traducida automáticamente. Los nombres de los platos suelen funcionar mejor en español, con una breve explicación en inglés debajo: <em>“Pulpo a la brasa, chargrilled octopus with paprika and potato”</em>. Así se mantiene el carácter de tu cocina y el cliente pide con seguridad.</p>

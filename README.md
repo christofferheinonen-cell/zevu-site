@@ -32,6 +32,19 @@ articles there, and keep every article in at least two other articles' lists.
 When a page's own content changes, update its date in `lib/content/updated.ts` (used for `lastmod` in the sitemap),
 or `updatedAt` for an article.
 
+Article tables go in `<div class="zv-atable">`. The admin's editor has no table or figure support, so opening and
+saving an article that has them (cost, digital menu, not on Google Maps, restaurant website) would drop them. Edit
+those in `lib/articles/seed/`.
+
+## Search engines
+
+- `lib/sitemap.ts` lists every public page. The sitemap and IndexNow both use it.
+- IndexNow: after each production deploy, `.github/workflows/indexnow.yml` calls `/api/indexnow`, which compares the
+  sitemap with the last accepted submission (saved in Redis) and sends only pages that are new, changed or removed.
+  It runs after the deploy, so it can't block one, and only production submits. `GET /api/indexnow` shows the last
+  submission and its response code. The key is public by design and lives in `public/<key>.txt`.
+- `lib/business.ts` holds the business id, description and profile links (`sameAs`) used in the schema.
+
 ## Website previews
 
 Free one-page previews for leads, at `https://www.zevu.cc/preview/<slug>`. Plain static HTML, no framework.
