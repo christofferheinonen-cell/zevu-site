@@ -5,9 +5,11 @@ import Button from '@/components/site/Button'
 import Faq from '@/components/site/Faq'
 import Lines from '@/components/site/Lines'
 import ArticleCover from '@/components/site/ArticleCover'
+import ArticleCards from '@/components/site/ArticleCards'
 import JsonLd from '@/components/JsonLd'
 import { getContent, pathFor, type Locale } from '@/lib/content'
 import { getLiveArticles } from '@/lib/articles/store'
+import { relatedArticles } from '@/lib/articles/related'
 import { readingTime, type Article } from '@/lib/articles/types'
 import { withHeadingIds } from '@/lib/articles/render'
 import { blogPath } from '@/lib/articles/validate'
@@ -18,11 +20,7 @@ export default async function ArticleView({ locale, a }: { locale: Locale; a: Ar
   const c = getContent(locale)
   const { html, toc } = withHeadingIds(a.body)
   const url = absoluteUrl(blogPath(locale, a.slug))
-  const live = await getLiveArticles(locale)
-  const related = [
-    ...live.filter(x => x.id !== a.id && x.sector === a.sector),
-    ...live.filter(x => x.id !== a.id && x.sector !== a.sector),
-  ].slice(0, 3)
+  const related = relatedArticles(a, await getLiveArticles(locale))
   const sectorPage = a.sector !== 'general' ? pathFor(locale, a.sector) : undefined
   const updatedLater = new Date(a.updatedAt).getTime() - new Date(a.publishAt).getTime() > 86400000
 
@@ -119,15 +117,7 @@ export default async function ArticleView({ locale, a }: { locale: Locale; a: Ar
               <h2 id="related-h" className="zv-h2">{c.blog.related}</h2>
               <Link href={pathFor(locale, 'blog')} className="zv-link">{c.blog.back} →</Link>
             </div>
-            <div className="zv-cards">
-              {related.map(r => (
-                <Link key={r.id} href={blogPath(locale, r.slug)} className="zv-card">
-                  <ArticleCover a={r} label={sectorLabel(locale, r.sector)} size="sm" />
-                  <h3>{r.title}</h3>
-                  <p>{r.excerpt}</p>
-                </Link>
-              ))}
-            </div>
+            <ArticleCards locale={locale} articles={related} />
           </div>
         </section>
       ) : <div style={{ height: 96 }} />}

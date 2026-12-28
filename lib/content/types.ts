@@ -16,6 +16,7 @@ export interface Sector {
   leadType: LeadType
   metaTitle: string
   metaDescription: string
+  /** Small label inside the H1, above the headline. Holds the page's search term. */
   eyebrow: string
   headline: [string, string]
   intro: string
@@ -68,7 +69,7 @@ export interface SiteContent {
   sectorPage: {
     start: string; included: string; signsEyebrow: string; signsTitle: [string, string]
     featuresEyebrow: string; featuresTitle: [string, string]; featuresLede: (label: string) => string
-    conceptCaption: (name: string, kind: string) => string; allConcepts: string; faqTitle: [string, string]; othersEyebrow: string
+    conceptCaption: (name: string, kind: string) => string; allConcepts: string; faqTitle: [string, string]; guidesTitle: [string, string]; othersEyebrow: string
   }
   footer: { tag: [string, string, string]; whoFor: string; studio: string; process: string; sayHi: string; localTime: string; rights: (year: number) => string; whatsapp: string }
   notFound: { eyebrow: string; title: [string, string]; body: string; back: string }

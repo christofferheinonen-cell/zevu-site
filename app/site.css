@@ -162,6 +162,10 @@ body:has(.zv)::before { display: none; }
 .js .zv [data-rv].is-in { opacity: 1; transform: none; }
 .zv .zv-lines > span { display: block; overflow: hidden; padding: 0.04em 0.12em 0.22em 0; margin: -0.04em -0.12em -0.22em 0; }
 .zv .zv-lines > span > span { display: block; }
+/* Label inside a heading: same look as .zv-eyebrow elsewhere, without the headline's type settings. */
+.zv .zv-lines > .zv-lines-label { display: flex; align-items: flex-start; overflow: visible; width: fit-content; max-width: 100%; margin: 0 0 28px; padding: 0; font-family: var(--sans); font-style: normal; line-height: 1.5; font-variation-settings: normal; text-wrap: balance; }
+.zv-lines-label::before { flex: none; margin-top: calc(0.75em - 4px); }
+
 .js .zv .zv-lines > span > span { transform: translateY(130%); transition: transform 1.2s var(--ease); transition-delay: calc(var(--i, 0) * 90ms + var(--d, 0) * 1ms); }
 .js .zv .zv-lines.is-in > span > span { transform: none; }
 

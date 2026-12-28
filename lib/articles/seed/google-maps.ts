@@ -15,7 +15,7 @@ export const googleMaps: Article[] = [
     focusKeyword: 'restaurant on Google Maps',
     excerpt: 'For many guests, your Google listing is the first and only thing they see before they decide. Here’s how to set it up properly and keep it working for you.',
     publishAt: '2026-11-03T09:10:00.000Z',
-    updatedAt: '2026-11-03T09:10:00.000Z',
+    updatedAt: '2026-12-28T12:24:00.000Z',
     body: `
 <p>When someone searches “tapas near me” or “breakfast” on their phone, Google shows a map with a handful of places before any website. Getting your restaurant on Google Maps, with a listing that looks alive and trustworthy, is often the single biggest thing you can do for walk-ins and bookings.</p>
 <p>The listing is called a <strong>Google Business Profile</strong>. It is free, you control it, and it takes an afternoon to set up properly. Here is how to do it, and what keeps it working afterwards.</p>
@@ -46,7 +46,7 @@ export const googleMaps: Article[] = [
 
 <h2>Step 6: Keep it in sync with your website</h2>
 <p>Google cross-checks your profile against your website. When the hours, address and phone match everywhere, Google has more confidence in them. When they don’t, it may even overwrite your information with what it finds elsewhere.</p>
-<p>That is one reason we always set up the Google profile together with every <a href="/restaurants">restaurant website</a> we build: one set of facts, kept identical in both places. Our guide to <a href="/blog/restaurant-website">what a restaurant website needs</a> covers the website side.</p>
+<p>That is one reason we always set up the Google profile together with every <a href="/restaurants">restaurant website</a> we build: one set of facts, kept identical in both places. Our guide to <a href="/blog/restaurant-website">what a restaurant website needs</a> covers the website side. If you run a café, read the one about a <a href="/blog/coffee-shop-website">coffee shop website</a> instead.</p>
 
 <h2>A monthly 10-minute routine</h2>
 <ol>
@@ -76,7 +76,7 @@ export const googleMaps: Article[] = [
     focusKeyword: 'aparecer en Google Maps',
     excerpt: 'Para muchos clientes, tu ficha de Google es lo primero y lo único que ven antes de decidir. Así se configura bien y se mantiene trabajando para ti.',
     publishAt: '2026-11-03T09:15:00.000Z',
-    updatedAt: '2026-11-03T09:15:00.000Z',
+    updatedAt: '2026-12-28T12:24:00.000Z',
     body: `
 <p>Cuando alguien busca “tapas cerca de mí” o “desayunos” en el móvil, Google enseña un mapa con unos cuantos locales antes que cualquier web. Aparecer en Google Maps con una ficha que se vea viva y fiable es, muchas veces, lo que más hace por los clientes que entran sin reserva y por las reservas.</p>
 <p>Esa ficha se llama <strong>Perfil de Empresa de Google</strong> (Google Business Profile). Es gratis, la controlas tú y se configura bien en una tarde. Así se hace, y esto es lo que la mantiene funcionando después.</p>
@@ -107,7 +107,7 @@ export const googleMaps: Article[] = [
 
 <h2>Paso 6: que coincida con tu web</h2>
 <p>Google compara tu ficha con tu web. Cuando el horario, la dirección y el teléfono coinciden en todas partes, Google confía más en ellos. Cuando no, puede incluso sustituir tus datos por lo que encuentre en otro sitio.</p>
-<p>Por eso configuramos siempre la ficha de Google junto con cada <a href="/es/restaurantes">web para restaurantes</a> que hacemos: un único conjunto de datos, idéntico en los dos sitios. Nuestra guía sobre <a href="/es/blog/pagina-web-para-restaurante">qué necesita la página web de un restaurante</a> cubre la parte de la web.</p>
+<p>Por eso configuramos siempre la ficha de Google junto con cada <a href="/es/restaurantes">web para restaurantes</a> que hacemos: un único conjunto de datos, idéntico en los dos sitios. Nuestra guía sobre <a href="/es/blog/pagina-web-para-restaurante">qué necesita la página web de un restaurante</a> cubre la parte de la web. Si tienes una cafetería, lee mejor la de la <a href="/es/blog/web-para-cafeteria">web para cafetería</a>.</p>
 
 <h2>Rutina mensual de 10 minutos</h2>
 <ol>

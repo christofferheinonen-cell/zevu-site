@@ -15,7 +15,7 @@ export const onlineBookings: Article[] = [
     focusKeyword: 'more online bookings',
     excerpt: 'Many guests who want to book give up halfway: the button is hidden, the form is long, or nobody answers. Here’s how to remove the friction and turn interest into reservations.',
     publishAt: '2026-12-21T12:51:00.000Z',
-    updatedAt: '2026-12-21T12:54:00.000Z',
+    updatedAt: '2026-12-28T12:24:00.000Z',
     body: `
 <p><strong>Short answer:</strong> to get more online bookings, put a booking button everywhere guests look for you, make booking take under a minute on a phone, confirm instantly, and give groups their own simple enquiry route. Most restaurants don’t lack interest. They lose guests to friction.</p>
 
@@ -30,7 +30,7 @@ export const onlineBookings: Article[] = [
 
 <h2>How to get more online bookings</h2>
 <h3>1. A booking button everywhere</h3>
-<p>At the top of every page on your website, as the main action on your Google listing, in your Instagram profile, and in your WhatsApp business profile. If your booking provider supports booking directly from Google, switch it on.</p>
+<p>At the top of every page on your website, as the main action on your Google listing, in your Instagram profile, and in your WhatsApp business profile. If your booking provider supports booking directly from Google, switch it on. If your <a href="/blog/restaurant-instagram-bookings">restaurant Instagram</a> gets likes but no tables, a missing booking link is often part of the reason.</p>
 
 <h3>2. Under a minute on a phone</h3>
 <p>Date, time, number of guests, name and phone. That is all you need for most tables. Every extra field loses some people. Test it yourself on mobile data, with one hand.</p>
@@ -75,7 +75,7 @@ export const onlineBookings: Article[] = [
     focusKeyword: 'más reservas online',
     excerpt: 'Muchos clientes que quieren reservar se rinden a medias: el botón está escondido, el formulario es largo o nadie contesta. Así quitas esa fricción y conviertes el interés en reservas.',
     publishAt: '2026-12-21T12:57:00.000Z',
-    updatedAt: '2026-12-21T13:00:00.000Z',
+    updatedAt: '2026-12-28T12:24:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> para conseguir más reservas online, pon un botón de reservar en todos los sitios donde te buscan, que reservar lleve menos de un minuto en el móvil, confirma al momento y dale a los grupos una vía de consulta sencilla. A la mayoría de restaurantes no les falta interés. Pierden clientes por la fricción.</p>
 
@@ -90,7 +90,7 @@ export const onlineBookings: Article[] = [
 
 <h2>Cómo conseguir más reservas online</h2>
 <h3>1. Un botón de reservar en todas partes</h3>
-<p>Arriba en todas las páginas de tu web, como acción principal en tu ficha de Google, en tu perfil de Instagram y en tu perfil de WhatsApp Business. Si tu proveedor de reservas permite reservar directamente desde Google, actívalo.</p>
+<p>Arriba en todas las páginas de tu web, como acción principal en tu ficha de Google, en tu perfil de Instagram y en tu perfil de WhatsApp Business. Si tu proveedor de reservas permite reservar directamente desde Google, actívalo. Si <a href="/es/blog/instagram-de-tu-restaurante-reservas">el Instagram de tu restaurante</a> tiene seguidores pero no trae reservas, muchas veces falta justo ese enlace.</p>
 
 <h3>2. Menos de un minuto en el móvil</h3>
 <p>Fecha, hora, número de personas, nombre y teléfono. Es todo lo que necesitas para la mayoría de mesas. Cada campo de más hace perder a alguien. Pruébalo tú con datos móviles y con una sola mano.</p>

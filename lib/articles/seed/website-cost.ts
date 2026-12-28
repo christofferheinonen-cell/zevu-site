@@ -15,7 +15,7 @@ export const websiteCost: Article[] = [
     focusKeyword: 'restaurant website cost',
     excerpt: 'Quotes for the same restaurant website can range from a few hundred euros to several thousand. Here’s what drives the price, what the running costs are, and how to tell a fair quote from a bad one.',
     publishAt: '2026-12-21T09:10:00.000Z',
-    updatedAt: '2026-12-21T09:10:00.000Z',
+    updatedAt: '2026-12-28T12:24:00.000Z',
     body: `
 <p><strong>Short answer:</strong> in Spain, the typical restaurant website cost is between about 900 € and 3,000 € + IVA to build, plus somewhere between 100 € and 500 € a year to keep online and up to date. A DIY website builder costs less in cash but more in your own time. Large agencies often quote well above that range.</p>
 <p>The spread is wide because “a website” can mean very different things. This guide explains what moves the price, so you can compare quotes properly.</p>
@@ -42,7 +42,7 @@ export const websiteCost: Article[] = [
 </ul>
 
 <h2>The running costs people forget</h2>
-<p>The build is a one-off. The website also needs a domain (usually 10 € to 20 € a year), hosting, security updates, backups and someone to make changes when the menu or hours change. Some studios include this in a monthly plan, others charge per change. Ask before you sign, because a cheap build with expensive changes can cost more over two years than a fair price with a small monthly plan.</p>
+<p>The build is a one-off. The website also needs a domain (usually 10 € to 20 € a year), hosting, security updates, backups and someone to make changes when the menu or hours change. Some studios include this in a monthly plan, others charge per change. Ask before you sign, because a cheap build with expensive changes can cost more over two years than a fair price with a small monthly plan. We cover this in our list of <a href="/blog/hiring-restaurant-web-designer">questions to ask a web designer</a>.</p>
 
 <h2>What our prices look like</h2>
 <p>To give you a concrete reference, these are our fixed packages, all with English and Spanish versions and Google Business Profile setup included:</p>
@@ -81,7 +81,7 @@ export const websiteCost: Article[] = [
     focusKeyword: 'cuánto cuesta una página web para un restaurante',
     excerpt: 'Los presupuestos para la misma web de restaurante van de unos cientos de euros a varios miles. Te explicamos qué hace subir el precio, cuánto cuesta mantenerla y cómo distinguir un presupuesto justo de uno malo.',
     publishAt: '2026-12-21T09:15:00.000Z',
-    updatedAt: '2026-12-21T09:15:00.000Z',
+    updatedAt: '2026-12-28T12:24:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> ¿cuánto cuesta una página web para un restaurante en España? Una web profesional para un restaurante, bar o cafetería suele costar entre unos 900 € y 3.000 € + IVA, más entre 100 € y 500 € al año para mantenerla online y al día. Un creador de webs para hacerla tú mismo cuesta menos dinero pero mucho más tiempo. Las agencias grandes suelen pedir bastante más.</p>
 <p>La diferencia es tan grande porque “una web” puede significar cosas muy distintas. Esta guía explica qué hace subir el precio, para que puedas comparar presupuestos con criterio.</p>
@@ -108,7 +108,7 @@ export const websiteCost: Article[] = [
 </ul>
 
 <h2>Los costes anuales que se olvidan</h2>
-<p>Hacer la web se paga una vez. Después necesita un dominio (normalmente entre 10 € y 20 € al año), alojamiento, actualizaciones de seguridad, copias de seguridad y alguien que haga cambios cuando cambian la carta o el horario. Algunos estudios lo incluyen en una cuota mensual y otros cobran cada cambio. Pregúntalo antes de firmar: una web barata con cambios caros puede salir más cara en dos años que un precio justo con una cuota pequeña.</p>
+<p>Hacer la web se paga una vez. Después necesita un dominio (normalmente entre 10 € y 20 € al año), alojamiento, actualizaciones de seguridad, copias de seguridad y alguien que haga cambios cuando cambian la carta o el horario. Algunos estudios lo incluyen en una cuota mensual y otros cobran cada cambio. Pregúntalo antes de firmar: una web barata con cambios caros puede salir más cara en dos años que un precio justo con una cuota pequeña. En otra guía reunimos las <a href="/es/blog/diseno-web-para-restaurantes">preguntas que debes hacer antes de contratar el diseño web</a>.</p>
 
 <h2>Nuestros precios, como referencia</h2>
 <p>Para que tengas una referencia concreta, estos son nuestros paquetes cerrados, todos con versión en español e inglés y configuración de la ficha de Google Business:</p>

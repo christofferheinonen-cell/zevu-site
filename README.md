@@ -26,6 +26,12 @@ Each article has a language, a translation group (links the EN and ES versions f
 language switch), a sector, a focus keyword, SEO title and description, and FAQs (marked up as
 FAQPage). The editor scores each article against an on-page SEO checklist (`lib/articles/seo.ts`).
 
+The "Keep reading" block and the guides on the service pages are hand-set in `lib/articles/related.ts`. Add new
+articles there, and keep every article in at least two other articles' lists.
+
+When a page's own content changes, update its date in `lib/content/updated.ts` (used for `lastmod` in the sitemap),
+or `updatedAt` for an article.
+
 ## Website previews
 
 Free one-page previews for leads, at `https://www.zevu.cc/preview/<slug>`. Plain static HTML, no framework.

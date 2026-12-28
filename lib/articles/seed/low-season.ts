@@ -15,13 +15,13 @@ export const lowSeason: Article[] = [
     focusKeyword: 'restaurant low season',
     excerpt: 'When the tourists go home, the places that stay full are the ones locals already think of first. Here’s how to get on that list, starting this winter.',
     publishAt: '2026-12-21T12:03:00.000Z',
-    updatedAt: '2026-12-21T12:06:00.000Z',
+    updatedAt: '2026-12-28T12:24:00.000Z',
     body: `
 <p><strong>Short answer:</strong> the restaurant low season is won with locals, residents and regulars, not with tourists. Give them a reason to come on an ordinary Tuesday, make sure they can find you and book in seconds, and tell them clearly when you are open. Most quiet winters come from people forgetting you exist, not from people disliking you.</p>
 
 <h2>Know who is still around</h2>
 <p>From roughly November to March, much of coastal Spain changes audience. The people who remain are neighbours, people who work nearby, year-round foreign residents and a smaller number of off-season visitors. They behave differently from summer tourists: they come back, they talk, and they care about value and atmosphere more than the view.</p>
-<p>So the question for the restaurant low season is not “how do I find new tourists” but “why would someone who lives here choose us this week?”</p>
+<p>So the question for the restaurant low season is not “how do I find new tourists” but “why would someone who lives here choose us this week?” <a href="/blog/attract-tourists-to-your-restaurant">Attracting tourists</a> is mostly a job for the busier months.</p>
 
 <h2>Give locals a reason to come back</h2>
 <ul>
@@ -70,13 +70,13 @@ export const lowSeason: Article[] = [
     focusKeyword: 'restaurante en temporada baja',
     excerpt: 'Cuando se van los turistas, los locales que siguen llenos son los que la gente de la zona tiene en mente. Así puedes entrar en esa lista, empezando este invierno.',
     publishAt: '2026-12-21T12:09:00.000Z',
-    updatedAt: '2026-12-21T12:12:00.000Z',
+    updatedAt: '2026-12-28T12:24:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> un restaurante en temporada baja se llena con vecinos, residentes y habituales, no con turistas. Dales un motivo para venir un martes cualquiera, haz que te encuentren y reserven en segundos, y diles con claridad cuándo abres. La mayoría de inviernos flojos vienen de que la gente se olvida de ti, no de que no le gustes.</p>
 
 <h2>Conoce a quién sigue aquí</h2>
 <p>Más o menos de noviembre a marzo, buena parte de la costa cambia de público. Quedan los vecinos, la gente que trabaja cerca, los residentes extranjeros que viven todo el año y algunos visitantes fuera de temporada. Se comportan distinto que el turista de verano: repiten, recomiendan y valoran más la relación calidad precio y el ambiente que las vistas.</p>
-<p>Así que la pregunta no es “cómo encuentro turistas nuevos”, sino “por qué alguien que vive aquí nos elegiría esta semana”.</p>
+<p>Así que la pregunta no es “cómo encuentro turistas nuevos”, sino “por qué alguien que vive aquí nos elegiría esta semana”. <a href="/es/blog/atraer-turistas-restaurante">Atraer turistas</a> es más bien tarea de los meses fuertes.</p>
 
 <h2>Dale a la gente de la zona un motivo para volver</h2>
 <ul>

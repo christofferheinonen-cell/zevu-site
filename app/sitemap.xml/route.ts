@@ -1,5 +1,6 @@
 import { absoluteUrl } from '@/lib/seo'
-import { CONTENT, pathFor } from '@/lib/content'
+import { CONTENT, pathFor, type Locale } from '@/lib/content'
+import { PAGE_UPDATED } from '@/lib/content/updated'
 import { getAllArticles } from '@/lib/articles/store'
 import { articleState } from '@/lib/articles/types'
 import { blogPath } from '@/lib/articles/validate'
@@ -28,11 +29,14 @@ export async function GET() {
   const now = new Date()
 
   const pages = ['home', ...CONTENT.en.sectors.map(s => s.key), 'blog', 'contact'] as const
+  const articles = (await getAllArticles()).filter(a => articleState(a, now) === 'live')
+  // A new article changes the blog index; articles are sorted newest first.
+  const blogUpdated = (locale: Locale) => articles.find(a => a.locale === locale)?.publishAt ?? now
   const priority = (p: string) => (p === 'home' ? 1 : p === 'contact' ? 0.5 : 0.8)
   const entries: Entry[] = (['en', 'es'] as const).flatMap(locale =>
     pages.map(p => ({
       loc: absoluteUrl(pathFor(locale, p)),
-      lastmod: now,
+      lastmod: new Date(p === 'blog' ? blogUpdated(locale) : `${PAGE_UPDATED[p]}T12:00:00Z`),
       changefreq: p === 'contact' ? 'yearly' : 'monthly',
       priority: priority(p),
     }))
@@ -42,7 +46,6 @@ export async function GET() {
       entries.push({ loc: absoluteUrl(legalPath(locale, p)), lastmod: new Date(`${LEGAL_UPDATED}T12:00:00Z`), changefreq: 'yearly', priority: 0.3 })
     }
   }
-  const articles = (await getAllArticles()).filter(a => articleState(a, now) === 'live')
   for (const a of articles) {
     entries.push({ loc: absoluteUrl(blogPath(a.locale, a.slug)), lastmod: new Date(a.updatedAt), changefreq: 'monthly', priority: 0.7 })
   }

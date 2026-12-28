@@ -16,7 +16,7 @@ export const SECTORS_EN: Sector[] = [
     metaTitle: 'Websites for Restaurants in Spain | Zevu',
     metaDescription:
       'Restaurant websites with online bookings, a fast digital menu, allergen info and English + Spanish built in. Designed and built in Spain.',
-    eyebrow: 'For restaurants',
+    eyebrow: 'Websites for restaurants in Spain',
     headline: ['A website that books the table', 'before they’ve seen the menu.'],
     intro:
       'Most people decide where to eat on their phone, standing on the street, in under a minute. Your website gets that minute. We make it count: the right photos, a menu that opens instantly, and a booking button that is never more than a thumb away.',
@@ -51,7 +51,7 @@ export const SECTORS_EN: Sector[] = [
     metaTitle: 'Websites for Bars & Cocktail Bars in Spain | Zevu',
     metaDescription:
       'Bar websites with event calendars, drinks menus, happy hour and group bookings. Bold design that matches the night. Built in Spain.',
-    eyebrow: 'For bars',
+    eyebrow: 'Websites for bars in Spain',
     headline: ['Make your bar', 'the plan for tonight.'],
     intro:
       'Nobody plans a night out on a website that looks like it closed in 2016. People want to see the room, the drinks and what’s on, and then they want to send it to the group chat. We design bar sites that are worth sharing.',
@@ -86,7 +86,7 @@ export const SECTORS_EN: Sector[] = [
     metaTitle: 'Websites for Coffee Shops & Cafés in Spain | Zevu',
     metaDescription:
       'Café and coffee shop websites with correct hours, menus, order-ahead and bean shops. Warm, crafted design for specialty coffee. Built in Spain.',
-    eyebrow: 'For coffee shops',
+    eyebrow: 'Websites for coffee shops in Spain',
     headline: ['The morning ritual', 'starts on their phone.'],
     intro:
       'A café is a habit. People find you once, and then they come back every day if you make it easy. Your website should do the same quiet work: correct hours, a menu worth the walk, and a reason to choose you over the chain on the corner.',
@@ -121,7 +121,7 @@ export const SECTORS_EN: Sector[] = [
     metaTitle: 'Websites for Local Businesses in Spain | Zevu',
     metaDescription:
       'Websites for salons, shops, studios, guesthouses and other local businesses in Spain. Bookings, bilingual content and Google Maps setup.',
-    eyebrow: 'For every other front door',
+    eyebrow: 'Websites for local businesses in Spain',
     headline: ['Not a restaurant?', 'We still speak local.'],
     intro:
       'Hospitality is our main thing, but what makes a great restaurant site works for any business people walk into: clear information, beautiful presentation, and an easy way to book or get in touch. Hair salons, yoga studios, boutiques, guesthouses, clinics, tour operators.',
@@ -306,6 +306,7 @@ export const en: SiteContent = {
     conceptCaption: (name, kind) => `Concept · ${name}, ${kind.toLowerCase()}`,
     allConcepts: 'All concepts',
     faqTitle: ['Good', 'questions.'],
+    guidesTitle: ['Worth', 'a read.'],
     othersEyebrow: 'Not quite you?',
   },
   footer: {

@@ -2,19 +2,22 @@ import Link from 'next/link'
 import Lines from '@/components/site/Lines'
 import Button from '@/components/site/Button'
 import Faq from '@/components/site/Faq'
+import ArticleCards from '@/components/site/ArticleCards'
 import DemoSection from '@/components/site/DemoSection'
 import JsonLd from '@/components/JsonLd'
 import { ConceptFrame } from '@/components/site/Concepts'
 import { Arrow, SectorIllustration } from '@/components/site/Icons'
 import { getContent, pathFor, type Locale, type Sector } from '@/lib/content'
+import { sectorGuides } from '@/lib/articles/guides'
 import { demoPath } from '@/lib/content/demo'
 import { absoluteUrl } from '@/lib/seo'
 
-export default function SectorView({ locale, sector: s }: { locale: Locale; sector: Sector }) {
+export default async function SectorView({ locale, sector: s }: { locale: Locale; sector: Sector }) {
   const c = getContent(locale)
   const t = c.sectorPage
   const concept = c.concepts.find(x => x.key === s.concept)!
   const others = c.sectors.filter(x => x.key !== s.key)
+  const guides = await sectorGuides(locale, s.key)
   const home = pathFor(locale, 'home')
   const url = absoluteUrl(pathFor(locale, s.key))
 
@@ -53,9 +56,8 @@ export default function SectorView({ locale, sector: s }: { locale: Locale; sect
         <div className="zv-wrap">
           <div className="zv-shero-top" data-rv="">
             <nav className="zv-crumbs" aria-label="Breadcrumb"><Link href={home}>Zevu</Link> &nbsp;/&nbsp; {s.label}</nav>
-            <span className="zv-eyebrow">{s.eyebrow}</span>
           </div>
-          <Lines as="h1" id="s-h" className="zv-display" lines={[s.headline[0], <em key="e">{s.headline[1]}</em>]} />
+          <Lines as="h1" id="s-h" className="zv-display" label={s.eyebrow} lines={[s.headline[0], <em key="e">{s.headline[1]}</em>]} />
           <div className="zv-shero-grid">
             <div data-rv="" style={{ ['--d' as string]: 250 }}>
               <p className="zv-lede">{s.intro}</p>
@@ -116,6 +118,18 @@ export default function SectorView({ locale, sector: s }: { locale: Locale; sect
       </section>
 
       <Faq items={s.faqs} title={t.faqTitle} eyebrow={c.faq.eyebrow} side={c.faq.side} />
+
+      {guides.length ? (
+        <section className="zv-section" style={{ paddingTop: 0 }} aria-labelledby="guides-h">
+          <div className="zv-wrap">
+            <div className="zv-bhero-foot" style={{ marginTop: 0 }}>
+              <h2 id="guides-h" className="zv-h2">{t.guidesTitle[0]} <em>{t.guidesTitle[1]}</em></h2>
+              <Link href={pathFor(locale, 'blog')} className="zv-link">{c.blog.back} →</Link>
+            </div>
+            <ArticleCards locale={locale} articles={guides} />
+          </div>
+        </section>
+      ) : null}
 
       <section className="zv-section" style={{ paddingTop: 0 }} aria-labelledby="others-h">
         <div className="zv-wrap">

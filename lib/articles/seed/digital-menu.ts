@@ -15,7 +15,7 @@ export const digitalMenu: Article[] = [
     focusKeyword: 'digital menu for restaurants',
     excerpt: 'PDF, QR app or a page on your own website? Here’s how the options compare, what a good digital menu needs, what it costs, and how to set one up this week.',
     publishAt: '2026-11-04T09:10:00.000Z',
-    updatedAt: '2026-12-21T14:00:00.000Z',
+    updatedAt: '2026-12-28T12:24:00.000Z',
     body: `
 <p><strong>Short answer:</strong> the best digital menu for restaurants is a fast page on your own website, opened from a QR code on the table and linked from Google and Instagram. It should show prices and the fourteen allergens, come in Spanish and English, and be easy to update the same day. Avoid PDFs, and be careful with QR apps that keep your menu on someone else’s platform.</p>
 <p>Ask anyone who looks up restaurants on their phone and they will tell you the same thing: tapping “Menu” and waiting for a PDF to download is one of the most frustrating parts of choosing where to eat. A proper digital menu, built as a page on your website, fixes that and does a lot more besides.</p>
@@ -43,7 +43,7 @@ export const digitalMenu: Article[] = [
 
 <h2>Allergens: clear, not hidden</h2>
 <p>EU rules list fourteen allergens that must be declared, and in Spain this information has to be available to guests for food you serve, not only for packaged products. The fourteen are: cereals containing gluten, crustaceans, eggs, fish, peanuts, soybeans, milk, tree nuts, celery, mustard, sesame, sulphites, lupin and molluscs.</p>
-<p>A digital menu is the easiest place to show them. Small, consistent icons next to each dish, with a key that explains them, let guests check before they ask, and save your team from answering the same question during a busy service. Rules on exactly how you must present allergen information can vary, so confirm the details with your local authority.</p>
+<p>A digital menu is the easiest place to show them. Small, consistent icons next to each dish, with a key that explains them, let guests check before they ask, and save your team from answering the same question during a busy service. Rules on exactly how you must present allergen information can vary, so confirm the details with your local authority. Our guide to <a href="/blog/allergen-menu-spain">allergen menu rules in Spain</a> explains what you have to show.</p>
 
 <h2>Two languages, one menu</h2>
 <p>If your guests include visitors, your digital menu should have English and Spanish versions, written properly rather than machine-translated. Dish names often work best kept in Spanish with a short English explanation underneath: <em>“Pulpo a la brasa, chargrilled octopus with paprika and potato”</em>. That keeps the character of your food and still helps people order with confidence.</p>
@@ -100,7 +100,7 @@ export const digitalMenu: Article[] = [
     focusKeyword: 'carta digital para restaurante',
     excerpt: '¿PDF, app de QR o una página en tu propia web? Así se comparan las opciones, qué necesita una buena carta digital, cuánto cuesta y cómo tenerla lista esta semana.',
     publishAt: '2026-11-04T09:15:00.000Z',
-    updatedAt: '2026-12-21T14:05:00.000Z',
+    updatedAt: '2026-12-28T12:24:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> la mejor carta digital para restaurante es una página rápida en tu propia web, que se abre desde un QR en la mesa y se enlaza desde Google e Instagram. Debe mostrar precios y los catorce alérgenos, estar en español y en inglés y poder actualizarse el mismo día. Evita los PDF y ten cuidado con las apps de QR que guardan tu carta en una plataforma ajena.</p>
 <p>Pregunta a cualquiera que busque restaurantes con el móvil y te dirá lo mismo: pulsar “Carta” y esperar a que se descargue un PDF es de lo más frustrante a la hora de elegir dónde comer. Una buena carta digital, hecha como una página de tu web, lo soluciona y aporta mucho más.</p>
@@ -128,7 +128,7 @@ export const digitalMenu: Article[] = [
 
 <h2>Alérgenos: a la vista, no escondidos</h2>
 <p>La normativa europea recoge catorce alérgenos que hay que declarar y, en España, esta información debe estar a disposición del cliente también en la comida que sirves, no solo en los productos envasados. Son estos catorce: cereales con gluten, crustáceos, huevos, pescado, cacahuetes, soja, leche, frutos de cáscara, apio, mostaza, sésamo, sulfitos, altramuces y moluscos.</p>
-<p>La carta digital es el sitio más sencillo para mostrarlos. Unos iconos pequeños y coherentes junto a cada plato, con una leyenda que los explique, permiten al cliente comprobarlo antes de preguntar y evitan que el equipo responda lo mismo en pleno servicio. Las normas sobre cómo presentar exactamente la información de alérgenos pueden variar, así que confirma los detalles con tu ayuntamiento o tu comunidad autónoma.</p>
+<p>La carta digital es el sitio más sencillo para mostrarlos. Unos iconos pequeños y coherentes junto a cada plato, con una leyenda que los explique, permiten al cliente comprobarlo antes de preguntar y evitan que el equipo responda lo mismo en pleno servicio. Las normas sobre cómo presentar exactamente la información de alérgenos pueden variar, así que confirma los detalles con tu ayuntamiento o tu comunidad autónoma. En nuestra guía sobre la <a href="/es/blog/carta-de-alergenos-restaurante">carta de alérgenos</a> explicamos qué tienes que mostrar.</p>
 
 <h2>Dos idiomas, una carta</h2>
 <p>Si entre tus clientes hay visitantes, tu carta digital debería tener versión en español y en inglés, bien escrita y no traducida automáticamente. Los nombres de los platos suelen funcionar mejor en español, con una breve explicación en inglés debajo: <em>“Pulpo a la brasa, chargrilled octopus with paprika and potato”</em>. Así se mantiene el carácter de tu cocina y el cliente pide con seguridad.</p>

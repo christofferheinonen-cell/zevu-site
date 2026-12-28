@@ -15,7 +15,7 @@ export const moreCustomers: Article[] = [
     focusKeyword: 'get more customers',
     excerpt: 'More customers rarely comes from one big idea. It comes from five levers, and most places are weak on at least two. Here’s how to find yours and what to do about it.',
     publishAt: '2026-12-21T12:15:00.000Z',
-    updatedAt: '2026-12-21T12:18:00.000Z',
+    updatedAt: '2026-12-28T12:24:00.000Z',
     body: `
 <p><strong>Short answer:</strong> to get more customers to a restaurant, bar or café, work on five levers in order: be found, be easy to choose, give people a reason to come, bring them back, and stop losing the bookings you already have. Most places are strong on one or two and quietly weak on the rest. Fixing the weakest lever usually brings the quickest gain.</p>
 
@@ -34,10 +34,10 @@ export const moreCustomers: Article[] = [
 <li>Booking in one tap, from your website, Google and Instagram</li>
 <li>Spanish and English, at minimum</li>
 </ul>
-<p>Our guide to <a href="/blog/restaurant-website">what a restaurant website needs</a> covers this in detail.</p>
+<p>Our guide to <a href="/blog/restaurant-website">what a restaurant website needs</a> covers this in detail, and another explains how to <a href="/blog/restaurant-instagram-bookings">turn Instagram followers into bookings</a>.</p>
 
 <h2>3. Give people a reason to come</h2>
-<p>Weekends often fill themselves. Quiet days and quiet months need a reason: a strong menú del día, one fixed weekly event, a seasonal menu. We collected ideas for a <a href="/blog/restaurant-empty-on-weekdays">restaurant that is empty on weekdays</a> and for the <a href="/blog/restaurant-low-season">low season</a>.</p>
+<p>Weekends often fill themselves. Quiet days and quiet months need a reason: a strong menú del día, one fixed weekly event, a seasonal menu. We collected ideas for a <a href="/blog/restaurant-empty-on-weekdays">restaurant that is empty on weekdays</a> and for the <a href="/blog/restaurant-low-season">low season</a>. If your area gets visitors, see how to <a href="/blog/attract-tourists-to-your-restaurant">attract tourists to your restaurant</a> as well.</p>
 
 <h2>4. Bring them back</h2>
 <p>A returning guest costs you nothing to find. Remember names, collect WhatsApp numbers with permission for a quick message on a quiet night, and make the next visit easy to book. Regulars also bring friends and write reviews.</p>
@@ -70,7 +70,7 @@ export const moreCustomers: Article[] = [
     focusKeyword: 'conseguir más clientes',
     excerpt: 'Conseguir más clientes casi nunca sale de una gran idea. Sale de cinco palancas, y la mayoría de locales flojea en al menos dos. Así encuentras las tuyas y qué hacer con ellas.',
     publishAt: '2026-12-21T12:21:00.000Z',
-    updatedAt: '2026-12-21T12:24:00.000Z',
+    updatedAt: '2026-12-28T12:24:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> para conseguir más clientes en un restaurante, bar o cafetería, trabaja cinco palancas en orden: que te encuentren, que sea fácil elegirte, darles un motivo para venir, que vuelvan, y no perder las reservas que ya tienes. Casi todos los locales son fuertes en una o dos y flojos, sin darse cuenta, en el resto. Arreglar la palanca más débil suele dar el resultado más rápido.</p>
 
@@ -89,10 +89,10 @@ export const moreCustomers: Article[] = [
 <li>Reservar con un toque desde tu web, Google e Instagram</li>
 <li>Español e inglés, como mínimo</li>
 </ul>
-<p>Nuestra guía sobre <a href="/es/blog/pagina-web-para-restaurante">qué necesita una página web para restaurante</a> lo explica en detalle.</p>
+<p>Nuestra guía sobre <a href="/es/blog/pagina-web-para-restaurante">qué necesita una página web para restaurante</a> lo explica en detalle, y en otra contamos cómo <a href="/es/blog/instagram-de-tu-restaurante-reservas">convertir seguidores de Instagram en reservas</a>.</p>
 
 <h2>3. Dales un motivo para venir</h2>
-<p>El fin de semana suele llenarse solo. Los días y meses flojos necesitan un motivo: un buen menú del día, un evento fijo cada semana, una carta de temporada. Reunimos ideas para un <a href="/es/blog/restaurante-vacio-entre-semana">restaurante vacío entre semana</a> y para el <a href="/es/blog/restaurante-en-temporada-baja">restaurante en temporada baja</a>.</p>
+<p>El fin de semana suele llenarse solo. Los días y meses flojos necesitan un motivo: un buen menú del día, un evento fijo cada semana, una carta de temporada. Reunimos ideas para un <a href="/es/blog/restaurante-vacio-entre-semana">restaurante vacío entre semana</a> y para el <a href="/es/blog/restaurante-en-temporada-baja">restaurante en temporada baja</a>. Si tu zona recibe visitantes, mira también cómo <a href="/es/blog/atraer-turistas-restaurante">atraer turistas a tu restaurante</a>.</p>
 
 <h2>4. Haz que vuelvan</h2>
 <p>Un cliente que repite no te cuesta nada encontrarlo. Recuerda nombres, guarda el WhatsApp de tus habituales con su permiso para avisar una noche floja, y pon fácil reservar la próxima visita. Los habituales además traen amigos y dejan reseñas.</p>

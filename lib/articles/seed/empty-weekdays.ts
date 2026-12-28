@@ -15,7 +15,7 @@ export const emptyWeekdays: Article[] = [
     focusKeyword: 'restaurant empty on weekdays',
     excerpt: 'Full on Saturday, quiet on Tuesday. Here are nine practical ways to give people a reason to come midweek, and how to make sure they know about it.',
     publishAt: '2026-12-21T11:27:00.000Z',
-    updatedAt: '2026-12-21T11:30:00.000Z',
+    updatedAt: '2026-12-28T12:24:00.000Z',
     body: `
 <p><strong>Short answer:</strong> a restaurant empty on weekdays usually has a reason problem, not a quality problem. Weekends sell themselves. Midweek, people need a specific reason to go out, and they need to know about it before they decide. Pick one or two of the ideas below, run them on the same day every week, and make them visible online.</p>
 
@@ -36,7 +36,7 @@ export const emptyWeekdays: Article[] = [
 <p>The most common reason weekday ideas fail is that only the people already inside hear about them. Every idea needs to be where people decide:</p>
 <ul>
 <li><strong>Google.</strong> Add your weekly event and the menú del día as posts on your Google listing, and keep your hours exact.</li>
-<li><strong>Your website.</strong> A “This week” section on the homepage with the event, the set menu and a booking button. It is the page Google and your Instagram link to.</li>
+<li><strong>Your website.</strong> A “This week” section on the homepage with the event, the set menu and a booking button. It is the page Google and your Instagram link to. If you run a bar, these <a href="/blog/bar-website">bar website ideas</a> are about quiet weeknights too.</li>
 <li><strong>Instagram and WhatsApp.</strong> Post on the day, not just once when you launch.</li>
 </ul>
 
@@ -71,7 +71,7 @@ export const emptyWeekdays: Article[] = [
     focusKeyword: 'restaurante vacío entre semana',
     excerpt: 'Lleno el sábado, tranquilo el martes. Aquí tienes nueve formas prácticas de dar a la gente un motivo para venir entre semana, y de que se entere.',
     publishAt: '2026-12-21T11:33:00.000Z',
-    updatedAt: '2026-12-21T11:36:00.000Z',
+    updatedAt: '2026-12-28T12:24:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> un restaurante vacío entre semana suele tener un problema de motivo, no de calidad. El fin de semana se llena solo. Entre semana la gente necesita una razón concreta para salir, y tiene que conocerla antes de decidir. Elige una o dos de estas ideas, repítelas el mismo día cada semana y hazlas visibles online.</p>
 
@@ -92,7 +92,7 @@ export const emptyWeekdays: Article[] = [
 <p>El motivo más común por el que fallan estas ideas es que solo se enteran quienes ya están dentro. Cada idea tiene que estar donde la gente decide:</p>
 <ul>
 <li><strong>Google.</strong> Publica tu evento semanal y el menú del día en tu ficha de Google, y mantén el horario exacto.</li>
-<li><strong>Tu web.</strong> Una sección “Esta semana” en la portada con el evento, el menú y un botón de reservar. Es la página a la que enlazan Google e Instagram.</li>
+<li><strong>Tu web.</strong> Una sección “Esta semana” en la portada con el evento, el menú y un botón de reservar. Es la página a la que enlazan Google e Instagram. Si tienes un bar, lee también nuestra guía sobre la <a href="/es/blog/web-para-bares">web para bares</a>.</li>
 <li><strong>Instagram y WhatsApp.</strong> Publica el mismo día, no solo una vez al lanzarlo.</li>
 </ul>
 

@@ -19,7 +19,7 @@ const SECTORS_ES: Sector[] = [
     metaTitle: 'Webs para restaurantes en España | Zevu',
     metaDescription:
       'Webs para restaurantes con reservas online, carta digital rápida, alérgenos y versión en español e inglés. Diseñadas y desarrolladas en España.',
-    eyebrow: 'Para restaurantes',
+    eyebrow: 'Webs para restaurantes en España',
     headline: ['Una web que reserva la mesa', 'antes de que vean la carta.'],
     intro:
       'Casi todo el mundo decide dónde comer con el móvil en la mano, en plena calle, en menos de un minuto. Tu web tiene ese minuto. Lo aprovechamos: las fotos adecuadas, una carta que se abre al instante y un botón de reservar siempre al alcance del pulgar.',
@@ -54,7 +54,7 @@ const SECTORS_ES: Sector[] = [
     metaTitle: 'Webs para bares y cocteleras en España | Zevu',
     metaDescription:
       'Webs para bares con agenda de eventos, carta de copas, happy hour y reservas de grupo. Diseño con carácter. Hechas en España.',
-    eyebrow: 'Para bares',
+    eyebrow: 'Webs para bares en España',
     headline: ['Haz de tu bar', 'el plan de esta noche.'],
     intro:
       'Nadie planea una noche en una web que parece cerrada desde 2016. La gente quiere ver el local, las copas y lo que hay hoy, y luego mandarlo al grupo. Diseñamos webs de bares que dan ganas de compartir.',
@@ -89,7 +89,7 @@ const SECTORS_ES: Sector[] = [
     metaTitle: 'Webs para cafeterías en España | Zevu',
     metaDescription:
       'Webs para cafeterías con horarios fiables, carta, pedidos para recoger y tienda de café. Diseño cálido para café de especialidad. Hechas en España.',
-    eyebrow: 'Para cafeterías',
+    eyebrow: 'Webs para cafeterías en España',
     headline: ['El ritual de la mañana', 'empieza en el móvil.'],
     intro:
       'Una cafetería es una costumbre. La gente te descubre una vez y vuelve cada día si se lo pones fácil. Tu web debería hacer ese mismo trabajo silencioso: horarios correctos, una carta que merece el paseo y un motivo para elegirte a ti y no a la cadena de la esquina.',
@@ -124,7 +124,7 @@ const SECTORS_ES: Sector[] = [
     metaTitle: 'Webs para negocios locales en España | Zevu',
     metaDescription:
       'Webs para peluquerías, tiendas, estudios, alojamientos y otros negocios locales en España. Reservas, versión en dos idiomas y Google Maps.',
-    eyebrow: 'Para cualquier otra puerta',
+    eyebrow: 'Webs para negocios locales en España',
     headline: ['¿No tienes un restaurante?', 'También es lo nuestro.'],
     intro:
       'La hostelería es lo nuestro, pero lo que hace buena la web de un restaurante sirve para cualquier negocio con puerta a la calle: información clara, una presentación bonita y una forma fácil de reservar o contactar. Peluquerías, estudios de yoga, tiendas, alojamientos, clínicas, empresas de excursiones.',
@@ -309,6 +309,7 @@ export const es: SiteContent = {
     conceptCaption: (name, kind) => `Concepto · ${name}, ${kind.toLowerCase()}`,
     allConcepts: 'Todos los conceptos',
     faqTitle: ['Buenas', 'preguntas.'],
+    guidesTitle: ['Para leer', 'con calma.'],
     othersEyebrow: '¿No es lo tuyo?',
   },
   footer: {

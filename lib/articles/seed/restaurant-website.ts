@@ -15,7 +15,7 @@ export const restaurantWebsite: Article[] = [
     focusKeyword: 'restaurant website',
     excerpt: 'Most guests decide where to eat on their phone, in under a minute. Here’s what your restaurant website needs to win that minute, and what you can safely leave out.',
     publishAt: '2026-11-02T09:10:00.000Z',
-    updatedAt: '2026-12-27T18:00:00.000Z',
+    updatedAt: '2026-12-28T12:24:00.000Z',
     body: `
 <p>A restaurant website has one job: turn someone who is hungry and curious into someone who has booked a table, or is walking through your door. Everything on the page should help with that, and anything that doesn’t is clutter.</p>
 <p>That sounds obvious, yet most restaurant sites in Spain still make guests work far too hard. The menu is a PDF that takes ages to load, the booking button is hidden, and the opening hours say one thing while Google says another. This guide covers what actually matters, in the order guests look for it.</p>
@@ -59,7 +59,7 @@ export const restaurantWebsite: Article[] = [
 <li>Recent, good-quality photos</li>
 <li>Menu, hours and photos kept current</li>
 </ul>
-<p>If your current site misses more than a couple of these, it is probably costing you bookings. We build <a href="/restaurants">websites for restaurants</a> that tick every box, and you can <a href="/demo">get a free demo of yours within 24 hours</a>. Don’t like it? Don’t pay.</p>
+<p>If your current site misses more than a couple of these, it is probably costing you bookings. Before you ask for quotes, read up on <a href="/blog/restaurant-website-cost">what a restaurant website costs</a> and the questions to ask before <a href="/blog/hiring-restaurant-web-designer">hiring a restaurant web designer</a>. We build <a href="/restaurants">websites for restaurants</a> that tick every box, and you can <a href="/demo">get a free demo of yours within 24 hours</a>. Don’t like it? Don’t pay.</p>
 `,
     faqs: [
       { q: 'Does a restaurant still need its own website if it has Instagram?', a: 'Yes. Instagram is great for atmosphere, but it is a poor place to check opening hours, read a menu or book a table, and you don’t control it. A website is the one place you own, and it is what Google links to from your listing.' },
@@ -79,7 +79,7 @@ export const restaurantWebsite: Article[] = [
     focusKeyword: 'página web para restaurante',
     excerpt: 'Casi todo el mundo decide dónde comer con el móvil, en menos de un minuto. Esto es lo que necesita la página web de tu restaurante para ganar ese minuto, y lo que puedes dejar fuera.',
     publishAt: '2026-11-02T09:15:00.000Z',
-    updatedAt: '2026-12-27T18:00:00.000Z',
+    updatedAt: '2026-12-28T12:24:00.000Z',
     body: `
 <p>Una página web para restaurante tiene un único trabajo: convertir a alguien con hambre y curiosidad en alguien que ha reservado mesa o que ya está entrando por la puerta. Todo lo que aparece en la página debería ayudar a eso, y lo que no ayuda, estorba.</p>
 <p>Parece evidente, pero muchas webs de restaurantes en España siguen poniéndoselo difícil al cliente. La carta es un PDF que tarda una eternidad, el botón de reservar está escondido y el horario dice una cosa mientras Google dice otra. Esta guía repasa lo que de verdad importa, en el orden en que lo busca el cliente.</p>
@@ -123,7 +123,7 @@ export const restaurantWebsite: Article[] = [
 <li>Fotos recientes y de calidad</li>
 <li>Carta, horario y fotos siempre al día</li>
 </ul>
-<p>Si tu web actual falla en más de un par de puntos, probablemente te está costando reservas. Hacemos <a href="/es/restaurantes">webs para restaurantes</a> que cumplen con todo, y puedes <a href="/es/demo">pedir una demo gratis de la tuya en 24 horas</a>. ¿No te gusta? No pagas.</p>
+<p>Si tu web actual falla en más de un par de puntos, probablemente te está costando reservas. Antes de pedir presupuestos, mira <a href="/es/blog/cuanto-cuesta-pagina-web-restaurante">cuánto cuesta una página web para un restaurante</a> y qué conviene preguntar antes de contratar el <a href="/es/blog/diseno-web-para-restaurantes">diseño web para restaurantes</a>. Hacemos <a href="/es/restaurantes">webs para restaurantes</a> que cumplen con todo, y puedes <a href="/es/demo">pedir una demo gratis de la tuya en 24 horas</a>. ¿No te gusta? No pagas.</p>
 `,
     faqs: [
       { q: '¿Un restaurante necesita web propia si ya tiene Instagram?', a: 'Sí. Instagram está muy bien para transmitir ambiente, pero es un mal sitio para consultar el horario, leer la carta o reservar, y no lo controlas tú. La web es el único espacio que es tuyo, y es lo que enlaza Google desde tu ficha.' },
