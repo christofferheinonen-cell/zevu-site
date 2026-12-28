@@ -10,6 +10,7 @@ import { Arrow, SectorIllustration } from '@/components/site/Icons'
 import { getContent, pathFor, type Locale, type Sector } from '@/lib/content'
 import { sectorGuides } from '@/lib/articles/guides'
 import { demoPath } from '@/lib/content/demo'
+import { MALAGA } from '@/lib/content/malaga'
 import { absoluteUrl } from '@/lib/seo'
 
 export default async function SectorView({ locale, sector: s }: { locale: Locale; sector: Sector }) {
@@ -114,6 +115,11 @@ export default async function SectorView({ locale, sector: s }: { locale: Locale
               </div>
             ))}
           </div>
+          {s.key === 'restaurants' ? (
+            <p className="zv-lede" style={{ marginTop: 40 }} data-rv="">
+              {MALAGA[locale].link.before} <Link href={MALAGA[locale].path} style={{ textDecoration: 'underline', textUnderlineOffset: 4 }}>{MALAGA[locale].link.text}</Link>.
+            </p>
+          ) : null}
         </div>
       </section>
 

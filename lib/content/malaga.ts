@@ -10,6 +10,8 @@ export interface MalagaContent {
   metaTitle: string
   metaDescription: string
   crumb: string
+  /** Link to this page from the restaurants page. */
+  link: { before: string; text: string }
   headline: [string, string]
   intro: string
   heroConcept: ConceptKey
@@ -33,6 +35,7 @@ function en(): MalagaContent {
     metaTitle: 'Restaurant Website Design in Málaga | Zevu',
     metaDescription: `Website design for restaurants, bars and cafés in Málaga. Menu in Spanish and English, a booking or WhatsApp button, from ${tapa} + IVA. Free demo in 24 hours.`,
     crumb: 'Málaga',
+    link: { before: 'Is your place in Málaga? Read about', text: 'restaurant website design in Málaga' },
     headline: ['Restaurant website', 'design in Málaga.'],
     intro: `Zevu designs and builds websites for restaurants, bars and cafés in Málaga, in Spanish and English. Prices start at ${tapa} + IVA for a one-page site with your menu, hours, location and a booking or WhatsApp button. Tell us about your place and you get a free demo within 24 hours, before you pay anything.`,
     heroConcept: 'olaola',
@@ -83,6 +86,7 @@ function es(): MalagaContent {
     metaTitle: 'Diseño web para restaurantes en Málaga | Zevu',
     metaDescription: `Diseño web para restaurantes, bares y cafeterías en Málaga. Carta en español e inglés, botón de reserva o WhatsApp, desde ${tapa} + IVA. Demo gratis en 24 horas.`,
     crumb: 'Málaga',
+    link: { before: '¿Tu local está en Málaga? Lee sobre', text: 'diseño web para restaurantes en Málaga' },
     headline: ['Diseño web para', 'restaurantes en Málaga.'],
     intro: `En Zevu diseñamos y desarrollamos webs para restaurantes, bares y cafeterías en Málaga, en español y en inglés. Los precios empiezan en ${tapa} + IVA por una web de una página con tu carta, horario, ubicación y un botón de reserva o WhatsApp. Cuéntanos cómo es tu local y en 24 horas tienes una demo gratis, antes de pagar nada.`,
     heroConcept: 'olaola',

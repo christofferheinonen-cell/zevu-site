@@ -15,7 +15,7 @@ export const websiteCost: Article[] = [
     focusKeyword: 'restaurant website cost',
     excerpt: 'Quotes for the same restaurant website can range from a few hundred euros to several thousand. Here’s what drives the price, what the running costs are, and how to tell a fair quote from a bad one.',
     publishAt: '2026-12-21T09:10:00.000Z',
-    updatedAt: '2026-12-28T12:24:00.000Z',
+    updatedAt: '2026-12-28T12:34:00.000Z',
     body: `
 <p><strong>Short answer:</strong> in Spain, the typical restaurant website cost is between about 900 € and 3,000 € + IVA to build, plus somewhere between 100 € and 500 € a year to keep online and up to date. A DIY website builder costs less in cash but more in your own time. Large agencies often quote well above that range.</p>
 <p>The spread is wide because “a website” can mean very different things. This guide explains what moves the price, so you can compare quotes properly.</p>
@@ -52,6 +52,7 @@ export const websiteCost: Article[] = [
 <li><strong>Degustación, from 2,900 € + IVA:</strong> fully custom design, ordering or gift cards, and extra languages.</li>
 <li><strong>Care plan, 39 € + IVA a month:</strong> hosting, security, backups and small changes, with no minimum term.</li>
 </ul>
+<p>If your restaurant is in Málaga, see our page on <a href="/restaurant-website-design-malaga">restaurant website design in Málaga</a>.</p>
 
 <h2>How to spot a bad quote</h2>
 <ul>
@@ -81,7 +82,7 @@ export const websiteCost: Article[] = [
     focusKeyword: 'cuánto cuesta una página web para un restaurante',
     excerpt: 'Los presupuestos para la misma web de restaurante van de unos cientos de euros a varios miles. Te explicamos qué hace subir el precio, cuánto cuesta mantenerla y cómo distinguir un presupuesto justo de uno malo.',
     publishAt: '2026-12-21T09:15:00.000Z',
-    updatedAt: '2026-12-28T12:24:00.000Z',
+    updatedAt: '2026-12-28T12:34:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> ¿cuánto cuesta una página web para un restaurante en España? Una web profesional para un restaurante, bar o cafetería suele costar entre unos 900 € y 3.000 € + IVA, más entre 100 € y 500 € al año para mantenerla online y al día. Un creador de webs para hacerla tú mismo cuesta menos dinero pero mucho más tiempo. Las agencias grandes suelen pedir bastante más.</p>
 <p>La diferencia es tan grande porque “una web” puede significar cosas muy distintas. Esta guía explica qué hace subir el precio, para que puedas comparar presupuestos con criterio.</p>
@@ -118,6 +119,7 @@ export const websiteCost: Article[] = [
 <li><strong>Degustación, desde 2.900 € + IVA:</strong> diseño totalmente a medida, pedidos o tarjetas regalo e idiomas adicionales.</li>
 <li><strong>Mantenimiento, 39 € + IVA al mes:</strong> alojamiento, seguridad, copias de seguridad y pequeños cambios, sin permanencia.</li>
 </ul>
+<p>Si tu restaurante está en Málaga, mira nuestra página de <a href="/es/diseno-web-restaurantes-malaga">diseño web para restaurantes en Málaga</a>.</p>
 
 <h2>Cómo detectar un mal presupuesto</h2>
 <ul>

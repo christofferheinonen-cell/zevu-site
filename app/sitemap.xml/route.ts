@@ -1,5 +1,6 @@
 import { absoluteUrl } from '@/lib/seo'
 import { CONTENT, pathFor, type Locale } from '@/lib/content'
+import { MALAGA_PATHS } from '@/lib/content/malaga'
 import { PAGE_UPDATED } from '@/lib/content/updated'
 import { getAllArticles } from '@/lib/articles/store'
 import { articleState } from '@/lib/articles/types'
@@ -42,6 +43,7 @@ export async function GET() {
     }))
   )
   for (const locale of ['en', 'es'] as const) {
+    entries.push({ loc: absoluteUrl(MALAGA_PATHS[locale]), lastmod: new Date(`${PAGE_UPDATED.malaga}T12:00:00Z`), changefreq: 'monthly', priority: 0.8 })
     for (const p of LEGAL_PAGES) {
       entries.push({ loc: absoluteUrl(legalPath(locale, p)), lastmod: new Date(`${LEGAL_UPDATED}T12:00:00Z`), changefreq: 'yearly', priority: 0.3 })
     }
