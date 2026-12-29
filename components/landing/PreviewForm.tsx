@@ -117,7 +117,7 @@ export default function PreviewForm({ f, locale, types }: { f: PreviewContent['f
       </fieldset>
       <label className="zv-hp" aria-hidden="true">{f.honeypot}<input name="website_hp" tabIndex={-1} autoComplete="off" /></label>
       <div onChange={() => clear('privacy')}>
-        <FormPrivacy locale={locale} id="preview-privacy" notice={f.notice} />
+        <FormPrivacy locale={locale} id="preview-privacy" notice={f.notice} checkbox={f.checkbox} />
         {err('privacy')}
       </div>
       <div className="zv-form-foot">

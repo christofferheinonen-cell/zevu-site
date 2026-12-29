@@ -31,6 +31,8 @@ export interface PreviewContent {
     honeypot: string
     /** Short first layer; the rest is in the privacy policy. Must name the controller, the purpose and the rights (art. 11.2 LOPDGDD). */
     notice: { lead: string; body: string; link: string }
+    /** Only says it was read: the legal basis is the visitor's request, not consent. */
+    checkbox: string
     foot: string
     send: string; sending: string
     errCompany: string
@@ -52,7 +54,7 @@ const en: PreviewContent = {
   title: ['Your new website,', 'ready to see tomorrow.'],
   lede: 'Send us your place and we build a working preview of your new website, with your name, your menu and your photos. You get a private link within 24 hours. Don’t like it? Don’t pay.',
   points: ['No payment up front', 'No card, no contract', 'Built for your place, not a template'],
-  place: 'Based in Mijas. Working with places from Málaga to Marbella.',
+  place: 'From Málaga to Marbella, or wherever your door is.',
   examples: { title: 'More examples', label: 'Example designs for imaginary venues', hero: 'oleaje', more: ['nocturno', 'almendro'] },
   stepsTitle: 'How it works',
   steps: [
@@ -80,9 +82,10 @@ const en: PreviewContent = {
     honeypot: 'Leave empty',
     notice: {
       lead: 'Chris Group TMI (Zevu)',
-      body: 'is responsible for your data and uses it for your preview. You can access, correct or delete it, and more:',
+      body: 'is responsible for your data and uses it for your preview. You can access, correct or delete it, and use your other rights:',
       link: 'privacy policy',
     },
+    checkbox: 'I have read the ',
     foot: 'Preview link within 24 hours, weekends included. No spam, ever.',
     send: 'Get my free preview', sending: 'Sending…',
     errCompany: 'Please add your business name.',
@@ -104,7 +107,7 @@ const es: PreviewContent = {
   title: ['Tu nueva web,', 'lista para ver mañana.'],
   lede: 'Dinos cuál es tu local y te hacemos una vista previa real de tu nueva web, con tu nombre, tu carta y tus fotos. Recibes un enlace privado en 24 horas. ¿No te gusta? No pagas.',
   points: ['Sin pagar nada por adelantado', 'Sin tarjeta ni contrato', 'Hecha para tu local, no una plantilla'],
-  place: 'Estamos en Mijas. Trabajamos con locales de Málaga a Marbella.',
+  place: 'De Málaga a Marbella, o donde esté tu puerta.',
   examples: { title: 'Más ejemplos', label: 'Diseños de ejemplo para locales imaginarios', hero: 'oleaje', more: ['nocturno', 'almendro'] },
   stepsTitle: 'Cómo funciona',
   steps: [
@@ -132,9 +135,10 @@ const es: PreviewContent = {
     honeypot: 'Dejar vacío',
     notice: {
       lead: 'Responsable:',
-      body: 'Chris Group TMI (Zevu). Finalidad: tu vista previa. Puedes acceder a tus datos, rectificarlos, suprimirlos y más:',
+      body: 'Chris Group TMI (Zevu). Finalidad: tu vista previa. Derechos: acceso, rectificación, supresión y otros:',
       link: 'política de privacidad',
     },
+    checkbox: 'He leído la ',
     foot: 'Enlace a tu vista previa en 24 horas, también en fin de semana. Nada de spam.',
     send: 'Quiero mi vista previa gratis', sending: 'Enviando…',
     errCompany: 'Escribe el nombre del local.',
