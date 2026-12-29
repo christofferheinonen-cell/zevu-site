@@ -24,9 +24,15 @@ export interface WorkPhoto {
 export interface Dish { name: string; second: string; price: number }
 export interface Wine { name: string; region: string; scores: [number, number, number] }
 
+/**
+ * One row of the stacked name, spaced by eye and in em, so it holds at every size: `kern` is the space after each
+ * letter but the last, `x` moves the row so the stems line up on the left, and `y` is extra space above it.
+ */
+export interface LockupRow { letters: string; kern: number[]; x: number; y: number }
+
 export type WorkBlock =
   /** The idea, next to the name broken into syllables (decoration). */
-  | { type: 'lockup'; title: string; body: string; syllables: string[] }
+  | { type: 'lockup'; title: string; body: string; rows: LockupRow[] }
   /** The idea, next to the bottle label. */
   | { type: 'label'; title: string; body: string; line: [string, string, string]; details: [string, string][] }
   /** The menu as a printed card. `second` is the language of the smaller line. */
@@ -115,6 +121,12 @@ const ondinaHero = { file: 'ondina', widths: [800, 1000, 1333], width: 1333, hei
 const ondinaTerrace = { file: 'ondina-terrace', widths: [800, 1600], width: 1600, height: 2000, pos: '50% 58%', saturate: 0.88 }
 const raizHero = { file: 'raiz', widths: [800, 1000, 1333], width: 1333, height: 2000, pos: '50% 52%' }
 
+const ondinaRows: LockupRow[] = [
+  { letters: 'On', kern: [-0.03], x: 0, y: 0 },
+  { letters: 'di', kern: [-0.055], x: -0.005, y: 0.13 },
+  { letters: 'na', kern: [-0.03], x: -0.045, y: -0.16 },
+]
+
 const dishes = {
   sardines: ['Sardines', 'Espeto de sardinas', 9],
   octopus: ['Octopus, paprika, potato', 'Pulpo a la brasa', 18],
@@ -167,7 +179,7 @@ export const CASES: CaseStudy[] = [
             type: 'lockup',
             title: 'One name, one colour, one short menu',
             body: 'The name is drawn large enough to read from the sand. The green comes from deep water, not from a palette of summer colours. Everything else stays quiet, so the photos of the place do the work.',
-            syllables: ['On', 'di', 'na'],
+            rows: ondinaRows,
           },
           {
             type: 'menu',
@@ -198,7 +210,7 @@ export const CASES: CaseStudy[] = [
             type: 'lockup',
             title: 'Un nombre, un color y una carta corta',
             body: 'El nombre es tan grande que se lee desde la arena. El verde sale del agua profunda, no de una paleta de colores de verano. Todo lo demás se queda en segundo plano para que hablen las fotos del sitio.',
-            syllables: ['On', 'di', 'na'],
+            rows: ondinaRows,
           },
           {
             type: 'menu',

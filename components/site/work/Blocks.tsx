@@ -17,7 +17,11 @@ function Lockup({ b }: { b: Of<'lockup'> }) {
     <section className="zw-two zw-deep">
       <Copy b={b} end />
       <div className="zw-lockup zw-bodoni" aria-hidden="true">
-        {b.syllables.map(s => <span key={s}>{s}</span>)}
+        {b.rows.map(r => (
+          <div key={r.letters} style={{ marginTop: `${r.y}em`, transform: `translateX(${r.x}em)` }}>
+            {[...r.letters].map((l, i) => <span key={i} style={r.kern[i] ? { marginRight: `${r.kern[i]}em` } : undefined}>{l}</span>)}
+          </div>
+        ))}
       </div>
     </section>
   )
