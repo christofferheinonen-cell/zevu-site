@@ -50,7 +50,10 @@ export default function PreviewForm({ f, locale, types }: { f: PreviewContent['f
     setErrors(found)
     const first = (['company', 'contact', 'privacy'] as const).find(k => found[k])
     if (first) {
-      form.querySelector<HTMLInputElement>(`[name="${first}"]`)?.focus()
+      const input = form.querySelector<HTMLInputElement>(`[name="${first}"]`)
+      input?.focus({ preventScroll: true })
+      // Centred, so the fixed header can't cover the label or the banner the message.
+      input?.closest('label')?.scrollIntoView({ block: 'center' })
       return
     }
 

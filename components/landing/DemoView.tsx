@@ -11,7 +11,6 @@ import SiteNav from '@/components/site/SiteNav'
 import PhoneExample from './PhoneExample'
 import PreviewForm from './PreviewForm'
 import '@/app/site.css'
-import './preview.css'
 
 /**
  * Standalone landing page for the free 24-hour preview offer, where the ads lead. On desktop the
