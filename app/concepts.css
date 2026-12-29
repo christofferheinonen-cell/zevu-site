@@ -36,7 +36,7 @@ html:has(.cs) { scroll-padding-top: 72px; }
 .cs-lang [aria-current] { border-bottom: 1px solid; }
 .cs-cta { padding: 11px 18px; background: var(--cta); color: var(--cta-fg) !important; white-space: nowrap; }
 
-.cs-bar { position: fixed; z-index: 50; left: 0; right: 0; bottom: 0; display: flex; justify-content: space-between; gap: 6px 24px; padding: 11px 24px; background: #1a1612; color: #f1ebe0; font-size: 15px; line-height: 24px; }
+.cs-bar { position: fixed; z-index: 50; left: 0; right: 0; bottom: 0; display: flex; justify-content: space-between; gap: 6px 24px; padding: 11px 24px; background: #0e0e0d; color: #fff; font-size: 15px; line-height: 24px; }
 .cs-bar p:last-child { display: flex; gap: 22px; white-space: nowrap; }
 .cs-bar a { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
 .cs-bar a:hover { text-decoration-thickness: 2px; }

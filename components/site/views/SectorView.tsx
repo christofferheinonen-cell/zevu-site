@@ -6,7 +6,7 @@ import ArticleCards from '@/components/site/ArticleCards'
 import DemoSection from '@/components/site/DemoSection'
 import JsonLd from '@/components/JsonLd'
 import { ConceptFrame } from '@/components/site/Concepts'
-import { Arrow, SectorIllustration } from '@/components/site/Icons'
+import { Arrow } from '@/components/site/Icons'
 import { getContent, pathFor, type Locale, type Sector } from '@/lib/content'
 import { sectorGuides } from '@/lib/articles/guides'
 import { demoPath } from '@/lib/content/demo'
@@ -61,7 +61,7 @@ export default async function SectorView({ locale, sector: s }: { locale: Locale
           <div className="zv-shero-top" data-rv="">
             <nav className="zv-crumbs" aria-label="Breadcrumb"><Link href={home}>Zevu</Link> &nbsp;/&nbsp; {s.label}</nav>
           </div>
-          <Lines as="h1" id="s-h" className="zv-display" label={s.eyebrow} lines={[s.headline[0], <em key="e">{s.headline[1]}</em>]} />
+          <Lines as="h1" id="s-h" className="zv-display" label={s.eyebrow} lines={[s.headline[0], s.headline[1]]} />
           <div className="zv-shero-grid">
             <div data-rv="" style={{ ['--d' as string]: 250 }}>
               <p className="zv-lede">{s.intro}</p>
@@ -86,14 +86,13 @@ export default async function SectorView({ locale, sector: s }: { locale: Locale
           <div className="zv-section-head">
             <div>
               <span className="zv-eyebrow">{t.signsEyebrow}</span>
-              <Lines id="signs-h" className="zv-h2" lines={[t.signsTitle[0], <em key="e">{t.signsTitle[1]}</em>]} />
+              <Lines id="signs-h" className="zv-h2" lines={[t.signsTitle[0], t.signsTitle[1]]} />
             </div>
           </div>
           <div className="zv-signs">
             {s.signs.map((x, i) => (
               <div key={x} className="zv-sign" data-rv="" style={{ ['--d' as string]: i * 80 }}>
-                <b>0{i + 1}</b>
-                <span>{x}</span>
+                {x}
               </div>
             ))}
           </div>
@@ -105,14 +104,13 @@ export default async function SectorView({ locale, sector: s }: { locale: Locale
           <div className="zv-section-head">
             <div>
               <span className="zv-eyebrow">{t.featuresEyebrow}</span>
-              <Lines id="feat-h" className="zv-h2" lines={[t.featuresTitle[0], <em key="e">{t.featuresTitle[1]}</em>]} />
+              <Lines id="feat-h" className="zv-h2" lines={[t.featuresTitle[0], t.featuresTitle[1]]} />
             </div>
             <p className="zv-lede" data-rv="">{t.featuresLede(s.label)}</p>
           </div>
           <div className="zv-feats" data-rv="">
-            {s.features.map((f, i) => (
+            {s.features.map(f => (
               <div key={f.title} className="zv-feat">
-                <span className="zv-feat-n">0{i + 1}</span>
                 <h3 className="zv-h3">{f.title}</h3>
                 <p>{f.body}</p>
               </div>
@@ -137,7 +135,7 @@ export default async function SectorView({ locale, sector: s }: { locale: Locale
         <section className="zv-section" style={{ paddingTop: 0 }} aria-labelledby="guides-h">
           <div className="zv-wrap">
             <div className="zv-bhero-foot" style={{ marginTop: 0 }}>
-              <h2 id="guides-h" className="zv-h2">{t.guidesTitle[0]} <em>{t.guidesTitle[1]}</em></h2>
+              <h2 id="guides-h" className="zv-h2">{t.guidesTitle[0]} {t.guidesTitle[1]}</h2>
               <Link href={pathFor(locale, 'blog')} className="zv-link">{c.blog.back} →</Link>
             </div>
             <ArticleCards locale={locale} articles={guides} />
@@ -151,11 +149,8 @@ export default async function SectorView({ locale, sector: s }: { locale: Locale
           <div className="zv-others" style={{ marginTop: 28 }}>
             {others.map((o, i) => (
               <Link key={o.key} href={pathFor(locale, o.key)} className="zv-other" data-rv="" style={{ ['--d' as string]: i * 90 }}>
-                <SectorIllustration slug={o.key} className="ill" />
-                <div>
-                  <span className="zv-h3">{o.label}</span>
-                  <Arrow size={20} />
-                </div>
+                <span className="zv-h3">{o.label}</span>
+                <Arrow size={20} />
               </Link>
             ))}
           </div>

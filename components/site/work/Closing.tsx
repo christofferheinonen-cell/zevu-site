@@ -7,7 +7,7 @@ export default function Closing({ locale, next }: { locale: Locale; next?: CaseS
   const t = WORK_UI[locale]
   return (
     <section className="zw-pad zw-end" aria-labelledby="end-h">
-      <h2 id="end-h" className="zw-fraunces">{t.end.title}</h2>
+      <h2 id="end-h" className="zw-title">{t.end.title}</h2>
       <p className="zw-text">{t.end.body}</p>
       <Link href={demoPath(locale)} className="zw-btn">{t.end.cta}</Link>
       {next ? (

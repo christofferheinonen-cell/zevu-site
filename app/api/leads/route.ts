@@ -18,9 +18,9 @@ function notifyEmail(lead: Omit<Lead, 'id' | 'createdAt'>, demo: boolean) {
   ]
   const table = rows
     .filter(([, v]) => v)
-    .map(([k, v]) => `<tr><td style="padding:6px 12px 6px 0;color:#6b6156;font-size:13px;white-space:nowrap;vertical-align:top">${k}</td><td style="padding:6px 0;font-size:15px">${escapeHtml(v)}</td></tr>`)
+    .map(([k, v]) => `<tr><td style="padding:6px 12px 6px 0;color:#4a4a47;font-size:13px;white-space:nowrap;vertical-align:top">${k}</td><td style="padding:6px 0;font-size:15px">${escapeHtml(v)}</td></tr>`)
     .join('')
-  const message = lead.message ? `<p style="margin:18px 0 0;padding:14px 16px;background:#f2ece1;border-radius:6px;white-space:pre-wrap;line-height:1.55">${escapeHtml(lead.message)}</p>` : ''
+  const message = lead.message ? `<p style="margin:18px 0 0;padding:14px 16px;background:#ecece9;border-radius:6px;white-space:pre-wrap;line-height:1.55">${escapeHtml(lead.message)}</p>` : ''
   // Preview requests can come with a phone number only.
   const wa = lead.email ? null : whatsAppNumber(lead.phone)
   const reply = lead.email
@@ -29,7 +29,7 @@ function notifyEmail(lead: Omit<Lead, 'id' | 'createdAt'>, demo: boolean) {
   const replyHtml = wa ? `${escapeHtml(reply)}<br><a href="https://wa.me/${wa}">Open WhatsApp chat</a>` : escapeHtml(reply)
   return {
     subject: `${demo ? 'Demo request (24h)' : 'New enquiry'}: ${lead.company || lead.name}${lead.industry ? ` (${lead.industry})` : ''}`,
-    html: emailLayout(demo ? 'Demo request: due within 24 hours' : 'New enquiry', `<table style="border-collapse:collapse">${table}</table>${message}<p style="margin:22px 0 0;font-size:13px;color:#6b6156">${replyHtml}</p>`),
+    html: emailLayout(demo ? 'Demo request: due within 24 hours' : 'New enquiry', `<table style="border-collapse:collapse">${table}</table>${message}<p style="margin:22px 0 0;font-size:13px;color:#4a4a47">${replyHtml}</p>`),
     text: [...rows.filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`), '', lead.message, ...(lead.email ? [] : ['', reply])].join('\n'),
   }
 }

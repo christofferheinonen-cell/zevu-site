@@ -1,5 +1,4 @@
 import Rotator from '@/components/site/Rotator'
-import Receipt from '@/components/site/Receipt'
 import Marquee from '@/components/site/Marquee'
 import Lines from '@/components/site/Lines'
 import Button from '@/components/site/Button'
@@ -9,9 +8,11 @@ import SetMenus from '@/components/site/SetMenus'
 import Process from '@/components/site/Process'
 import Faq from '@/components/site/Faq'
 import DemoSection from '@/components/site/DemoSection'
+import Photo from '@/components/site/work/Photo'
 import JsonLd from '@/components/JsonLd'
 import { getContent, pathFor, type Locale } from '@/lib/content'
 import { demoPath } from '@/lib/content/demo'
+import { HOME_PHOTOS } from '@/lib/content/home-photos'
 
 export default function HomeView({ locale }: { locale: Locale }) {
   const c = getContent(locale)
@@ -50,7 +51,9 @@ export default function HomeView({ locale }: { locale: Locale }) {
                 </div>
               </div>
             </div>
-            <Receipt t={c.receipt} />
+            <div className="zv-hero-photo">
+              <Photo p={HOME_PHOTOS[locale].hero} className="zv-photo" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1440px) 43vw, 611px" eager />
+            </div>
           </div>
         </div>
         <Marquee items={c.marquee} />
@@ -62,7 +65,7 @@ export default function HomeView({ locale }: { locale: Locale }) {
           <div>
             <p className="zv-problem-text" data-rv="">
               {c.problem.statement[0]} <span className="zv-dim">{c.problem.statement[1]}</span>{' '}
-              <em>{c.problem.fix}</em>
+              {c.problem.fix}
             </p>
             <p className="zv-problem-body" data-rv="" style={{ ['--d' as string]: 150 }}>{c.problem.body}</p>
           </div>
@@ -74,7 +77,7 @@ export default function HomeView({ locale }: { locale: Locale }) {
           <div className="zv-section-head">
             <div>
               <span className="zv-eyebrow">{s.eyebrow}</span>
-              <Lines id="sectors-h" className="zv-h2" lines={[s.title[0], <em key="e">{s.title[1]}</em>, s.title[2]]} />
+              <Lines id="sectors-h" className="zv-h2" lines={[s.title[0], s.title[1], s.title[2]]} />
             </div>
             <p className="zv-lede" data-rv="">{s.lede}</p>
           </div>
@@ -82,12 +85,12 @@ export default function HomeView({ locale }: { locale: Locale }) {
         </div>
       </section>
 
-      <section className="zv-section zv-work" id="work" aria-labelledby="work-h">
+      <section className="zv-section" id="work" aria-labelledby="work-h">
         <div className="zv-wrap">
           <div className="zv-section-head">
             <div>
               <span className="zv-eyebrow">{w.eyebrow}</span>
-              <Lines id="work-h" className="zv-h2" lines={[w.title[0], <em key="e">{w.title[1]}</em>]} />
+              <Lines id="work-h" className="zv-h2" lines={[w.title[0], w.title[1]]} />
             </div>
             <p className="zv-lede" data-rv="">{w.lede}</p>
           </div>

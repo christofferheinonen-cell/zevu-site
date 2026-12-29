@@ -3,7 +3,6 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useEffect, useRef, useState } from 'react'
 import Clock from './Clock'
-import { Arrow } from './Icons'
 import { WhatsAppButton } from './WhatsApp'
 import { CONTACT_EMAIL } from '@/lib/seo'
 import type { Locale } from '@/lib/content'
@@ -122,11 +121,9 @@ export default function Nav({ locale, homeHref, contactHref, links, sheetExtra, 
             ))}
           </nav>
           <div className="zv-nav-right">
-            <span className="zv-clock-wrap"><Clock label={t.clock} /></span>
             {lang}
             <Link href={contactHref} className="zv-btn zv-btn--sm">
               {t.start}
-              <span className="zv-btn-ico"><Arrow size={14} /></span>
             </Link>
             <button className="zv-burger" aria-expanded={open} aria-controls="zv-sheet" onClick={() => setOpen(o => !o)}>
               {open ? t.close : t.menu} <span aria-hidden="true" />
@@ -139,7 +136,6 @@ export default function Nav({ locale, homeHref, contactHref, links, sheetExtra, 
         <nav className="zv-sheet-links" aria-label="Mobile">
           {[...links, ...sheetExtra].map((l, i) => (
             <Link key={l.href} href={l.href} style={{ ['--i' as string]: i }} onClick={() => setOpen(false)}>
-              <small>0{i + 1}</small>
               {l.label}
             </Link>
           ))}

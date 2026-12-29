@@ -11,22 +11,18 @@ export default function SetMenus({ c }: { c: SiteContent }) {
         <div className="zv-section-head">
           <div>
             <span className="zv-eyebrow">{MENU.eyebrow}</span>
-            <Lines id="prices-h" className="zv-h2" lines={[MENU.title[0], <em key="e">{MENU.title[1]}</em>]} />
+            <Lines id="prices-h" className="zv-h2" lines={[MENU.title[0], MENU.title[1]]} />
           </div>
           <p className="zv-menu-note" data-rv="">{MENU.note}</p>
         </div>
         <div className="zv-menu-card" data-rv="">
           {MENU.items.map(item => (
-            <div key={item.name} className={`zv-dish${item.featured ? ' zv-dish--featured' : ''}`}>
-              {item.featured ? <span className="zv-chef">{MENU.chef[0]}<br />{MENU.chef[1]}</span> : null}
-              <div className="zv-dish-top">
-                <span className="zv-dish-name">{item.name}</span>
-                <span className="zv-dish-dots" aria-hidden="true" />
-                <span className="zv-dish-price">{item.price}<small className="zv-vat">{MENU.vat}</small></span>
-              </div>
+            <div key={item.name} className="zv-dish">
+              <div className="zv-dish-name">{item.name}</div>
+              <div className="zv-dish-price">{item.price}<small className="zv-vat">{MENU.vat}</small></div>
               <div className="zv-dish-sub">{item.sub}</div>
               <ul>{item.lines.map(l => <li key={l}>{l}</li>)}</ul>
-              <Button href={`${demoPath(c.locale)}?package=${encodeURIComponent(item.name)}`} variant={item.featured ? 'light' : undefined} size="sm">
+              <Button href={`${demoPath(c.locale)}?package=${encodeURIComponent(item.name)}`} variant="light" size="sm">
                 {MENU.order}
               </Button>
             </div>

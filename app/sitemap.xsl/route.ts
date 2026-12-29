@@ -13,7 +13,7 @@ const STYLESHEET = `<?xml version="1.0" encoding="UTF-8"?>
         <meta name="robots" content="noindex"/>
         <title>Zevu — Sitemap</title>
         <style>
-          :root{--bg:#f2ece1;--white:#fbf8f2;--text:#1a1612;--sub:#6b6156;--border:#ddd3c3;--blue:#d4452a;--dark:#1a1612;}
+          :root{--bg:#ffffff;--white:#ffffff;--text:#0e0e0d;--sub:#4a4a47;--border:#d9d9d6;--blue:#ff4a24;--dark:#0e0e0d;}
           *{box-sizing:border-box;}
           body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.5;}
           .wrap{max-width:980px;margin:0 auto;padding:48px 20px 80px;}
@@ -25,11 +25,11 @@ const STYLESHEET = `<?xml version="1.0" encoding="UTF-8"?>
           .count{display:inline-block;margin-top:18px;background:var(--white);border:1px solid var(--border);border-radius:100px;padding:6px 16px;font-size:13px;font-weight:600;color:var(--sub);}
           .card{margin-top:22px;background:var(--white);border:1px solid var(--border);border-radius:16px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.05),0 4px 16px rgba(0,0,0,.05);}
           table{width:100%;border-collapse:collapse;font-size:14px;}
-          th{text-align:left;background:#f2ece1;color:var(--sub);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.4px;padding:14px 18px;border-bottom:1px solid var(--border);}
+          th{text-align:left;background:#ecece9;color:var(--sub);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.4px;padding:14px 18px;border-bottom:1px solid var(--border);}
           td{padding:13px 18px;border-bottom:1px solid var(--border);vertical-align:top;}
           tr:last-child td{border-bottom:none;}
-          tr:hover td{background:#f6f0e6;}
-          a.url{color:var(--blue);text-decoration:none;font-weight:500;word-break:break-all;}
+          tr:hover td{background:#f6f6f4;}
+          a.url{color:var(--text);text-decoration:none;font-weight:500;word-break:break-all;}
           a.url:hover{text-decoration:underline;}
           .muted{color:var(--sub);white-space:nowrap;}
           .num{text-align:right;white-space:nowrap;color:var(--text);font-variant-numeric:tabular-nums;}

@@ -11,7 +11,6 @@ export interface Sector {
   /** URL slug in this language. */
   slug: string
   label: string
-  index: string
   teaser: string
   leadType: LeadType
   metaTitle: string
@@ -41,15 +40,14 @@ export interface SiteContent {
   meta: { homeTitle: string; homeDescription: string; contactTitle: string; contactDescription: string; ogAlt: string }
   nav: { links: { work: string; prices: string }; start: string; menu: string; close: string; clock: string; contact: string; home: string; skip: string; langLabel: string }
   hero: { eyebrow: string; lead: string; rotating: string[]; body: string; primary: string; secondary: string }
-  receipt: { aria: string; sub: string; table: string; server: string; items: string[]; total: string; totalValue: string; thanks: string; ring: string }
   marquee: string[]
   problem: { eyebrow: string; statement: [string, string]; fix: string; body: string; aria: string }
   sectorsSection: { eyebrow: string; title: [string, string, string]; lede: string }
   workSection: { eyebrow: string; title: [string, string]; lede: string; conceptLabel: string; frameAria: (name: string, kind: string) => string }
   concepts: Concept[]
   menu: {
-    eyebrow: string; title: [string, string]; note: string; vat: string; chef: [string, string]; order: string
-    items: { name: string; price: string; sub: string; featured?: boolean; lines: string[] }[]
+    eyebrow: string; title: [string, string]; note: string; vat: string; order: string
+    items: { name: string; price: string; sub: string; lines: string[] }[]
     care: { name: string; price: string; body: string }
   }
   process: { eyebrow: string; title: [string, string]; lede: string; steps: { course: string; title: string; body: string }[] }

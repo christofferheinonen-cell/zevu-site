@@ -15,8 +15,8 @@ export default async function Icon() {
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
-          background: '#1a1612',
-          color: '#f2ece1',
+          background: '#0e0e0d',
+          color: '#ffffff',
           fontSize: 84,
           fontStyle: 'italic',
           fontFamily: italic ? 'Fraunces' : 'serif',
@@ -24,7 +24,7 @@ export default async function Icon() {
           paddingBottom: 14,
         }}
       >
-        z<span style={{ color: '#d4452a' }}>.</span>
+        z<span style={{ color: '#ff4a24' }}>.</span>
       </div>
     ),
     { ...size, fonts: italic ? [{ name: 'Fraunces', data: italic, style: 'italic', weight: 500 }] : undefined }

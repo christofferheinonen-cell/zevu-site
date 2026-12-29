@@ -48,10 +48,10 @@ export async function sendEmail(opts: { to: string; subject: string; html: strin
 
 /** Simple branded wrapper so every email looks like it comes from the same studio. */
 export function emailLayout(title: string, bodyHtml: string): string {
-  return `<!doctype html><html><body style="margin:0;background:#f2ece1;font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#1a1612">
+  return `<!doctype html><html><body style="margin:0;background:#ffffff;font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#0e0e0d">
 <div style="max-width:560px;margin:0 auto;padding:32px 20px">
-<div style="font-family:Georgia,serif;font-style:italic;font-size:26px;letter-spacing:-1px;margin-bottom:20px">zevu<span style="color:#d4452a">.</span></div>
-<div style="background:#fbf8f2;border:1px solid #ddd3c3;border-radius:6px;padding:28px">
+<div style="font-family:Georgia,serif;font-style:italic;font-size:26px;letter-spacing:-1px;margin-bottom:20px">zevu<span style="color:#ff4a24">.</span></div>
+<div style="background:#ffffff;border:1px solid #d9d9d6;border-radius:6px;padding:28px">
 <h1 style="font-family:Georgia,serif;font-weight:normal;font-size:24px;margin:0 0 16px">${escapeHtml(title)}</h1>
 ${bodyHtml}
 </div></div></body></html>`

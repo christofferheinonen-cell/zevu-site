@@ -5,7 +5,6 @@ import { LEGAL_UI } from '@/lib/content/legal'
 import FormDone from '@/components/site/FormDone'
 import FormPrivacy from '@/components/site/FormPrivacy'
 import type { DemoContent } from '@/lib/content/demo'
-import { Arrow } from '@/components/site/Icons'
 import { trackGaLead } from '@/lib/ga'
 import { trackLead } from '@/lib/meta-pixel'
 
@@ -118,7 +117,6 @@ export default function DemoForm({ f, locale, types, defaultType, headingId = 'd
         <small>{f.foot}</small>
         <button type="submit" className="zv-btn" disabled={!ready || status === 'sending'}>
           {status === 'sending' ? f.sending : f.send}
-          <span className="zv-btn-ico"><Arrow /></span>
         </button>
       </div>
       {status === 'error' && error ? <p ref={errorRef} className="zv-form-err" role="alert">{error}</p> : null}

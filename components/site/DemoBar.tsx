@@ -2,7 +2,6 @@
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import type { DemoContent } from '@/lib/content/demo'
-import { Arrow } from './Icons'
 
 const KEY = 'zv-demobar-closed'
 
@@ -43,7 +42,6 @@ export default function DemoBar({ t, href }: { t: DemoContent['bar']; href: stri
         <Link href={href} className="zv-btn zv-btn--sm">
           <span className="zv-demobar-long">{t.cta}</span>
           <span className="zv-demobar-short">{t.ctaShort}</span>
-          <span className="zv-btn-ico"><Arrow size={14} /></span>
         </Link>
         <button
           type="button"

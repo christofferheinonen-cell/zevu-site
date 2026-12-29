@@ -1,5 +1,5 @@
-import LightShell from '@/components/site/views/LightShell'
+import SiteShell from '@/components/site/views/SiteShell'
 
 export default function WorkLayout({ children }: { children: React.ReactNode }) {
-  return <LightShell locale="en">{children}</LightShell>
+  return <SiteShell locale="en">{children}</SiteShell>
 }

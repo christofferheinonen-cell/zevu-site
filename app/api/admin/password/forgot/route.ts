@@ -42,7 +42,7 @@ export async function POST(req: Request) {
         html: emailLayout(
           'Set your admin password',
           `<p style="line-height:1.6">Someone asked to set the password for the Zevu admin. Use the button within ${RESET_TTL_MINUTES} minutes. It works once.</p>
-<p style="margin:24px 0"><a href="${escapeHtml(link)}" style="background:#1a1612;color:#fbf8f2;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:600">Set password</a></p>
+<p style="margin:24px 0"><a href="${escapeHtml(link)}" style="background:#0e0e0d;color:#ffffff;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:600">Set password</a></p>
 <p style="line-height:1.6;color:#6b6156;font-size:14px">If this wasn’t you, ignore this email. Your current password still works.</p>`
         ),
       })

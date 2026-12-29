@@ -13,17 +13,17 @@ export default function DemoSection({ c, defaultType }: { c: SiteContent; defaul
       <div className="zv-wrap zv-contact-grid">
         <div>
           <span className="zv-eyebrow">{d.eyebrow}</span>
-          <Lines id="contact-h" className="zv-h2" lines={[d.title[0], <em key="e">{d.title[1]}</em>]} />
+          <Lines id="contact-h" className="zv-h2" lines={[d.title[0], d.title[1]]} />
           <p className="zv-contact-body" data-rv="">{d.lede}</p>
-          <ul className="zv-demo-points zv-demo-points--light" data-rv="">
+          <ul className="zv-demo-points" data-rv="">
             {d.points.map(p => <li key={p}>{p}</li>)}
           </ul>
           <div className="zv-contact-direct" data-rv="">
             <small>{c.contact.skip}</small>
-            <a href={`mailto:${CONTACT_EMAIL}`} className="zv-link" style={{ fontSize: 'inherit', fontWeight: 400 }}>{CONTACT_EMAIL}</a>
+            <a href={`mailto:${CONTACT_EMAIL}`} className="zv-link">{CONTACT_EMAIL}</a>
             {WHATSAPP_NUMBER ? (
               <div className="zv-contact-wa">
-                <WhatsAppButton label={c.contact.whatsapp} variant="light" />
+                <WhatsAppButton label={c.contact.whatsapp} />
                 <span>{PHONE_DISPLAY}</span>
               </div>
             ) : null}

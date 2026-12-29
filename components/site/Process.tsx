@@ -10,14 +10,13 @@ export default function Process({ c }: { c: SiteContent }) {
         <div className="zv-section-head">
           <div>
             <span className="zv-eyebrow">{PROCESS.eyebrow}</span>
-            <Lines id="process-h" className="zv-h2" lines={[PROCESS.title[0], <em key="e">{PROCESS.title[1]}</em>]} />
+            <Lines id="process-h" className="zv-h2" lines={[PROCESS.title[0], PROCESS.title[1]]} />
           </div>
           <p className="zv-lede" data-rv="">{PROCESS.lede}</p>
         </div>
-        <ol className="zv-courses" style={{ listStyle: 'none' }}>
+        <ol className="zv-courses">
           {PROCESS.steps.map((s, i) => (
             <li key={s.course} className="zv-course" data-rv="" style={{ ['--d' as string]: i * 120 }}>
-              <span className="zv-course-n">0{i + 1} / 04</span>
               <span className="zv-course-name">{s.course}</span>
               <h3>{s.title}</h3>
               <p>{s.body}</p>

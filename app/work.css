@@ -3,21 +3,17 @@
    Sizes follow the approved reference pages at 1440 and 390 px.
    ========================================================================== */
 .zw {
-  --paper: #f1ebe0;
   --text: var(--ink);
   /* 64px margins, and nothing wider than 1312px on big screens. */
   --pad: max(64px, calc((100vw - 1312px) / 2));
-  background: var(--paper);
-  color: var(--ink);
   font-size: 19px;
   line-height: 1.5;
   font-feature-settings: normal;
 }
-/* The site's paper grain would tint the venues' colours. */
-.zv:has(.zw)::after { display: none; }
 
 .zw-bodoni { font-family: var(--font-bodoni), 'Bodoni 72', Didot, serif; font-weight: 400; letter-spacing: -0.03em; line-height: 1.04; }
-.zw-fraunces { font-family: var(--serif); font-weight: 300; letter-spacing: -0.03em; line-height: 1.04; }
+/* Zevu's own headings; everything else in this section is the venues' Bodoni. */
+.zw-title { font-weight: 500; letter-spacing: -0.055em; line-height: 0.9; }
 /* The italic is its own font file, see lib/fonts-bodoni.ts. */
 .zw-group h3, .zw-label-line em { font-family: var(--font-bodoni-italic), 'Bodoni 72', Didot, serif; }
 /* Bodoni's thin strokes vanish at medium sizes, so those use a sturdier optical size than the automatic one. */
@@ -41,7 +37,7 @@
 .zw-answer { font-size: clamp(31px, 3.61vw, 52px); line-height: 1.16; max-width: 20em; font-variation-settings: 'opsz' 14; }
 
 /* The concept website: plain screenshots, no browser frames */
-.zw-site { background: color-mix(in srgb, var(--mid) 42%, var(--paper)); color: var(--deep); }
+.zw-site { background: color-mix(in srgb, var(--mid) 42%, #f1ebe0); color: var(--deep); }
 .zw-site-head { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 64px; align-items: end; margin-bottom: 64px; }
 .zw-site-head .zw-text { margin-top: 0; }
 .zw-btn.zw-btn--own { margin-top: 26px; background: var(--deep); color: var(--light); }
@@ -96,18 +92,18 @@
 /* Closing block */
 .zw-end { background: var(--ink); color: var(--paper); }
 .zw-end h2 { font-size: clamp(62px, 7.2vw, 104px); }
-.zw-btn { display: inline-block; margin-top: 38px; padding: 18px 28px; background: var(--paper); color: var(--ink); font-size: 18px; transition: background-color 0.3s; }
-.zw-btn:hover { background: #fff; }
-.zw .zw-btn:focus-visible, .zw .zw-next:focus-visible { border-radius: 0; }
-.zw-next { display: flex; justify-content: space-between; align-items: baseline; margin-top: 110px; padding-top: 28px; border-top: 1px solid #f1ebe044; }
+.zw-btn { display: inline-block; margin-top: 38px; padding: 18px 28px; background: var(--paper); color: var(--ink); font-size: 18px; font-weight: 500; transition: background-color 0.3s; }
+.zw-btn:hover { background: var(--grey); }
+.zw-hero, .zw-end { --focus: var(--on-dark); }
+.zw-next { display: flex; justify-content: space-between; align-items: baseline; margin-top: 110px; padding-top: 28px; border-top: 1px solid var(--line-dark); }
 .zw-next .zw-bodoni { font-size: 60px; transition: opacity 0.3s; }
 .zw-next:hover .zw-bodoni { opacity: 0.75; }
 /* The footer has the same background, so a line marks where it starts. */
-main:has(.zw) + .zv-foot { border-top: 1px solid rgba(251, 248, 242, 0.14); }
+main:has(.zw) + .zv-foot { border-top: 1px solid var(--line-dark); }
 
 /* Index */
 .zw-index-head { padding-top: 190px; padding-bottom: 80px; }
-.zw-index-head h1 { margin-left: -8px; font-size: clamp(112px, 15.3vw, 220px); line-height: 0.95; }
+.zw-index-head h1 { margin-left: -8px; font-size: clamp(112px, 15.3vw, 220px); }
 .zw-index-head p { max-width: 30em; margin-top: 34px; font-size: 30px; line-height: 1.35; }
 .zw-grid { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 64px 24px; padding: 0 var(--pad) 130px; }
 .zw-thumb { position: relative; height: clamp(520px, 55.6vw, 800px); overflow: hidden; }
@@ -115,13 +111,9 @@ main:has(.zw) + .zv-foot { border-top: 1px solid rgba(251, 248, 242, 0.14); }
 .zw-grid p { display: flex; justify-content: space-between; gap: 16px; margin-top: 16px; }
 
 /* ---------- Site header over a photo: transparent, light, until the page is scrolled ---------- */
-.zv-nav.is-over { color: var(--cream); }
+.zv-nav.is-over { --focus: var(--on-dark); color: var(--on-dark); }
 .zv-nav.is-over .zv-clock { color: inherit; }
-.zv-nav.is-over .zv-nav-links a:hover, .zv-nav.is-over .zv-lang > a:hover { background: rgba(251, 248, 242, 0.16); }
-.zv-nav.is-over .zv-lang, .zv-nav.is-over .zv-burger { border-color: rgba(251, 248, 242, 0.5); }
-.zv-nav.is-over .zv-lang > span { background: var(--cream); color: var(--ink); }
-.zv-nav.is-over .zv-btn { --bg: var(--cream); --fg: var(--ink); --hover: var(--saffron); }
-.zv-nav.is-over :focus-visible { outline-color: var(--cream); }
+.zv-nav.is-over .zv-btn { --bg: var(--paper); --fg: var(--ink); --hover: var(--grey); }
 
 @media (max-width: 1100px) {
   .zw { --pad: 40px; }

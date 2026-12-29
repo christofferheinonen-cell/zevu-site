@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { bodoni, bodoniItalic } from '@/lib/fonts-bodoni'
-import { interTightWork } from '@/lib/fonts-work'
+import { interTight } from '@/lib/fonts'
 import { getContent, type Locale } from '@/lib/content'
 import { demoPath } from '@/lib/content/demo'
 import { casePath } from '@/lib/content/work'
@@ -30,7 +30,7 @@ export default function ConceptShell({ locale, slug, name, children }: { locale:
   const t = CONCEPT_BAR[locale]
   const lang = getContent(locale).htmlLang
   return (
-    <div id="top" className={`cs cs--${slug} ${bodoni.variable} ${bodoniItalic.variable} ${interTightWork.variable}`} lang={lang}>
+    <div id="top" className={`cs cs--${slug} ${bodoni.variable} ${bodoniItalic.variable} ${interTight.variable}`} lang={lang}>
       <script dangerouslySetInnerHTML={{ __html: `document.documentElement.lang=${JSON.stringify(lang)};` }} />
       <a href="#main" className="cs-skip">{t.skip}</a>
       {children}

@@ -101,7 +101,7 @@ export default async function ArticleView({ locale, a }: { locale: Locale; a: Ar
           <aside className="zv-acta" data-rv="">
             <div>
               <span className="zv-eyebrow">{c.blog.ctaEyebrow}</span>
-              <p className="zv-h2">{c.blog.ctaTitle[0]} <em>{c.blog.ctaTitle[1]}</em></p>
+              <p className="zv-h2">{c.blog.ctaTitle[0]} {c.blog.ctaTitle[1]}</p>
               <p>{c.blog.ctaBody}</p>
             </div>
             <Button href={demoPath(locale)} variant="light">{c.blog.cta}</Button>

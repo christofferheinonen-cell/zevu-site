@@ -5,7 +5,7 @@ const url = (p: WorkPhoto, w: number, type = 'webp') => `/work/${p.file}-${w}.${
 const srcSet = (p: WorkPhoto, type: string) => p.widths.map(w => `${url(p, w, type)} ${w}w`).join(', ')
 
 /** A cropped photo that fills its parent. `eager` is for the one photo on the first screen. */
-export default function Photo({ p, sizes, pos, eager = false }: { p: WorkPhoto; sizes: string; pos?: string; eager?: boolean }) {
+export default function Photo({ p, sizes, pos, eager = false, className = 'zw-img' }: { p: WorkPhoto; sizes: string; pos?: string; eager?: boolean; className?: string }) {
   // React preloads an eager <img> by itself, but not one inside <picture>.
   if (eager) preload(url(p, p.widths[0], 'avif'), { as: 'image', type: 'image/avif', imageSrcSet: srcSet(p, 'avif'), imageSizes: sizes, fetchPriority: 'high' })
   const style = {
@@ -18,7 +18,7 @@ export default function Photo({ p, sizes, pos, eager = false }: { p: WorkPhoto; 
       <source type="image/avif" srcSet={srcSet(p, 'avif')} sizes={sizes} />
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        className="zw-img"
+        className={className}
         src={url(p, p.widths[p.widths.length - 1])}
         srcSet={srcSet(p, 'webp')}
         sizes={sizes}

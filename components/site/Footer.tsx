@@ -18,7 +18,7 @@ export default function Footer({ c }: { c: SiteContent }) {
         <div className="zv-foot-grid">
           <div>
             <p className="zv-foot-tag">
-              {c.footer.tag[0]} <em>{c.footer.tag[1]}</em> {c.footer.tag[2]}
+              {c.footer.tag[0]} {c.footer.tag[1]} {c.footer.tag[2]}
             </p>
           </div>
           <div>

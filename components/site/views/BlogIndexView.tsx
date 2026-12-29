@@ -61,7 +61,7 @@ export default async function BlogIndexView({ locale, sector }: { locale: Locale
       <section className="zv-bhero" aria-labelledby="blog-h">
         <div className="zv-wrap">
           <span className="zv-eyebrow" data-rv="">{c.blog.eyebrow}</span>
-          <Lines as="h1" id="blog-h" className="zv-display" lines={[c.blog.title[0], <em key="e">{c.blog.title[1]}</em>]} />
+          <Lines as="h1" id="blog-h" className="zv-display" lines={[c.blog.title[0], c.blog.title[1]]} />
           <div className="zv-bhero-foot">
             <p className="zv-lede" data-rv="">{c.blog.lede}</p>
             {available.length > 1 ? (

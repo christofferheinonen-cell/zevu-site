@@ -1,10 +1,10 @@
-import LightShell from '@/components/site/views/LightShell'
+import SiteShell from '@/components/site/views/SiteShell'
 import NotFoundView from '@/components/site/views/NotFoundView'
 
 export default function RootNotFound() {
   return (
-    <LightShell locale="en">
+    <SiteShell locale="en">
       <NotFoundView locale="en" />
-    </LightShell>
+    </SiteShell>
   )
 }

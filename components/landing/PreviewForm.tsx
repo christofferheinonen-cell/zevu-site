@@ -6,7 +6,6 @@ import type { PreviewContent } from '@/lib/content/preview'
 import { parseContact } from '@/lib/contact'
 import FormDone from '@/components/site/FormDone'
 import FormPrivacy from '@/components/site/FormPrivacy'
-import { Arrow } from '@/components/site/Icons'
 import { trackGaLead } from '@/lib/ga'
 import { trackLead } from '@/lib/meta-pixel'
 
@@ -124,7 +123,6 @@ export default function PreviewForm({ f, locale, types }: { f: PreviewContent['f
         <small>{f.foot}</small>
         <button type="submit" className="zv-btn" disabled={!ready || status === 'sending'}>
           {status === 'sending' ? f.sending : f.send}
-          <span className="zv-btn-ico"><Arrow /></span>
         </button>
       </div>
       {errors.form ? <p className="zv-form-err" role="alert">{errors.form}</p> : null}

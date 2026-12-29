@@ -19,7 +19,7 @@ export default function Faq({
       <div className="zv-wrap zv-faq-grid">
         <div className="zv-faq-side">
           <span className="zv-eyebrow">{eyebrow}</span>
-          <Lines id="faq-h" className="zv-h2" lines={[title[0], <em key="e">{title[1]}</em>]} />
+          <Lines id="faq-h" className="zv-h2" lines={[title[0], title[1]]} />
           <p data-rv="">{side}</p>
         </div>
         <div className="zv-faq" data-rv="">

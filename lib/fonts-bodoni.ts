@@ -1,14 +1,14 @@
 import { Bodoni_Moda } from 'next/font/google'
 
-/** Venue lettering in the work section. Preloaded, so import it only from those pages. */
+/** Venue lettering in the work section. Not preloaded: Next.js would preload it on every other page too, where nothing uses it. */
 export const bodoni = Bodoni_Moda({
   subsets: ['latin'],
   axes: ['opsz'],
   variable: '--font-bodoni',
   display: 'swap',
+  preload: false,
 })
 
-/** The italic is only used further down the page, so it isn't preloaded. */
 export const bodoniItalic = Bodoni_Moda({
   subsets: ['latin'],
   axes: ['opsz'],

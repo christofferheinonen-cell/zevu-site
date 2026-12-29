@@ -1,6 +1,7 @@
 import CookieConsent from '@/components/site/CookieConsent'
 import Link from 'next/link'
 import { fraunces, interTight } from '@/lib/fonts'
+import { logoFont } from '@/lib/fonts-logo'
 import { getContent, type Locale } from '@/lib/content'
 import { PREVIEW } from '@/lib/content/preview'
 import { CONTACT_EMAIL, GA_MEASUREMENT_ID, META_PIXEL_ID, PHONE_DISPLAY } from '@/lib/seo'
@@ -22,7 +23,7 @@ export default function DemoView({ locale }: { locale: Locale }) {
   const d = PREVIEW[locale]
   const l = LEGAL_UI[locale].footer
   return (
-    <div className={`zv zv-demopage ${fraunces.variable} ${interTight.variable}`} lang={c.htmlLang}>
+    <div className={`zv zv-demopage ${fraunces.variable} ${interTight.variable} ${logoFont.variable}`} lang={c.htmlLang}>
       <script dangerouslySetInnerHTML={{ __html: `document.documentElement.lang=${JSON.stringify(c.htmlLang)};` }} />
       <SiteNav locale={locale} />
 
@@ -30,7 +31,7 @@ export default function DemoView({ locale }: { locale: Locale }) {
         <div className="zv-wrap zv-demo-grid">
           <div>
             <span className="zv-eyebrow">{d.eyebrow}</span>
-            <h1 className="zv-h2 zv-demo-h1">{d.title[0]} <em>{d.title[1]}</em></h1>
+            <h1 className="zv-h2 zv-demo-h1">{d.title[0]} <span>{d.title[1]}</span></h1>
             <p className="zv-demo-lede">{d.lede}</p>
             <div className="zv-pv-hero">
               <PhoneExample k={d.examples.hero} c={c} locale={locale} />
@@ -70,7 +71,7 @@ export default function DemoView({ locale }: { locale: Locale }) {
             </div>
           </section>
           <div className="zv-demo-more">
-            <h2 className="zv-label zv-demo-steps-h">{d.stepsTitle}</h2>
+            <h2 className="zv-demo-steps-h">{d.stepsTitle}</h2>
             <ol className="zv-demo-steps">
               {d.steps.map((s, i) => (
                 <li key={s.title}>

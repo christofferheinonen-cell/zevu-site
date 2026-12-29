@@ -10,5 +10,5 @@ export default async function Image({ params }: { params: Promise<{ slug: string
   const title = a?.title ?? 'Zevu'
   const words = title.split(' ')
   const cut = Math.ceil(words.length / 2)
-  return renderOg({ line1: words.slice(0, cut).join(' '), line2: words.slice(cut).join(' '), tagline: 'ZEVU · JOURNAL FOR HOSPITALITY', small: true })
+  return renderOg({ line1: words.slice(0, cut).join(' '), line2: words.slice(cut).join(' '), tagline: 'Journal for hospitality', small: true })
 }

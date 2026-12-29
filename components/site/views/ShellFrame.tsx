@@ -10,7 +10,7 @@ import { BUSINESS_DESCRIPTION, BUSINESS_ID, PROFILES } from '@/lib/business'
 import '@/app/site.css'
 import '@/app/prose.css'
 
-/** Everything around a page. Takes its fonts from SiteShell or LightShell, because importing a font here would preload it on every page. */
+/** Everything around a page. The fonts come from SiteShell. */
 export default function ShellFrame({ locale, fonts, children }: { locale: Locale; fonts: string; children: React.ReactNode }) {
   const c = getContent(locale)
   const home = pathFor(locale, 'home')

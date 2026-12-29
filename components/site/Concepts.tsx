@@ -1,9 +1,11 @@
 import Link from 'next/link'
 import type { ConceptKey, SiteContent } from '@/lib/content'
 import { RAIZ_LINE, RAIZ_WINES, WORK_UI, caseForConcept, casePath } from '@/lib/content/work'
+import { HOME_PHOTOS } from '@/lib/content/home-photos'
 import { bodoniLazy } from '@/lib/fonts-bodoni-lazy'
 import { Arrow } from './Icons'
 import Tilt from './Tilt'
+import Photo from './work/Photo'
 import { SpainTime } from './Clock'
 
 function Oleaje() {
@@ -177,10 +179,6 @@ export function ConceptFrame({ k, c }: { k: ConceptKey; c: SiteContent }) {
   const Body = RENDER[k]
   return (
     <Tilt className="zv-frame">
-      <div className="zv-frame-bar" aria-hidden="true">
-        <span className="zv-frame-dots"><i /><i /><i /></span>
-        <span className="zv-frame-url">{concept.name.toLowerCase()} · {c.workSection.conceptLabel}</span>
-      </div>
       <div className="zv-frame-body" role="img" aria-label={c.workSection.frameAria(concept.name, concept.kind)}>
         <Body />
       </div>
@@ -194,19 +192,25 @@ export default function Concepts({ c }: { c: SiteContent }) {
       {c.concepts.map((x, i) => {
         const study = caseForConcept(x.key)
         const href = study && casePath(c.locale, study.slug)
-        const frame = <ConceptFrame k={x.key} c={c} />
+        const photo = HOME_PHOTOS[c.locale].cards[x.key]
+        const frame = photo ? (
+          <Tilt className="zv-frame">
+            <div style={{ aspectRatio: `${photo.width} / ${photo.height}` }}>
+              <Photo p={photo} className="zv-photo" sizes={`(max-width: 760px) calc(100vw - 32px), ${x.key === 'raiz' ? '(max-width: 1100px) 92vw, 54vw' : '46vw'}`} />
+            </div>
+          </Tilt>
+        ) : <ConceptFrame k={x.key} c={c} />
         return (
         <article key={x.key} className={`zv-concept zv-concept--${i}`}>
           <div data-rv="">{href ? <Link href={href} tabIndex={-1} aria-hidden="true">{frame}</Link> : frame}</div>
           <div className="zv-concept-meta" data-rv="" style={{ ['--d' as string]: 120 }}>
             <div className="zv-concept-line">
-              <span className="zv-label">0{i + 1}</span>
               <h3 className="zv-h3">{x.name}</h3>
               <span className="zv-concept-kind">{x.kind}</span>
             </div>
             <p>{x.note}</p>
             <div className="zv-concept-tags">
-              {x.tags.map(t => <span key={t} className="zv-tag">{t}</span>)}
+              {x.tags.map(t => <span key={t}>{t}</span>)}
             </div>
             {href ? <Link href={href} className="zv-link" style={{ marginTop: 14 }}>{WORK_UI[c.locale].cardLink(x.name)} <Arrow size={14} /></Link> : null}
           </div>

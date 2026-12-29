@@ -2,7 +2,6 @@
 import { trackWhatsAppClick } from '@/lib/ga'
 import { trackContact } from '@/lib/meta-pixel'
 import { WHATSAPP_NUMBER } from '@/lib/seo'
-import { WhatsAppIcon } from './Icons'
 
 function onClick() {
   trackWhatsAppClick()
@@ -22,11 +21,10 @@ export function WhatsAppLink({ children, className, message }: { children: React
   )
 }
 
-export function WhatsAppButton({ label, variant, message }: { label: string; variant?: 'light'; message?: string }) {
+export function WhatsAppButton({ label, message }: { label: string; message?: string }) {
   return (
-    <WhatsAppLink message={message} className={`zv-btn${variant ? ` zv-btn--${variant}` : ''}`}>
+    <WhatsAppLink message={message} className="zv-btn">
       {label}
-      <span className="zv-btn-ico"><WhatsAppIcon /></span>
     </WhatsAppLink>
   )
 }

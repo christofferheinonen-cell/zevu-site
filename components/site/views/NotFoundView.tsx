@@ -7,7 +7,7 @@ export default function NotFoundView({ locale }: { locale: Locale }) {
     <section className="zv-404">
       <div>
         <span className="zv-eyebrow">{t.eyebrow}</span>
-        <h1 className="zv-display" style={{ marginTop: 24 }}>{t.title[0]} <em>{t.title[1]}</em></h1>
+        <h1 className="zv-display" style={{ marginTop: 24 }}>{t.title[0]} {t.title[1]}</h1>
         <p>{t.body}</p>
         <Button href={pathFor(locale, 'home')}>{t.back}</Button>
       </div>

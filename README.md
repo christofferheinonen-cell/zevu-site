@@ -12,6 +12,8 @@ Website studio for restaurants, bars and coffee shops in Spain. Next.js (App Rou
 | `lib/content/work.ts` | Case studies at `/work` and `/es/proyectos`. Add one by adding an entry here and its images in `public/work/`. |
 | `components/concepts/`, `lib/content/concepts/` | The working concept websites for Ondina and Raíz (`/work/<slug>/website`, `/es/proyectos/<slug>/web`). Not in the sitemap and set to noindex, because the venues are imaginary. Their booking forms send nothing. Screenshots of them on the case studies are in `public/work/*-site-*`: retake them after a design change. |
 | `components/site/views/` | Page layouts shared by both languages |
+| `app/site.css` | The public site's styles: Inter Tight, black on white, one orange (`--accent`, text on it is always black). Fraunces is only in the logo (`lib/fonts-logo.ts`, a file with just its letters) and in the venues' designs. |
+| `lib/content/home-photos.ts` | The homepage photos and their alt text. Files are in `public/work/`, cropped and in four widths. |
 | `lib/articles/` | Blog articles: model, storage, SEO checklist |
 | `lib/articles/seed/` | Articles shipped in code (one EN + ES pair per file) |
 | `public/preview/<slug>/` | Free website previews for leads, see below |

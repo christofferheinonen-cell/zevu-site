@@ -14,7 +14,6 @@ const SECTORS_ES: Sector[] = [
     slug: 'restaurantes',
     leadType: 'Restaurant',
     label: 'Restaurantes',
-    index: '01',
     teaser: 'Reservas, una carta siempre al día y una primera impresión a la altura de tu cocina.',
     metaTitle: 'Webs para restaurantes en España | Zevu',
     metaDescription:
@@ -49,7 +48,6 @@ const SECTORS_ES: Sector[] = [
     slug: 'bares',
     leadType: 'Bar',
     label: 'Bares',
-    index: '02',
     teaser: 'El plan de esta noche, resuelto: eventos, happy hour, carta de copas y reservas de grupo en un solo sitio.',
     metaTitle: 'Webs para bares y cocteleras en España | Zevu',
     metaDescription:
@@ -84,7 +82,6 @@ const SECTORS_ES: Sector[] = [
     slug: 'cafeterias',
     leadType: 'Coffee shop',
     label: 'Cafeterías',
-    index: '03',
     teaser: 'Horarios siempre correctos, una carta que merece el paseo y pedidos para llevar si los quieres.',
     metaTitle: 'Webs para cafeterías en España | Zevu',
     metaDescription:
@@ -119,7 +116,6 @@ const SECTORS_ES: Sector[] = [
     slug: 'otros-negocios',
     leadType: 'Other',
     label: 'Otros negocios',
-    index: '04',
     teaser: 'Peluquerías, estudios, tiendas, alojamientos, clínicas. Negocios de barrio con puerta a la calle.',
     metaTitle: 'Webs para negocios locales en España | Zevu',
     metaDescription:
@@ -183,17 +179,6 @@ export const es: SiteContent = {
     primary: 'Pide tu demo gratis',
     secondary: 'Ver trabajos',
   },
-  receipt: {
-    aria: 'Lo que incluye cada web de Zevu',
-    sub: 'Estudio web · España',
-    table: 'Mesa 04 · Comensales 2',
-    server: 'Le atiende: Zevu',
-    items: ['Diseño web a medida', 'Carta digital y alérgenos', 'Reservas online', 'Ficha de Google Maps', 'Español + English', 'Hosting y mantenimiento'],
-    total: 'TOTAL',
-    totalValue: 'Más habituales',
-    thanks: '*** GRACIAS · VUELVA PRONTO ***',
-    ring: 'WEBS BILINGÜES · RÁPIDAS · TUYAS ·\u00A0',
-  },
   marquee: ['Bares de tapas', 'Cafeterías', 'Cocteleras', 'Chiringuitos', 'Panaderías', 'Vinotecas', 'Brunch', 'Restaurantes'],
   problem: {
     eyebrow: 'Hablando claro',
@@ -217,7 +202,7 @@ export const es: SiteContent = {
   concepts: [
     { key: 'oleaje', name: 'Taberna Oleaje', kind: 'Marisquería', note: 'Serif editorial, azul vidrio de mar y la pesca del día con precio a pie de pantalla.', tags: ['Reservas', 'Menú del día', 'ES / EN'] },
     { key: 'nocturno', name: 'Nocturno', kind: 'Coctelería', note: 'Oscura, potente y condensada. Lo primero que ves es el cartel de esta noche.', tags: ['Agenda de eventos', 'Happy hour', 'Reservas de grupo'] },
-    { key: 'almendro', name: 'Almendro', kind: 'Cafetería', note: 'La cafetería como un panel de salidas: un reloj en directo y la bollería del día listada como trenes. Impresa en risografía a dos tintas.', tags: ['Reloj en directo', 'Bollería del día', 'Pedir para recoger'] },
+    { key: 'almendro', name: 'Almendro', kind: 'Cafetería', note: 'Una cafetería que trata la mañana como una estación de tren. Un nombre en azul y una frase en el vaso: “Coffee and departures”.', tags: ['Reloj en directo', 'Bollería del día', 'Pedir para recoger'] },
     { key: 'raiz', name: 'Raíz', kind: 'Bar de vino natural', note: 'Una etiqueta de vino a pantalla completa. Cada botella tiene un medidor de cuerpo, funk y burbuja en vez de notas de cata.', tags: ['Carta de vinos', 'Eventos', 'ES / EN'] },
     { key: 'olaola', name: 'Ola Ola', kind: 'Chiringuito', note: 'Supergráficos de atardecer setenteros, una cuenta atrás hasta la hora dorada y las hamacas que quedan libres.', tags: ['Reserva de hamacas', 'Condiciones en directo', 'Carta'] },
     { key: 'mies', name: 'Mies', kind: 'Panadería', note: 'Papel de estraza y sellos de goma. Los panes reciben el sello de “agotado” en pantalla según se venden.', tags: ['Stock en directo', 'Encargos', 'Horario'] },
@@ -226,11 +211,11 @@ export const es: SiteContent = {
     eyebrow: 'Menús',
     title: ['Precios claros.', 'Sin sorpresas.'],
     note: 'Todos los paquetes incluyen diseño, desarrollo, adaptación a móvil, configuración de tu ficha de Google Business y versión en español e inglés. IVA no incluido.',
-    vat: '+ IVA', chef: ['Sugerencia', 'del chef'],
+    vat: '+ IVA',
     order: 'Pide tu demo gratis',
     items: [
       { name: 'La Tapa', price: '990 €', sub: 'Una página bien hecha', lines: ['Web de una sola página', 'Carta, horario, ubicación y contacto', 'Botón de reserva o WhatsApp', 'Normalmente lista en 2–4 días'] },
-      { name: 'El Menú', price: '1.690 €', sub: 'La mayoría empieza aquí', featured: true, lines: ['Hasta 6 páginas', 'Carta digital con alérgenos', 'Reservas online y grupos', 'Sección de eventos o sugerencias', 'Normalmente lista en una semana'] },
+      { name: 'El Menú', price: '1.690 €', sub: 'La mayoría empieza aquí', lines: ['Hasta 6 páginas', 'Carta digital con alérgenos', 'Reservas online y grupos', 'Sección de eventos o sugerencias', 'Normalmente lista en una semana'] },
       { name: 'Degustación', price: '2.900 €+', sub: 'La experiencia completa', lines: ['Diseño totalmente a medida', 'Pedidos, tienda o tarjetas regalo', 'Dirección de sesión de fotos', 'Idiomas adicionales', 'Normalmente lista en unas semanas'] },
     ],
     care: { name: 'Mantenimiento', price: '39 € / mes', body: 'Hosting, seguridad, copias de seguridad y pequeños cambios cuando los necesites. Sin permanencia.' },

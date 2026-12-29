@@ -5,5 +5,5 @@ export const size = OG_SIZE
 export const contentType = 'image/png'
 
 export default function OpengraphImage() {
-  return renderOg({ line1: 'Webs que', line2: 'llenan mesas.', tagline: 'RESTAURANTES · BARES · CAFETERÍAS — ESPAÑA' })
+  return renderOg({ line1: 'Webs que', line2: 'llenan mesas.', tagline: 'Restaurantes, bares y cafeterías en España' })
 }

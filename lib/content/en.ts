@@ -11,7 +11,6 @@ export const SECTORS_EN: Sector[] = [
     slug: 'restaurants',
     leadType: 'Restaurant',
     label: 'Restaurants',
-    index: '01',
     teaser: 'Bookings, a menu that’s always current, and a first impression as good as your food.',
     metaTitle: 'Websites for Restaurants in Spain | Zevu',
     metaDescription:
@@ -46,7 +45,6 @@ export const SECTORS_EN: Sector[] = [
     slug: 'bars',
     leadType: 'Bar',
     label: 'Bars',
-    index: '02',
     teaser: 'Tonight’s plan, sorted: events, happy hour, drinks and group bookings in one place.',
     metaTitle: 'Websites for Bars & Cocktail Bars in Spain | Zevu',
     metaDescription:
@@ -81,7 +79,6 @@ export const SECTORS_EN: Sector[] = [
     slug: 'coffee-shops',
     leadType: 'Coffee shop',
     label: 'Coffee shops',
-    index: '03',
     teaser: 'Hours that are always right, a menu worth the walk, and ordering ahead if you want it.',
     metaTitle: 'Websites for Coffee Shops & Cafés in Spain | Zevu',
     metaDescription:
@@ -116,7 +113,6 @@ export const SECTORS_EN: Sector[] = [
     slug: 'other-businesses',
     leadType: 'Other',
     label: 'Other businesses',
-    index: '04',
     teaser: 'Salons, studios, shops, guesthouses, clinics. Local businesses with a front door.',
     metaTitle: 'Websites for Local Businesses in Spain | Zevu',
     metaDescription:
@@ -180,17 +176,6 @@ export const en: SiteContent = {
     primary: 'Get a free demo',
     secondary: 'See the work',
   },
-  receipt: {
-    aria: 'What every Zevu website includes',
-    sub: 'Website studio · España',
-    table: 'Mesa 04 · Covers 2',
-    server: 'Server: Zevu',
-    items: ['Custom website design', 'Digital menu & allergens', 'Online bookings', 'Google Maps profile', 'English + Español', 'Hosting & care'],
-    total: 'TOTAL',
-    totalValue: 'More regulars',
-    thanks: '*** GRACIAS · VUELVA PRONTO ***',
-    ring: 'BILINGUAL SITES · FAST · YOURS ·\u00A0',
-  },
   marquee: ['Tapas bars', 'Coffee shops', 'Cocktail bars', 'Chiringuitos', 'Bakeries', 'Wine bars', 'Brunch spots', 'Restaurants'],
   problem: {
     eyebrow: 'The honest bit',
@@ -214,7 +199,7 @@ export const en: SiteContent = {
   concepts: [
     { key: 'oleaje', name: 'Taberna Oleaje', kind: 'Seafood restaurant', note: 'Editorial serif, sea-glass blue, and today’s catch priced along the bottom of the screen.', tags: ['Bookings', 'Daily menu', 'EN / ES'] },
     { key: 'nocturno', name: 'Nocturno', kind: 'Cocktail bar', note: 'Dark, loud and condensed. Tonight’s line-up is the first thing you see.', tags: ['Events calendar', 'Happy hour', 'Group bookings'] },
-    { key: 'almendro', name: 'Almendro', kind: 'Coffee bar', note: 'The café as a departures board: a live clock, and the day’s bakes listed like trains. Printed in two-colour riso.', tags: ['Live clock', 'Daily bakes', 'Order ahead'] },
+    { key: 'almendro', name: 'Almendro', kind: 'Coffee bar', note: 'A coffee bar that treats the morning like a train station. One blue name, and one line on the cup: “Coffee and departures”.', tags: ['Live clock', 'Daily bakes', 'Order ahead'] },
     { key: 'raiz', name: 'Raíz', kind: 'Natural wine bar', note: 'A wine label blown up to full screen. Every bottle gets a body, funk and fizz meter instead of tasting notes.', tags: ['Wine list', 'Events', 'EN / ES'] },
     { key: 'olaola', name: 'Ola Ola', kind: 'Chiringuito', note: 'Seventies sunset supergraphics, a countdown to golden hour, and how many sunbeds are left.', tags: ['Sunbed bookings', 'Live conditions', 'Menu'] },
     { key: 'mies', name: 'Mies', kind: 'Bakery', note: 'Butcher-paper brown and rubber stamps. Loaves get stamped “agotado” on screen as they sell out.', tags: ['Live stock', 'Pre-orders', 'Opening hours'] },
@@ -223,11 +208,11 @@ export const en: SiteContent = {
     eyebrow: 'Set menus',
     title: ['Clear prices.', 'No surprises.'],
     note: 'Every package includes design, build, mobile optimisation, Google Business Profile setup, and English + Spanish versions. Prices exclude IVA.',
-    vat: '+ IVA', chef: ['Chef’s', 'pick'],
+    vat: '+ IVA',
     order: 'Get a free demo',
     items: [
       { name: 'La Tapa', price: '€990', sub: 'One sharp page', lines: ['Single-page website', 'Menu, hours, location & contact', 'Booking or WhatsApp button', 'Usually live in 2–4 days'] },
-      { name: 'El Menú', price: '€1,690', sub: 'Most places start here', featured: true, lines: ['Up to 6 pages', 'Digital menu with allergens', 'Online bookings & group enquiries', 'Events or specials section', 'Usually live in a week'] },
+      { name: 'El Menú', price: '€1,690', sub: 'Most places start here', lines: ['Up to 6 pages', 'Digital menu with allergens', 'Online bookings & group enquiries', 'Events or specials section', 'Usually live in a week'] },
       { name: 'Degustación', price: '€2,900+', sub: 'The full experience', lines: ['Fully custom design', 'Ordering, shop or gift cards', 'Photo shoot direction', 'Extra languages', 'Usually live in a few weeks'] },
     ],
     care: { name: 'Care plan', price: '€39 / month', body: 'Hosting, security, backups, and small edits whenever you need them. Cancel any time.' },

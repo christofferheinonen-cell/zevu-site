@@ -63,7 +63,7 @@ export default function MalagaView({ locale }: { locale: Locale }) {
               <Link href={home}>Zevu</Link> &nbsp;/&nbsp; <Link href={pathFor(locale, 'restaurants')}>{sector.label}</Link> &nbsp;/&nbsp; {m.crumb}
             </nav>
           </div>
-          <Lines as="h1" id="m-h" className="zv-display" lines={[m.headline[0], <em key="e">{m.headline[1]}</em>]} />
+          <Lines as="h1" id="m-h" className="zv-display" lines={[m.headline[0], m.headline[1]]} />
           <div className="zv-shero-grid">
             <div data-rv="" style={{ ['--d' as string]: 250 }}>
               <p className="zv-lede">{m.intro}</p>
@@ -88,14 +88,13 @@ export default function MalagaView({ locale }: { locale: Locale }) {
           <div className="zv-section-head">
             <div>
               <span className="zv-eyebrow">{m.local.eyebrow}</span>
-              <Lines id="local-h" className="zv-h2" lines={[m.local.title[0], <em key="e">{m.local.title[1]}</em>]} />
+              <Lines id="local-h" className="zv-h2" lines={[m.local.title[0], m.local.title[1]]} />
             </div>
             <p className="zv-lede" data-rv="">{m.local.lede}</p>
           </div>
           <div className="zv-feats" data-rv="">
-            {m.local.items.map((f, i) => (
+            {m.local.items.map(f => (
               <div key={f.title} className="zv-feat">
-                <span className="zv-feat-n">0{i + 1}</span>
                 <h3 className="zv-h3">{f.title}</h3>
                 <p>{f.body}</p>
               </div>
@@ -109,26 +108,25 @@ export default function MalagaView({ locale }: { locale: Locale }) {
           <div className="zv-section-head">
             <div>
               <span className="zv-eyebrow">{t.featuresEyebrow}</span>
-              <Lines id="inc-h" className="zv-h2" lines={[<span key="t">{m.included.title[0]} <em>{m.included.title[1]}</em></span>]} />
+              <Lines id="inc-h" className="zv-h2" lines={[<span key="t">{m.included.title[0]} {m.included.title[1]}</span>]} />
             </div>
           </div>
           <div className="zv-signs">
             {m.included.items.map((x, i) => (
               <div key={x} className="zv-sign" data-rv="" style={{ ['--d' as string]: i * 80 }}>
-                <b>0{i + 1}</b>
-                <span>{x}</span>
+                {x}
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="zv-section zv-work" aria-labelledby="concepts-h">
+      <section className="zv-section" aria-labelledby="concepts-h">
         <div className="zv-wrap">
           <div className="zv-section-head">
             <div>
               <span className="zv-eyebrow">{m.concepts.eyebrow}</span>
-              <Lines id="concepts-h" className="zv-h2" lines={[m.concepts.title[0], <em key="e">{m.concepts.title[1]}</em>]} />
+              <Lines id="concepts-h" className="zv-h2" lines={[m.concepts.title[0], m.concepts.title[1]]} />
             </div>
             <p className="zv-lede" data-rv="">{m.concepts.lede}</p>
           </div>

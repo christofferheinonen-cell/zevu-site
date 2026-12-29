@@ -5,7 +5,6 @@ import { LEGAL_UI } from '@/lib/content/legal'
 import { trackGaLead } from '@/lib/ga'
 import FormDone from './FormDone'
 import FormPrivacy from './FormPrivacy'
-import { Arrow } from './Icons'
 
 type Status = 'idle' | 'sending' | 'done' | 'error'
 
@@ -99,7 +98,6 @@ export default function ContactForm({ t, locale, defaultType, pkg }: { t: SiteCo
         <small>{f.foot}</small>
         <button type="submit" className="zv-btn" disabled={!ready || status === 'sending'}>
           {status === 'sending' ? f.sending : f.send}
-          <span className="zv-btn-ico"><Arrow /></span>
         </button>
       </div>
       {status === 'error' && error ? <p ref={errorRef} className="zv-form-err" role="alert">{error}</p> : null}

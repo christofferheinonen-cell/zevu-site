@@ -38,7 +38,7 @@ export default function WorkIndexView({ locale }: { locale: Locale }) {
     <div className={`zw ${bodoni.variable}`}>
       {ld.map((d, i) => <JsonLd key={i} data={d} />)}
       <header className="zw-pad zw-index-head">
-        <h1 className="zw-fraunces">{t.title}</h1>
+        <h1 className="zw-title">{t.title}</h1>
         <p>{t.intro}</p>
       </header>
       <ul className="zw-grid">
