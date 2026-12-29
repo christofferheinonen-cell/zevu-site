@@ -15,7 +15,7 @@ export const legalAlternates = (page: LegalPage) => ({ en: PATHS[page].en, es: P
 export const LEGAL_PATH_PAIRS: [string, string][] = LEGAL_PAGES.map(p => [PATHS[p].en, PATHS[p].es])
 
 /** Shown on every legal page. Update whenever a policy changes. */
-export const LEGAL_UPDATED = '2026-12-27'
+export const LEGAL_UPDATED = '2026-12-29'
 
 /** Name of the localStorage item that remembers the cookie choice. */
 export const CONSENT_KEY = 'zv-consent'

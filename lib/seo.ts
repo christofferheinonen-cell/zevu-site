@@ -37,8 +37,11 @@ export const GA_MEASUREMENT_ID =
   process.env.NEXT_PUBLIC_GA_ID ?? 'G-38XEQS2TW3'
 
 /** Meta Pixel ID (overridable via NEXT_PUBLIC_META_PIXEL_ID; set it empty to turn the pixel off). */
+const LIVE_PIXEL_ID = '1694411069364257'
+const pixelId = process.env.NEXT_PUBLIC_META_PIXEL_ID ?? LIVE_PIXEL_ID
+/** Preview deployments never use the live pixel, so testing there can't add events to the ads. */
 export const META_PIXEL_ID =
-  process.env.NEXT_PUBLIC_META_PIXEL_ID ?? '1694411069364257'
+  process.env.NEXT_PUBLIC_DEPLOY_ENV === 'preview' && pixelId === LIVE_PIXEL_ID ? '' : pixelId
 
 /** Build an absolute URL from a site-relative path. */
 export function absoluteUrl(path = '/'): string {

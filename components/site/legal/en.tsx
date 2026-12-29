@@ -57,7 +57,7 @@ export function LegalNoticeEn() {
 export function PrivacyEn() {
   return (
     <>
-      <p>This policy explains how we handle personal data when you visit zevu.cc, ask for a free demo, send us an enquiry or become a client. It is written to meet Article 13 of the EU General Data Protection Regulation (GDPR).</p>
+      <p>This policy explains how we handle personal data when you visit zevu.cc, ask for a free website preview (demo), send us an enquiry or become a client. It is written to meet Article 13 of the EU General Data Protection Regulation (GDPR).</p>
 
       <h2>1. Who is responsible for your data</h2>
       <p>The data controller is:</p>
@@ -69,18 +69,17 @@ export function PrivacyEn() {
       <p>When you fill in a form on the homepage, the sector pages (restaurants, bars, coffee shops and other businesses), the demo page or the contact page, in English or Spanish, we receive:</p>
       <ul>
         <li>type of business (restaurant, bar, coffee shop or other)</li>
-        <li>your name</li>
+        <li>your name (not asked on the demo page)</li>
         <li>business name</li>
-        <li>email address</li>
-        <li>phone / WhatsApp number (optional)</li>
-        <li>a link to your website, Instagram or Google Maps listing (required on the demo form, optional on the contact form)</li>
-        <li>your message (optional)</li>
+        <li>email address and phone / WhatsApp number (on the demo page, only the one you choose to give; on the other forms the phone number is optional)</li>
+        <li>a link to your website, Instagram or Google Maps listing (on the demo page you can write your town instead, or leave it empty; required on the homepage and sector page forms; optional on the contact form)</li>
+        <li>your message (optional, not asked on the demo page)</li>
         <li>the page you sent the form from and, if you came from the prices section, the package you picked</li>
         <li>that you ticked the privacy policy checkbox</li>
       </ul>
       <p>Fields marked as required are needed to prepare your demo or reply to you. Without them we cannot do so.</p>
       <h3>Information about your business that we look up</h3>
-      <p>To build your demo we use the public information at the link you send us, such as your business name, menu, opening hours and photos.</p>
+      <p>To build your demo we use the public information at the link you send us, or that we find by your business name and town, such as your business name, menu, opening hours and photos.</p>
       <h3>Clients</h3>
       <p>If you hire us, we also handle the details needed to deliver and invoice the service: contact and billing details, the content you send us for your website, and our correspondence.</p>
       <h3>Technical data</h3>

@@ -8,7 +8,7 @@ import type { SectorKey } from './types'
 export const PAGE_UPDATED: Record<'home' | 'contact' | 'demo' | 'malaga' | SectorKey, string> = {
   home: '2026-12-27',
   contact: '2026-12-27',
-  demo: '2026-12-27',
+  demo: '2026-12-29',
   restaurants: '2026-12-28',
   bars: '2026-12-28',
   'coffee-shops': '2026-12-28',

@@ -2,23 +2,25 @@ import CookieConsent from '@/components/site/CookieConsent'
 import Link from 'next/link'
 import { fraunces, interTight } from '@/lib/fonts'
 import { getContent, type Locale } from '@/lib/content'
-import { DEMO } from '@/lib/content/demo'
+import { PREVIEW } from '@/lib/content/preview'
 import { CONTACT_EMAIL, GA_MEASUREMENT_ID, META_PIXEL_ID, PHONE_DISPLAY } from '@/lib/seo'
 import { LEGAL_UI, legalPath } from '@/lib/content/legal'
 import { CookieSettingsButton } from '@/components/site/CookieConsent'
 import { WhatsAppButton, WhatsAppLink } from '@/components/site/WhatsApp'
 import SiteNav from '@/components/site/SiteNav'
-import DemoForm from './DemoForm'
+import PhoneExample from './PhoneExample'
+import PreviewForm from './PreviewForm'
 import '@/app/site.css'
+import './preview.css'
 
 /**
- * Standalone landing page for the free 24-hour demo offer. On desktop the
+ * Standalone landing page for the free 24-hour preview offer, where the ads lead. On desktop the
  * header deliberately shows only the logo and language, so the form and
  * WhatsApp stay the main things to do. Phones and tablets get the site menu.
  */
 export default function DemoView({ locale }: { locale: Locale }) {
   const c = getContent(locale)
-  const d = DEMO[locale]
+  const d = PREVIEW[locale]
   const l = LEGAL_UI[locale].footer
   return (
     <div className={`zv zv-demopage ${fraunces.variable} ${interTight.variable}`} lang={c.htmlLang}>
@@ -31,9 +33,16 @@ export default function DemoView({ locale }: { locale: Locale }) {
             <span className="zv-eyebrow">{d.eyebrow}</span>
             <h1 className="zv-h2 zv-demo-h1">{d.title[0]} <em>{d.title[1]}</em></h1>
             <p className="zv-demo-lede">{d.lede}</p>
-            <ul className="zv-demo-points">
-              {d.points.map(p => <li key={p}>{p}</li>)}
-            </ul>
+            <div className="zv-pv-hero">
+              <PhoneExample k={d.examples.hero} c={c} locale={locale} />
+              <div>
+                <ul className="zv-demo-points">
+                  {d.points.map(p => <li key={p}>{p}</li>)}
+                </ul>
+                <p className="zv-pv-place">{d.place}</p>
+              </div>
+              <p className="zv-pv-label">{d.examples.label}</p>
+            </div>
           </div>
           <div className="zv-demo-formcol">
             <div>
@@ -41,9 +50,26 @@ export default function DemoView({ locale }: { locale: Locale }) {
                 <p><b>{d.whatsapp.title}</b> {d.whatsapp.sub}</p>
                 <WhatsAppButton label={d.whatsapp.cta} message={d.whatsapp.message} />
               </div>
-              <DemoForm f={d.form} locale={locale} types={c.contact.types} />
+              <PreviewForm f={d.form} locale={locale} types={c.contact.types} />
             </div>
           </div>
+          <section className="zv-pv-more" aria-labelledby="examples-h">
+            <div className="zv-pv-more-head">
+              <h2 id="examples-h" className="zv-h3">{d.examples.title}</h2>
+              <p className="zv-pv-label">{d.examples.label}</p>
+            </div>
+            <div className="zv-pv-row">
+              {d.examples.more.map(k => {
+                const x = c.concepts.find(y => y.key === k)!
+                return (
+                  <figure key={k}>
+                    <PhoneExample k={k} c={c} locale={locale} lazy />
+                    <figcaption><b>{x.name}</b> {x.kind}</figcaption>
+                  </figure>
+                )
+              })}
+            </div>
+          </section>
           <div className="zv-demo-more">
             <h2 className="zv-label zv-demo-steps-h">{d.stepsTitle}</h2>
             <ol className="zv-demo-steps">

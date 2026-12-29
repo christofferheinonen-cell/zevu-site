@@ -57,7 +57,7 @@ export function LegalNoticeEs() {
 export function PrivacyEs() {
   return (
     <>
-      <p>Esta política explica cómo tratamos los datos personales cuando visitas zevu.cc, solicitas una demo gratuita, nos envías una consulta o te conviertes en cliente. Se facilita en cumplimiento del artículo 13 del Reglamento (UE) 2016/679, General de Protección de Datos (RGPD), y de la Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD).</p>
+      <p>Esta política explica cómo tratamos los datos personales cuando visitas zevu.cc, solicitas una vista previa gratuita de tu web (demo), nos envías una consulta o te conviertes en cliente. Se facilita en cumplimiento del artículo 13 del Reglamento (UE) 2016/679, General de Protección de Datos (RGPD), y de la Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD).</p>
 
       <h2>1. Responsable del tratamiento</h2>
       <Titular />
@@ -68,18 +68,17 @@ export function PrivacyEs() {
       <p>Cuando rellenas un formulario en la página de inicio, en las páginas por sector (restaurantes, bares, cafeterías y otros negocios), en la página de la demo o en la de contacto, en español o en inglés, recibimos:</p>
       <ul>
         <li>tipo de negocio (restaurante, bar, cafetería u otro)</li>
-        <li>tu nombre</li>
+        <li>tu nombre (no se pide en la página de la demo)</li>
         <li>nombre del negocio</li>
-        <li>correo electrónico</li>
-        <li>teléfono / WhatsApp (opcional)</li>
-        <li>un enlace a tu web, Instagram o ficha de Google Maps (obligatorio en el formulario de demo, opcional en el de contacto)</li>
-        <li>tu mensaje (opcional)</li>
+        <li>correo electrónico y teléfono / WhatsApp (en la página de la demo, solo el que elijas darnos; en los demás formularios el teléfono es opcional)</li>
+        <li>un enlace a tu web, Instagram o ficha de Google Maps (en la página de la demo puedes escribir tu localidad en su lugar o dejarlo vacío; obligatorio en los formularios de la página de inicio y de las páginas por sector; opcional en el de contacto)</li>
+        <li>tu mensaje (opcional, no se pide en la página de la demo)</li>
         <li>la página desde la que envías el formulario y, si vienes de la sección de precios, el paquete elegido</li>
         <li>la marca de la casilla de la política de privacidad</li>
       </ul>
       <p>Los campos marcados como obligatorios son necesarios para preparar tu demo o responderte. Si no los facilitas, no podremos hacerlo.</p>
       <h3>Información pública de tu negocio</h3>
-      <p>Para preparar tu demo utilizamos la información pública disponible en el enlace que nos envías, como el nombre del local, la carta, el horario y las fotos.</p>
+      <p>Para preparar tu demo utilizamos la información pública disponible en el enlace que nos envías, o que encontramos por el nombre y la localidad de tu negocio, como el nombre del local, la carta, el horario y las fotos.</p>
       <h3>Clientes</h3>
       <p>Si contratas nuestros servicios, tratamos además los datos necesarios para prestarlos y facturarlos: datos de contacto y de facturación, los contenidos que nos envías para tu web y nuestras comunicaciones.</p>
       <h3>Datos técnicos</h3>

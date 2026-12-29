@@ -43,13 +43,13 @@ export default async function LeadsPage() {
                 <tr key={l.id}>
                   <td className="adm-nowrap">{adminDateTime(new Date(l.createdAt))}</td>
                   <td>{l.name || '—'}</td>
-                  <td><a href={`mailto:${l.email}`} className="adm-link">{l.email}</a></td>
+                  <td>{l.email ? <a href={`mailto:${l.email}`} className="adm-link">{l.email}</a> : '—'}</td>
                   <td className="adm-nowrap">{l.phone || '—'}</td>
                   <td>{l.company || '—'}</td>
                   <td>{l.industry || '—'}</td>
                   <td style={{ minWidth: 240, whiteSpace: 'pre-wrap' }}>{l.message || '—'}</td>
                   <td className="adm-nowrap">{l.source || '—'}</td>
-                  <td className="adm-nowrap"><DeleteLead id={l.id} name={l.name || l.email} /></td>
+                  <td className="adm-nowrap"><DeleteLead id={l.id} name={l.name || l.company || l.email || l.phone} /></td>
                 </tr>
               ))}
             </tbody>

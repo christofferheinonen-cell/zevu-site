@@ -17,6 +17,8 @@ const PREVIEW_HEADERS = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  // Vercel's "production" or "preview", for lib/seo.ts. Empty in local builds.
+  env: { NEXT_PUBLIC_DEPLOY_ENV: process.env.VERCEL_ENV ?? '' },
   async headers() {
     return [
       { source: '/:path*', headers: SECURITY_HEADERS },

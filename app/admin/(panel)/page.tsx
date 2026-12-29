@@ -63,7 +63,7 @@ export default async function AdminHome() {
             <ul className="adm-list">
               {leads.slice(0, 5).map(l => (
                 <li key={l.id}>
-                  <span className="adm-list-title">{l.name || l.email}{l.company ? ` · ${l.company}` : ''}</span>
+                  <span className="adm-list-title">{[l.name || l.email || l.phone, l.company].filter(Boolean).join(' · ')}</span>
                   <span className="adm-list-meta">{adminDateTime(new Date(l.createdAt))}</span>
                 </li>
               ))}
