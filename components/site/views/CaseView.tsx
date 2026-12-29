@@ -2,7 +2,7 @@ import JsonLd from '@/components/JsonLd'
 import Block from '@/components/site/work/Blocks'
 import Closing from '@/components/site/work/Closing'
 import Photo from '@/components/site/work/Photo'
-import { bodoni } from '@/lib/fonts-bodoni'
+import { bodoni, bodoniItalic } from '@/lib/fonts-bodoni'
 import { getContent, pathFor, type Locale } from '@/lib/content'
 import { CASES, WORK_PATHS, WORK_UI, casePath, shareImage, type CaseStudy } from '@/lib/content/work'
 import { BUSINESS_ID } from '@/lib/business'
@@ -42,7 +42,7 @@ export default function CaseView({ locale, study }: { locale: Locale; study: Cas
 
   return (
     <article
-      className={`zw zw--${study.slug} ${bodoni.variable}`}
+      className={`zw zw--${study.slug} ${bodoni.variable} ${bodoniItalic.variable}`}
       style={{
         ['--deep' as string]: k.deep, ['--light' as string]: k.light, ['--mid' as string]: k.mid,
         ['--card' as string]: k.card, ['--text' as string]: k.text, ['--name' as string]: k.name,
@@ -51,7 +51,7 @@ export default function CaseView({ locale, study }: { locale: Locale; study: Cas
       {ld.map((d, i) => <JsonLd key={i} data={d} />)}
 
       <header className="zw-hero">
-        <Photo p={x.hero} sizes="(max-width: 760px) 120vw, 100vw" eager />
+        <Photo p={x.hero} sizes="(max-width: 760px) 110vw, 100vw" eager />
         <div className="zw-shade" style={{ background: study.shade.hero }} />
         <h1 className="zw-bodoni" lang="es">{study.name}</h1>
         <p className="zw-hero-foot"><span>{x.kind}</span> <span>{t.concept}</span></p>

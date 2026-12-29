@@ -111,9 +111,9 @@ export const WORK_UI: Record<Locale, WorkUi> = {
   },
 }
 
-const ondinaHero = { file: 'ondina', widths: [800, 1333], width: 1333, height: 2000, pos: '50% 24%', posPhone: '50% 57%', saturate: 0.88 }
+const ondinaHero = { file: 'ondina', widths: [800, 1000, 1333], width: 1333, height: 2000, pos: '50% 24%', posPhone: '50% 57%', saturate: 0.88 }
 const ondinaTerrace = { file: 'ondina-terrace', widths: [800, 1600], width: 1600, height: 2000, pos: '50% 58%', saturate: 0.88 }
-const raizHero = { file: 'raiz', widths: [800, 1333], width: 1333, height: 2000, pos: '50% 52%' }
+const raizHero = { file: 'raiz', widths: [800, 1000, 1333], width: 1333, height: 2000, pos: '50% 52%' }
 
 const dishes = {
   sardines: ['Sardines', 'Espeto de sardinas', 9],
