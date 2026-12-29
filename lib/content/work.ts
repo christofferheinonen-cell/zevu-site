@@ -9,7 +9,7 @@ import type { ConceptKey, Locale } from './types'
  */
 
 export interface WorkPhoto {
-  /** File name in public/work without "-<width>.webp". `widths` lists the files that exist, smallest first. */
+  /** File name in public/work without "-<width>.avif" and "-<width>.webp" (both are needed). `widths` lists the sizes that exist, smallest first. */
   file: string
   widths: number[]
   width: number
