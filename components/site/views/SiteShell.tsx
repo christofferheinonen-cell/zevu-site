@@ -5,6 +5,7 @@ import Reveal from '@/components/site/Reveal'
 import JsonLd from '@/components/JsonLd'
 import { fraunces, interTight } from '@/lib/fonts'
 import { getContent, pathFor, type Locale } from '@/lib/content'
+import { CASES, WORK_PATHS, WORK_UI, casePath } from '@/lib/content/work'
 import { SITE_URL, SITE_NAME, CONTACT_EMAIL, GA_MEASUREMENT_ID, META_PIXEL_ID, OWNER, absoluteUrl } from '@/lib/seo'
 import { BUSINESS_DESCRIPTION, BUSINESS_ID, PROFILES } from '@/lib/business'
 import '@/app/site.css'
@@ -43,7 +44,11 @@ export default function SiteShell({ locale, children }: { locale: Locale; childr
       <JsonLd data={organizationLd} />
       <JsonLd data={websiteLd} />
       <a href="#main" className="zv-skip">{c.nav.skip}</a>
-      <SiteNav locale={locale} />
+      <SiteNav
+        locale={locale}
+        work={{ href: WORK_PATHS[locale], label: WORK_UI[locale].nav }}
+        overPhoto={CASES.map(x => casePath(locale, x.slug))}
+      />
       <main id="main">{children}</main>
       <Footer c={c} />
       <Reveal />

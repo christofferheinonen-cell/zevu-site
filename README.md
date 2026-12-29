@@ -9,6 +9,7 @@ Website studio for restaurants, bars and coffee shops in Spain. Next.js (App Rou
 | `lib/content/en.ts`, `lib/content/es.ts` | All site copy, one file per language, sharing one type. Change prices and wording in both. |
 | `app/(en)/…` | English pages at the root: `/`, `/restaurants`, `/bars`, `/coffee-shops`, `/other-businesses`, `/blog`, `/contact` |
 | `app/(es)/es/…` | Spanish pages: `/es`, `/es/restaurantes`, `/es/bares`, `/es/cafeterias`, `/es/otros-negocios`, `/es/blog`, `/es/contacto` |
+| `lib/content/work.ts` | Case studies at `/work` and `/es/proyectos`. Add one by adding an entry here and its images in `public/work/`. |
 | `components/site/views/` | Page layouts shared by both languages |
 | `lib/articles/` | Blog articles: model, storage, SEO checklist |
 | `lib/articles/seed/` | Articles shipped in code (one EN + ES pair per file) |

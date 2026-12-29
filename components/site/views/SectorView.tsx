@@ -11,6 +11,7 @@ import { getContent, pathFor, type Locale, type Sector } from '@/lib/content'
 import { sectorGuides } from '@/lib/articles/guides'
 import { demoPath } from '@/lib/content/demo'
 import { MALAGA } from '@/lib/content/malaga'
+import { SECTOR_CASE, casePath } from '@/lib/content/work'
 import { businessRef } from '@/lib/business'
 import { absoluteUrl } from '@/lib/seo'
 
@@ -22,6 +23,7 @@ export default async function SectorView({ locale, sector: s }: { locale: Locale
   const guides = await sectorGuides(locale, s.key)
   const home = pathFor(locale, 'home')
   const url = absoluteUrl(pathFor(locale, s.key))
+  const example = SECTOR_CASE[locale][s.key]
 
   const ld = [
     {
@@ -116,6 +118,11 @@ export default async function SectorView({ locale, sector: s }: { locale: Locale
               </div>
             ))}
           </div>
+          {example ? (
+            <p className="zv-lede" style={{ marginTop: 40 }} data-rv="">
+              {example.before}<Link href={casePath(locale, example.slug)} style={{ textDecoration: 'underline', textUnderlineOffset: 4 }}>{example.text}</Link>{example.after}
+            </p>
+          ) : null}
           {s.key === 'restaurants' ? (
             <p className="zv-lede" style={{ marginTop: 40 }} data-rv="">
               {MALAGA[locale].link.before} <Link href={MALAGA[locale].path} style={{ textDecoration: 'underline', textUnderlineOffset: 4 }}>{MALAGA[locale].link.text}</Link>.

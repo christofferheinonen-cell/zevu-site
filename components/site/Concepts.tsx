@@ -1,4 +1,8 @@
+import Link from 'next/link'
 import type { ConceptKey, SiteContent } from '@/lib/content'
+import { RAIZ_LINE, RAIZ_WINES, WORK_UI, caseForConcept, casePath } from '@/lib/content/work'
+import { bodoniLazy } from '@/lib/fonts-bodoni-lazy'
+import { Arrow } from './Icons'
 import Tilt from './Tilt'
 import { SpainTime } from './Clock'
 
@@ -94,34 +98,24 @@ function Almendro() {
   )
 }
 
+/* The same name, label line, colours and wines as the case study at /work/raiz. */
 function Raiz() {
-  const wines = [
-    { n: 'Xarel·lo brisat', r: 'Penedès', m: [3, 4, 1] },
-    { n: 'Garnacha de pie franco', r: 'Gredos', m: [4, 2, 0] },
-    { n: 'Ancestral rosado', r: 'Jumilla', m: [2, 3, 5] },
-  ]
   return (
-    <div className="c-rz">
-      <div className="c-rz-side" aria-hidden="true">RAÍZ</div>
-      <div className="c-rz-stain" aria-hidden="true" />
-      <div className="c-rz-body">
-        <div className="c-rz-top"><span>Vino natural · Barrio</span><span>Abierto 18–01</span></div>
-        <div className="c-rz-label">
-          <span className="c-rz-small">Cosecha 2026 · Embotellado en origen</span>
-          <div className="c-rz-h">Wine with<br /><em>dirt</em> on it.</div>
-          <span className="c-rz-small">No sulphites added · Lots of opinions</span>
-        </div>
-        <div className="c-rz-list">
-          <div className="c-rz-key"><span /><span>Body</span><span>Funk</span><span>Fizz</span></div>
-          {wines.map(w => (
-            <div key={w.n} className="c-rz-wine">
-              <span><b>{w.n}</b> {w.r}</span>
-              {w.m.map((v, i) => (
-                <span key={i} className="c-rz-meter">{[0, 1, 2, 3, 4].map(d => <i key={d} className={d < v ? 'on' : ''} />)}</span>
-              ))}
-            </div>
-          ))}
-        </div>
+    <div className={`c-rz ${bodoniLazy.variable}`}>
+      <div className="c-rz-top">
+        <div className="c-rz-name">Raíz</div>
+        <div className="c-rz-h">{RAIZ_LINE[0]}<em>{RAIZ_LINE[1]}</em>{RAIZ_LINE[2]}</div>
+      </div>
+      <div className="c-rz-list">
+        <div className="c-rz-key"><span /><span>Body</span><span>Funk</span><span>Fizz</span></div>
+        {RAIZ_WINES.map(w => (
+          <div key={w.name} className="c-rz-wine">
+            <span><b>{w.name}</b> {w.region}</span>
+            {w.scores.map((v, i) => (
+              <span key={i} className="c-rz-meter">{[0, 1, 2, 3, 4].map(d => <i key={d} className={d < v ? 'on' : ''} />)}</span>
+            ))}
+          </div>
+        ))}
       </div>
     </div>
   )
@@ -197,9 +191,13 @@ export function ConceptFrame({ k, c }: { k: ConceptKey; c: SiteContent }) {
 export default function Concepts({ c }: { c: SiteContent }) {
   return (
     <div className="zv-concepts">
-      {c.concepts.map((x, i) => (
+      {c.concepts.map((x, i) => {
+        const study = caseForConcept(x.key)
+        const href = study && casePath(c.locale, study.slug)
+        const frame = <ConceptFrame k={x.key} c={c} />
+        return (
         <article key={x.key} className={`zv-concept zv-concept--${i}`}>
-          <div data-rv=""><ConceptFrame k={x.key} c={c} /></div>
+          <div data-rv="">{href ? <Link href={href} tabIndex={-1} aria-hidden="true">{frame}</Link> : frame}</div>
           <div className="zv-concept-meta" data-rv="" style={{ ['--d' as string]: 120 }}>
             <div className="zv-concept-line">
               <span className="zv-label">0{i + 1}</span>
@@ -210,9 +208,11 @@ export default function Concepts({ c }: { c: SiteContent }) {
             <div className="zv-concept-tags">
               {x.tags.map(t => <span key={t} className="zv-tag">{t}</span>)}
             </div>
+            {href ? <Link href={href} className="zv-link" style={{ marginTop: 14 }}>{WORK_UI[c.locale].cardLink(x.name)} <Arrow size={14} /></Link> : null}
           </div>
         </article>
-      ))}
+        )
+      })}
     </div>
   )
 }

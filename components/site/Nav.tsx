@@ -17,6 +17,8 @@ export interface NavProps {
   t: { start: string; menu: string; close: string; clock: string; home: string; langLabel: string; whatsapp: string }
   /** [en, es] path pairs for the language switcher. */
   pairs: [string, string][]
+  /** Pages that start with a full-width photo: the header sits over it in a light colour until the page is scrolled. */
+  overPhoto?: string[]
 }
 
 function otherLanguagePath(pathname: string, locale: Locale, pairs: [string, string][]) {
@@ -28,7 +30,7 @@ function otherLanguagePath(pathname: string, locale: Locale, pairs: [string, str
   return locale === 'en' ? '/es' : '/'
 }
 
-export default function Nav({ locale, homeHref, contactHref, links, sheetExtra, t, pairs }: NavProps) {
+export default function Nav({ locale, homeHref, contactHref, links, sheetExtra, t, pairs, overPhoto }: NavProps) {
   const pathname = usePathname()
   const [open, setOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
@@ -92,7 +94,7 @@ export default function Nav({ locale, homeHref, contactHref, links, sheetExtra, 
     }
   }, [pathname, locale])
 
-  const cls = ['zv-nav', scrolled && !open && 'is-scrolled', hidden && !open && 'is-hidden'].filter(Boolean).join(' ')
+  const cls = ['zv-nav', scrolled && !open && 'is-scrolled', hidden && !open && 'is-hidden', overPhoto?.includes(pathname) && !scrolled && !open && 'is-over'].filter(Boolean).join(' ')
   const altHref = altFromHead ?? otherLanguagePath(pathname, locale, pairs)
 
   const lang = (

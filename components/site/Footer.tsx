@@ -4,6 +4,7 @@ import { CookieSettingsButton } from './CookieConsent'
 import { WhatsAppLink } from './WhatsApp'
 import { CONTACT_EMAIL, PHONE_DISPLAY, WHATSAPP_NUMBER } from '@/lib/seo'
 import { PATH_PAIRS, pathFor, type SiteContent } from '@/lib/content'
+import { WORK_PATHS, WORK_UI } from '@/lib/content/work'
 import { LEGAL_UI, legalPath } from '@/lib/content/legal'
 
 export default function Footer({ c }: { c: SiteContent }) {
@@ -31,7 +32,7 @@ export default function Footer({ c }: { c: SiteContent }) {
           <div>
             <h4>{c.footer.studio}</h4>
             <ul>
-              <li><Link href={anchor('work')}>{c.nav.links.work}</Link></li>
+              <li><Link href={WORK_PATHS[c.locale]}>{WORK_UI[c.locale].nav}</Link></li>
               <li><Link href={anchor('prices')}>{c.nav.links.prices}</Link></li>
               <li><Link href={anchor('process')}>{c.footer.process}</Link></li>
               <li><Link href={pathFor(c.locale, 'blog')}>{c.blog.nav}</Link></li>
