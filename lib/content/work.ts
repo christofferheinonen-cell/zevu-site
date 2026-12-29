@@ -104,8 +104,8 @@ export const WORK_UI: Record<Locale, WorkUi> = {
     next: 'Siguiente',
     end: {
       title: 'El tuyo existe.',
-      body: 'Háblanos de tu local y verás una propuesta de su nueva web en menos de 24 horas. Solo pagas si quieres quedártela.',
-      cta: 'Quiero mi propuesta gratis',
+      body: 'Háblanos de tu local y verás una vista previa de su nueva web en menos de 24 horas. Solo pagas si quieres quedártela.',
+      cta: 'Quiero mi vista previa gratis',
     },
     cardLink: name => `Ver el concepto de ${name}`,
   },
