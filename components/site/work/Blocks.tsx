@@ -1,3 +1,6 @@
+import Link from 'next/link'
+import type { Locale } from '@/lib/content'
+import { sitePath } from '@/lib/content/concepts/shared'
 import type { CaseStudy, WorkBlock } from '@/lib/content/work'
 import Photo from './Photo'
 
@@ -97,12 +100,36 @@ function Scores({ b }: { b: Of<'scores'> }) {
   )
 }
 
-export default function Block({ b, study }: { b: WorkBlock; study: CaseStudy }) {
+function Website({ b, href }: { b: Of<'website'>; href: string }) {
+  return (
+    <section className="zw-pad zw-site">
+      <div className="zw-site-head">
+        <h2 className="zw-bodoni zw-h2">{b.title}</h2>
+        <div>
+          <p className="zw-text">{b.body}</p>
+          <Link href={href} className="zw-btn zw-btn--own">{b.cta}</Link>
+        </div>
+      </div>
+      <Link href={href} className="zw-shot zw-shot--desktop" tabIndex={-1}><Photo p={b.desktop} sizes="(max-width: 1440px) 92vw, 1312px" /></Link>
+      <div className="zw-site-more">
+        <div className="zw-shot zw-shot--phone"><Photo p={b.phone} sizes="(max-width: 760px) 70vw, 340px" /></div>
+        <div>
+          <div className="zw-shot" style={{ aspectRatio: `${b.detail.width} / ${b.detail.height}` }}><Photo p={b.detail} sizes="(max-width: 760px) 92vw, 860px" /></div>
+          <h3 className="zw-bodoni">{b.detailTitle}</h3>
+          <p className="zw-text">{b.detailBody}</p>
+        </div>
+      </div>
+    </section>
+  )
+}
+
+export default function Block({ b, study, locale }: { b: WorkBlock; study: CaseStudy; locale: Locale }) {
   switch (b.type) {
     case 'lockup': return <Lockup b={b} />
     case 'label': return <Label b={b} name={study.name} />
     case 'menu': return <Menu b={b} name={study.name} />
     case 'scores': return <Scores b={b} />
+    case 'website': return <Website b={b} href={sitePath(locale, study.slug)} />
     case 'photo': return <div className="zw-photo"><Photo p={b.photo} sizes="100vw" /></div>
   }
 }

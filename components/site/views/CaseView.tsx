@@ -64,7 +64,7 @@ export default function CaseView({ locale, study }: { locale: Locale; study: Cas
         <p className="zw-bodoni zw-answer">{x.answer}</p>
       </section>
 
-      {x.blocks.map((b, i) => <Block key={i} b={b} study={study} />)}
+      {x.blocks.map((b, i) => <Block key={i} b={b} study={study} locale={locale} />)}
 
       <section className="zw-pad zw-own" aria-labelledby="own-h">
         <h2 id="own-h" className="zw-bodoni zw-h2">{t.takeawaysTitle}</h2>

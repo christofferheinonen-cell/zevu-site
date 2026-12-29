@@ -40,6 +40,19 @@
 .zw-facts dt { opacity: 0.72; }
 .zw-answer { font-size: clamp(31px, 3.61vw, 52px); line-height: 1.16; max-width: 20em; font-variation-settings: 'opsz' 14; }
 
+/* The concept website: plain screenshots, no browser frames */
+.zw-site { background: color-mix(in srgb, var(--mid) 42%, var(--paper)); color: var(--deep); }
+.zw-site-head { display: grid; grid-template-columns: 1fr 1fr; gap: 32px 64px; align-items: end; margin-bottom: 64px; }
+.zw-site-head .zw-text { margin-top: 0; }
+.zw-btn.zw-btn--own { margin-top: 26px; background: var(--deep); color: var(--light); }
+.zw-btn.zw-btn--own:hover { background: var(--ink); }
+.zw-shot { position: relative; display: block; overflow: hidden; box-shadow: 0 2px 3px #0002, 0 26px 50px #5a432026; }
+.zw-shot--desktop { aspect-ratio: 1440 / 900; }
+.zw-site-more { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 860px); justify-content: space-between; gap: 64px; margin-top: 64px; }
+.zw-shot--phone { aspect-ratio: 390 / 780; }
+.zw-site-more h3 { margin-top: 30px; font-size: 38px; font-variation-settings: 'opsz' 14; }
+.zw-site-more h3 + .zw-text { margin-top: 10px; }
+
 /* Colour blocks */
 .zw-deep { background: var(--deep); color: var(--light); }
 .zw-mid { background: var(--mid); color: var(--deep); }
@@ -136,6 +149,11 @@ main:has(.zw) + .zv-foot { border-top: 1px solid rgba(251, 248, 242, 0.14); }
   .zw-half, .zw-half--card { padding: 72px 20px; }
   .zw-answer { font-size: 31px; }
   .zw-h2 { font-size: 42px; }
+  .zw-site-head, .zw-site-more { grid-template-columns: minmax(0, 1fr); gap: 24px; margin-bottom: 0; }
+  .zw-site-more { gap: 48px; margin-top: 40px; }
+  .zw-shot--desktop { margin-top: 40px; }
+  .zw-shot--phone { width: 74%; justify-self: center; }
+  .zw-site-more h3 { font-size: 32px; }
   .zw-lockup { padding: 0 20px 56px; font-size: min(56vw, 400px); }
   .zw-card { padding: 40px 28px 44px; }
   .zw-label { max-width: 430px; padding: 46px 44px; }

@@ -40,6 +40,8 @@ export type WorkBlock =
   /** A list scored from 0 to 5. */
   | { type: 'scores'; title: string; body: string; columns: [string, string, string, string, string]; outOf: string; wines: Wine[] }
   | { type: 'photo'; photo: WorkPhoto }
+  /** The working concept website: a wide screenshot, then a phone and a detail. */
+  | { type: 'website'; title: string; body: string; cta: string; desktop: WorkPhoto; phone: WorkPhoto; detail: WorkPhoto; detailTitle: string; detailBody: string }
 
 export interface CaseCopy {
   meta: { title: string; description: string }
@@ -121,6 +123,15 @@ const ondinaHero = { file: 'ondina', widths: [800, 1000, 1333], width: 1333, hei
 const ondinaTerrace = { file: 'ondina-terrace', widths: [800, 1600], width: 1600, height: 2000, pos: '50% 58%', saturate: 0.88 }
 const raizHero = { file: 'raiz', widths: [800, 1000, 1333], width: 1333, height: 2000, pos: '50% 52%' }
 
+const shots = (name: string, locale: Locale, alts: [string, string, string]) => {
+  const shot = (part: string, widths: number[], width: number, height: number, alt: string): WorkPhoto => ({ file: `${name}-site-${part}-${locale}`, widths, width, height, pos: '50% 0%', alt })
+  return {
+    desktop: shot('desktop', [900, 1440, 2160], 1440, 900, alts[0]),
+    phone: shot('phone', [390, 780], 390, 780, alts[1]),
+    detail: shot('detail', [700, 1400], 1400, name === 'ondina' ? 719 : 1000, alts[2]),
+  }
+}
+
 const ondinaRows: LockupRow[] = [
   { letters: 'On', kern: [-0.03], x: 0, y: 0 },
   { letters: 'di', kern: [-0.055], x: -0.005, y: 0.13 },
@@ -176,6 +187,15 @@ export const CASES: CaseStudy[] = [
         cardPos: '50% 60%',
         blocks: [
           {
+            type: 'website',
+            title: 'A website that sells the front row',
+            body: 'It opens the way you would see the place from above. Then it lets you book it: guests pick their own umbrella on a plan of the beach, for the day and the hours they want.',
+            cta: 'Open the Ondina website',
+            ...shots('ondina', 'en', ['The Ondina website on a computer: the name set in the water of an aerial beach photo', 'The Ondina website on a phone', 'Beach plan with open umbrellas that are free, folded ones that are taken, and the chosen one in orange']),
+            detailTitle: 'The plan is the booking form',
+            detailBody: 'Open umbrellas are free, folded ones are taken. Guests see what they are paying for, so a front-row price needs no explaining.',
+          },
+          {
             type: 'lockup',
             title: 'One name, one colour, one short menu',
             body: 'The name is drawn large enough to read from the sand. The green comes from deep water, not from a palette of summer colours. Everything else stays quiet, so the photos of the place do the work.',
@@ -206,6 +226,15 @@ export const CASES: CaseStudy[] = [
         hero: { ...ondinaHero, alt: 'Barra de playa bajo techos de paja, con tres taburetes trenzados y el mar al fondo' },
         cardPos: '50% 60%',
         blocks: [
+          {
+            type: 'website',
+            title: 'Una web que vende la primera fila',
+            body: 'Se abre como verías el sitio desde arriba. Y luego te deja reservarlo: cada cliente elige su sombrilla en un plano de la playa, para el día y las horas que quiera.',
+            cta: 'Abrir la web de Ondina',
+            ...shots('ondina', 'es', ['La web de Ondina en un ordenador: el nombre sobre el agua en una foto aérea de la playa', 'La web de Ondina en un móvil', 'Plano de la playa con sombrillas abiertas si están libres, cerradas si están ocupadas y la elegida en naranja']),
+            detailTitle: 'El plano es el formulario de reserva',
+            detailBody: 'Las sombrillas abiertas están libres; las cerradas, ocupadas. El cliente ve lo que paga, así que el precio de la primera fila se explica solo.',
+          },
           {
             type: 'lockup',
             title: 'Un nombre, un color y una carta corta',
@@ -250,6 +279,15 @@ export const CASES: CaseStudy[] = [
         cardPos: '50% 55%',
         blocks: [
           {
+            type: 'website',
+            title: 'Set three dials, get a bottle',
+            body: 'The website asks what you feel like, not what you know. Guests set body, funk and fizz, and the closest bottle comes up, standing in the soil its grapes grew in.',
+            cta: 'Open the Raíz website',
+            ...shots('raiz', 'en', ['The Raíz website on a computer: three dials beside a wine bottle standing in granite soil', 'The Raíz website on a phone', 'The wine list, sorted by fizz, with body, funk and fizz scores for each wine']),
+            detailTitle: 'The list sorts itself',
+            detailBody: 'Eight wines, sorted by whatever matters to the person reading. Tap one and its bottle comes up.',
+          },
+          {
             type: 'label',
             title: 'Wine with dirt on it',
             body: 'Raíz means root. The label, the list and the website share one deep wine red and one gold, like a bottle seen in low light.',
@@ -282,6 +320,15 @@ export const CASES: CaseStudy[] = [
         hero: { ...raizHero, alt: 'Bar en penumbra con bombillas cálidas, una barra iluminada de azulejos rojos y crema y un cliente sentado delante' },
         cardPos: '50% 55%',
         blocks: [
+          {
+            type: 'website',
+            title: 'Tres puntuaciones y sale tu botella',
+            body: 'La web pregunta qué te apetece, no cuánto sabes. El cliente marca cuerpo, funk y burbuja, y aparece la botella más cercana, plantada en el suelo donde crecieron sus uvas.',
+            cta: 'Abrir la web de Raíz',
+            ...shots('raiz', 'es', ['La web de Raíz en un ordenador: tres puntuaciones junto a una botella plantada en suelo de granito', 'La web de Raíz en un móvil', 'La carta de vinos ordenada por burbuja, con las puntuaciones de cada vino']),
+            detailTitle: 'La carta se ordena sola',
+            detailBody: 'Ocho vinos, ordenados por lo que le importa a quien lee. Toca uno y aparece su botella.',
+          },
           {
             type: 'label',
             title: 'Vino con tierra',
