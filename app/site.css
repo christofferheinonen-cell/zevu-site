@@ -543,13 +543,30 @@ body:has(.zv)::before { display: none; }
 }
 
 /* ---------- Blog ---------- */
-/* Covers: a flat colour and the topic in black. Orange only for the lead article on the blog page. */
+/* Covers: a drawing on a flat colour, or the topic in black if there is none. An orange background only for the lead article on the blog page. */
 .zv-cover { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; background: var(--grey); color: var(--ink); object-fit: cover; }
 .zv-feature .zv-cover { background: var(--accent); }
 .zv-cover--sm { aspect-ratio: 4 / 3; }
 .zv-cover-label { position: absolute; left: 6%; top: 8%; font-size: 16px; }
 .zv-cover-kw { position: absolute; left: 6%; right: 6%; bottom: 8%; font-weight: 500; font-size: clamp(24px, 3.4vw, 48px); line-height: 0.92; letter-spacing: -0.05em; }
 .zv-cover--sm .zv-cover-kw { font-size: clamp(20px, 2vw, 28px); }
+.zv-art { position: absolute; inset: 0; width: 100%; height: 100%; --on-bg: var(--accent); --on-bg-k: var(--accent); --bg: var(--grey); }
+.zv-feature .zv-art { --on-bg: #fff; --on-bg-k: var(--ink); --bg: var(--accent); }
+.zv-art .k { fill: var(--ink); }
+.zv-art .w { fill: #fff; }
+.zv-art .g { fill: #cfcfc9; }
+.zv-art .dim { fill: #5c5c58; }
+.zv-art .o { fill: var(--accent); }
+.zv-art .ob { fill: var(--on-bg); }
+.zv-art .obk { fill: var(--on-bg-k); }
+.zv-art .hole { fill: var(--bg); }
+.zv-art .sk, .zv-art .sw, .zv-art .so, .zv-art .sob, .zv-art .ring { fill: none; }
+.zv-art .sk { stroke: var(--ink); }
+.zv-art .sw { stroke: #fff; }
+.zv-art .so { stroke: var(--accent); }
+.zv-art .sob { stroke: var(--on-bg); }
+.zv-art .ring { stroke: #cfcfc9; stroke-width: 2; }
+.zv-art .t { font-size: 50px; font-weight: 600; text-anchor: middle; }
 
 .zv-bhero { padding: 160px 0 56px; }
 .zv-bhero h1 { font-size: clamp(56px, 9vw, 150px); margin-top: 28px; }

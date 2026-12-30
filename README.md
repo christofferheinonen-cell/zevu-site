@@ -31,6 +31,9 @@ Each article has a language, a translation group (links the EN and ES versions f
 language switch), a sector, a focus keyword, SEO title and description, and FAQs (marked up as
 FAQPage). The editor scores each article against an on-page SEO checklist (`lib/articles/seo.ts`).
 
+Covers are drawings in `components/site/ArticleArt.tsx`, one per translation group. An article without one shows its focus
+keyword on a flat colour, and a cover photo set in the admin replaces both.
+
 The "Keep reading" block and the guides on the service pages are hand-set in `lib/articles/related.ts`. Add new
 articles there, and keep every article in at least two other articles' lists.
 
