@@ -1,7 +1,7 @@
 import { getContent } from './index'
 import type { ConceptKey, Locale, QA } from './types'
 
-/** Wording shared by the local pages (Málaga, Costa Blanca, Mallorca). The pages themselves are listed in areas.ts. */
+/** Wording shared by the local pages (Málaga, Costa del Sol, Costa Blanca, Mallorca). The pages themselves are listed in areas.ts. */
 
 /** Text, or text with a link to the INE table in the middle: before, link text, after. */
 export type SourcedText = string | [string, string, string]

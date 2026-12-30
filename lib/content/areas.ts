@@ -1,11 +1,12 @@
 import type { AreaContent } from './area-shared'
 import { MALAGA } from './malaga'
+import { COSTA_DEL_SOL } from './costa-del-sol'
 import { COSTA_BLANCA } from './costa-blanca'
 import { MALLORCA } from './mallorca'
 import type { Locale } from './types'
 
 /** The local pages, in the order they are listed in the footer. */
-export type AreaKey = 'malaga' | 'costa-blanca' | 'mallorca'
+export type AreaKey = 'malaga' | 'costa-del-sol' | 'costa-blanca' | 'mallorca'
 
 export interface Area {
   key: AreaKey
@@ -18,6 +19,7 @@ export interface Area {
 
 export const AREAS: Area[] = [
   { key: 'malaga', schema: { '@type': 'City', name: 'Málaga' }, inArea: { en: 'in Málaga', es: 'en Málaga' }, content: MALAGA },
+  { key: 'costa-del-sol', schema: { '@type': 'Place', name: 'Costa del Sol' }, inArea: { en: 'on the Costa del Sol', es: 'en la Costa del Sol' }, content: COSTA_DEL_SOL },
   { key: 'costa-blanca', schema: { '@type': 'Place', name: 'Costa Blanca' }, inArea: { en: 'on the Costa Blanca', es: 'en la Costa Blanca' }, content: COSTA_BLANCA },
   { key: 'mallorca', schema: { '@type': 'Place', name: 'Mallorca' }, inArea: { en: 'in Mallorca', es: 'en Mallorca' }, content: MALLORCA },
 ]
