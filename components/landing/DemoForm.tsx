@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from 'react'
 import type { Locale, SiteContent } from '@/lib/content'
 import { LEGAL_UI } from '@/lib/content/legal'
+import { adLabel } from '@/components/AdLabel'
 import FormDone from '@/components/site/FormDone'
 import FormPrivacy from '@/components/site/FormPrivacy'
 import type { DemoContent } from '@/lib/content/demo'
@@ -67,6 +68,7 @@ export default function DemoForm({ f, locale, types, defaultType, headingId = 'd
           website_hp: get('website_hp'),
           demo: true,
           privacy: true,
+          ...adLabel(),
         }),
       })
       if (res.status === 429) throw new Error('rate')

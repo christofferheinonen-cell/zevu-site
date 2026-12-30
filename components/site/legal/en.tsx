@@ -75,6 +75,7 @@ export function PrivacyEn() {
         <li>a link to your website, Instagram or Google Maps listing (on the demo page you can write your town instead, or leave it empty; required on the homepage and sector page forms; optional on the contact form)</li>
         <li>your message (optional, not asked on the demo page)</li>
         <li>the page you sent the form from and, if you came from the prices section, the package you picked</li>
+        <li>if you arrived from one of our ads or another link we have labelled, the label in that link: where the link was placed, the campaign and the name of the ad. We use it to understand which ads work. It is the same for everyone who clicks that link, and we do not store it on your device</li>
         <li>that you ticked the privacy policy checkbox</li>
       </ul>
       <p>Fields marked as required are needed to prepare your demo or reply to you. Without them we cannot do so.</p>

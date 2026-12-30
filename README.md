@@ -102,6 +102,11 @@ With marketing consent the Meta Pixel gets `Lead` for a demo form and `Contact` 
 plus the custom event `Enquiry` for both, so ads can optimise for the two together. `/admin/analytics` shows it by channel, landing page and
 conversion page, together with any other event marked as a key event in GA4.
 
+Our ad links carry a label (`utm_source`, `utm_medium`, `utm_campaign`, `utm_content`). `components/AdLabel.tsx` reads it
+on the first page load and every form sends it to `/api/leads`, with or without cookie consent, so it must stay in memory
+only: no cookies, no browser storage. The notification email and `/admin/leads` show it as "Came from" (`lib/utm.ts`).
+Values may only hold letters, numbers, `_`, `-` and `.`, up to 100 characters; others are dropped. New ads need no code change.
+
 ## Develop
 
 ```bash

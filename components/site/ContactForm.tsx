@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from 'react'
 import type { Locale, SiteContent } from '@/lib/content'
 import { LEGAL_UI } from '@/lib/content/legal'
+import { adLabel } from '@/components/AdLabel'
 import { trackGaLead } from '@/lib/ga'
 import FormDone from './FormDone'
 import FormPrivacy from './FormPrivacy'
@@ -56,6 +57,7 @@ export default function ContactForm({ t, locale, defaultType, pkg }: { t: SiteCo
           message,
           website_hp: fd.get('website_hp'),
           privacy: true,
+          ...adLabel(),
         }),
       })
       if (res.status === 429) throw new Error('rate')

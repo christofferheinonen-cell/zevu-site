@@ -1,6 +1,7 @@
 import DeleteLead from '@/components/admin/DeleteLead'
 import { getLeadsSafe } from '@/lib/leads'
 import { adminDateTime } from '@/lib/admin-format'
+import { cameFrom } from '@/lib/utm'
 
 export const dynamic = 'force-dynamic'
 
@@ -35,6 +36,7 @@ export default async function LeadsPage() {
                 <th>Type</th>
                 <th>Message</th>
                 <th>Source</th>
+                <th>Came from</th>
                 <th aria-label="Actions" />
               </tr>
             </thead>
@@ -49,6 +51,7 @@ export default async function LeadsPage() {
                   <td>{l.industry || '—'}</td>
                   <td style={{ minWidth: 240, whiteSpace: 'pre-wrap' }}>{l.message || '—'}</td>
                   <td className="adm-nowrap">{l.source || '—'}</td>
+                  <td>{cameFrom(l.utm)}</td>
                   <td className="adm-nowrap"><DeleteLead id={l.id} name={l.name || l.company || l.email || l.phone} /></td>
                 </tr>
               ))}

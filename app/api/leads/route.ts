@@ -4,6 +4,7 @@ import { appendLead, type Lead } from '@/lib/leads'
 import { adminEmail, emailLayout, escapeHtml, sendEmail } from '@/lib/email'
 import { rateLimit } from '@/lib/rate-limit'
 import { clientIp, hashId, sameOrigin } from '@/lib/request'
+import { cameFrom, cleanUtm } from '@/lib/utm'
 
 const clean = (v: unknown, max: number) => String(v ?? '').replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '').trim().slice(0, max)
 
@@ -15,6 +16,7 @@ function notifyEmail(lead: Omit<Lead, 'id' | 'createdAt'>, demo: boolean) {
     ['Business', lead.company],
     ['Type', lead.industry],
     ['Page', lead.source],
+    ['Came from', cameFrom(lead.utm)],
   ]
   const table = rows
     .filter(([, v]) => v)
@@ -79,6 +81,8 @@ export async function POST(req: NextRequest) {
     email,
     phone: preview ? (contact?.phone ?? '') : clean(body.phone, 50),
     message: [clean(body.message, 4000), link ? `Link or town: ${link}` : ''].filter(Boolean).join('\n'),
+    // Untrusted: invalid values are dropped and never reject the enquiry.
+    utm: cleanUtm(body.utm),
   }
 
   // Store and email in parallel. The enquiry counts as received if either works,

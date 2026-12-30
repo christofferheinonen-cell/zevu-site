@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import './globals.css'
+import AdLabel from '@/components/AdLabel'
 import {
   SITE_URL,
   SITE_NAME,
@@ -53,7 +54,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body>{children}</body>
+      <body>
+        {children}
+        <AdLabel />
+      </body>
     </html>
   )
 }

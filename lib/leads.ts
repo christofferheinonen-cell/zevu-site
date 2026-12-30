@@ -4,6 +4,7 @@ import path from 'node:path'
 import crypto from 'node:crypto'
 import { unstable_rethrow } from 'next/navigation'
 import { getRedis } from './redis'
+import type { Utm } from './utm'
 
 export interface Lead {
   id: string
@@ -18,6 +19,8 @@ export interface Lead {
   email: string
   phone: string
   message?: string
+  /** The label of the ad link the visitor arrived from. null: no label. Missing: saved before labels were recorded. */
+  utm?: Utm | null
 }
 
 // Production (Vercel) runs on a read-only filesystem, so leads are stored in

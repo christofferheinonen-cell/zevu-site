@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from 'react'
 import type { Locale, SiteContent } from '@/lib/content'
 import { LEGAL_UI } from '@/lib/content/legal'
+import { adLabel } from '@/components/AdLabel'
 import type { PreviewContent } from '@/lib/content/preview'
 import { parseContact } from '@/lib/contact'
 import FormDone from '@/components/site/FormDone'
@@ -73,6 +74,7 @@ export default function PreviewForm({ f, locale, types }: { f: PreviewContent['f
           website_hp: get('website_hp'),
           demo: true,
           privacy: true,
+          ...adLabel(),
         }),
       })
       if (res.status === 429) throw new Error('rate')
