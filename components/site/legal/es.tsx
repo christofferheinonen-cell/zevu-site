@@ -97,6 +97,7 @@ export function PrivacyEs() {
             <tr><td>Prestar y facturar los servicios contratados</td><td>Ejecución del contrato (art. 6.1.b)</td></tr>
             <tr><td>Llevar la contabilidad y conservar las facturas</td><td>Cumplimiento de obligaciones legales, en particular la normativa contable y tributaria finlandesa (art. 6.1.c)</td></tr>
             <tr><td>Mantener la seguridad del sitio, evitar el spam y el abuso de los formularios, y defendernos frente a reclamaciones</td><td>Interés legítimo en proteger el sitio web y nuestra actividad (art. 6.1.f)</td></tr>
+            <tr><td>Saber qué anuncios nuestros generan consultas, a partir de la etiqueta del enlace desde el que llegaste</td><td>Interés legítimo en conocer qué anuncios funcionan (art. 6.1.f)</td></tr>
             <tr><td>Medir las visitas con Google Analytics</td><td>Tu consentimiento (art. 6.1.a), que puedes retirar en cualquier momento</td></tr>
             <tr><td>Medir y mejorar nuestros anuncios en Facebook e Instagram con el píxel de Meta</td><td>Tu consentimiento (art. 6.1.a), que puedes retirar en cualquier momento</td></tr>
           </tbody>

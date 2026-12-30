@@ -98,6 +98,7 @@ export function PrivacyEn() {
             <tr><td>Delivering and invoicing the services you hire</td><td>Performance of the contract (Art. 6.1.b)</td></tr>
             <tr><td>Keeping accounting records and invoices</td><td>Compliance with legal obligations, in particular Finnish accounting and tax law (Art. 6.1.c)</td></tr>
             <tr><td>Keeping the website secure, preventing spam and abuse of the forms, and defending legal claims</td><td>Our legitimate interest in protecting the website and our business (Art. 6.1.f)</td></tr>
+            <tr><td>Understanding which of our ads lead to enquiries, from the label in the link you arrived from</td><td>Our legitimate interest in knowing which ads work (Art. 6.1.f)</td></tr>
             <tr><td>Measuring visits with Google Analytics</td><td>Your consent (Art. 6.1.a), which you can withdraw at any time</td></tr>
             <tr><td>Measuring and improving our ads on Facebook and Instagram with the Meta Pixel</td><td>Your consent (Art. 6.1.a), which you can withdraw at any time</td></tr>
           </tbody>
