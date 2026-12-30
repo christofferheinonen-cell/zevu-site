@@ -22,8 +22,6 @@ export const CONSENT_KEY = 'zv-consent'
 /** How long a cookie choice is kept before the banner asks again. */
 export const CONSENT_MONTHS = 12
 
-interface BannerOption { name: string; body: string }
-
 export interface LegalUi {
   footer: { title: string; notice: string; privacy: string; cookies: string; settings: string }
   pages: Record<LegalPage, { title: string; metaTitle: string; metaDescription: string; lede: string }>
@@ -32,7 +30,7 @@ export interface LegalUi {
   /** First-layer notice above every form submit button. */
   formNotice: { lead: string; body: string; link: string }
   checkbox: { before: string; link: string; after: string; error: string }
-  banner: { label: string; title: string; body: string; policy: string; accept: string; essentials: string; choose: string; save: string; necessary: BannerOption; analytics: BannerOption; marketing: BannerOption }
+  banner: { label: string; body: string; policy: string; accept: string; decline: string }
 }
 
 export const LEGAL_UI: Record<Locale, LegalUi> = {
@@ -68,16 +66,10 @@ export const LEGAL_UI: Record<Locale, LegalUi> = {
     checkbox: { before: 'I have read and accept the ', link: 'privacy policy', after: '.', error: 'Please confirm you have read the privacy policy.' },
     banner: {
       label: 'Cookie choice',
-      title: 'Cookies',
-      body: 'We’d like to use Google Analytics cookies to count visits and Meta (Facebook, Instagram) cookies to measure and improve our ads. Meta can also use them to personalise the ads you see. Only if you accept.',
+      body: 'We use Google and Meta cookies to count visits and for advertising, including personalised ads.',
       policy: 'Cookie policy',
-      accept: 'Accept all',
-      essentials: 'Essentials only',
-      choose: 'Choose individually',
-      save: 'Save my choice',
-      necessary: { name: 'Essential.', body: 'Remembers your choices. Always on.' },
-      analytics: { name: 'Analytics (Google).', body: 'Counts visits and shows us which pages are useful.' },
-      marketing: { name: 'Marketing (Meta).', body: 'Tells us and Meta which ads lead to visits and preview requests, so we can improve our ads. Meta can also use this to personalise the ads you see.' },
+      accept: 'Accept',
+      decline: 'Decline',
     },
   },
   es: {
@@ -112,16 +104,10 @@ export const LEGAL_UI: Record<Locale, LegalUi> = {
     checkbox: { before: 'He leído y acepto la ', link: 'política de privacidad', after: '.', error: 'Confirma que has leído la política de privacidad.' },
     banner: {
       label: 'Elección de cookies',
-      title: 'Cookies',
-      body: 'Queremos usar cookies de Google Analytics para contar visitas y de Meta (Facebook, Instagram) para medir y mejorar nuestros anuncios. Meta también puede usarlas para personalizar los anuncios que ves. Solo si aceptas.',
+      body: 'Usamos cookies de Google y Meta para contar visitas y para publicidad, incluidos anuncios personalizados.',
       policy: 'Política de cookies',
-      accept: 'Aceptar todo',
-      essentials: 'Solo esenciales',
-      choose: 'Elegir una a una',
-      save: 'Guardar mi elección',
-      necessary: { name: 'Esenciales.', body: 'Recuerdan tus elecciones. Siempre activas.' },
-      analytics: { name: 'Análisis (Google).', body: 'Cuentan las visitas y nos indican qué páginas resultan útiles.' },
-      marketing: { name: 'Marketing (Meta).', body: 'Nos indican a nosotros y a Meta qué anuncios generan visitas y solicitudes de demo, para mejorar nuestros anuncios. Meta también puede usarlo para personalizar los anuncios que ves.' },
+      accept: 'Aceptar',
+      decline: 'Rechazar',
     },
   },
 }

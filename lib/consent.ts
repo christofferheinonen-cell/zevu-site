@@ -1,61 +1,57 @@
 import { CONSENT_KEY, CONSENT_MONTHS } from '@/lib/content/legal'
 
-/** Bump when a new purpose is added: older records are ignored and everyone is asked again. */
-const CONSENT_VERSION = 3
+/** Bump when a new purpose is added: people who accepted before are asked again. */
+const CONSENT_VERSION = 4
 
-export interface Consent {
-  analytics: boolean
-  marketing: boolean
-}
+/** One answer for Google Analytics, Google Ads and the Meta Pixel together. */
+export type Choice = 'accepted' | 'declined'
 
 /**
- * The stored choice, or null if there is none, it has expired or it was made
- * for an older version. Version 1 (`{ v: 'granted' | 'denied' }`) covered
- * Google Analytics only and never counts as consent here. Version 2 did not
- * say that Meta can use the data to personalise ads.
+ * The stored answer, or null if there is none, it has expired or it no longer counts.
+ * Until version 3 there were two choices, `analytics` and `marketing`, and Google Ads was not
+ * mentioned. Refusing both ("Essentials only") still counts as declined until it expires; accepting
+ * either one doesn't count as an answer to this version.
  */
-export function readConsent(): Consent | null {
+export function readConsent(): Choice | null {
   try {
     const raw = localStorage.getItem(CONSENT_KEY)
     if (!raw) return null
-    const { v, analytics, marketing, t } = JSON.parse(raw) as Partial<Consent> & { v?: unknown; t?: number }
+    const { v, choice, analytics, marketing, t } = JSON.parse(raw) as Record<string, unknown>
     const maxAge = CONSENT_MONTHS * 30 * 24 * 3600 * 1000
-    if (v !== CONSENT_VERSION || typeof analytics !== 'boolean' || typeof marketing !== 'boolean') return null
-    if (!t || Date.now() - t > maxAge) return null
-    return { analytics, marketing }
+    if (typeof t !== 'number' || Date.now() - t > maxAge) return null
+    if (v === CONSENT_VERSION) return choice === 'accepted' || choice === 'declined' ? choice : null
+    return analytics === false && marketing === false ? 'declined' : null
   } catch {
     return null
   }
 }
 
-export function writeConsent(c: Consent) {
+export function writeConsent(choice: Choice) {
   try {
-    localStorage.setItem(CONSENT_KEY, JSON.stringify({ v: CONSENT_VERSION, analytics: c.analytics, marketing: c.marketing, t: Date.now() }))
+    localStorage.setItem(CONSENT_KEY, JSON.stringify({ v: CONSENT_VERSION, choice, t: Date.now() }))
   } catch {
     /* storage blocked: the choice holds for this page view only */
   }
 }
 
-const isAnalyticsCookie = (n: string) => n === '_ga' || n.startsWith('_ga_')
-const isMarketingCookie = (n: string) => n === '_fbp' || n === '_fbc'
-/** Written to localStorage by Meta's script. */
-const MARKETING_STORAGE = ['multiFbc', 'fbcEbpOrigin', 'lastExternalReferrer', 'lastExternalReferrerTime']
+/** Google Analytics (_ga), Google Ads (_gcl, _gac) and Meta (_fbp, _fbc). */
+const OPTIONAL_COOKIE = /^(_ga|_ga_.+|_gcl_.+|_gac_.+|_fbp|_fbc)$/
+/** Written to localStorage by Google's and Meta's scripts. */
+const OPTIONAL_STORAGE = ['_gcl_ls', 'multiFbc', 'fbcEbpOrigin', 'lastExternalReferrer', 'lastExternalReferrerTime']
 
-/** Remove the cookies (on this host and its parent domains) and storage of every refused purpose. */
-export function clearRefused(c: Consent) {
+/** Remove every optional cookie (on this host and its parent domains) and storage item. */
+export function clearOptional() {
   const names = document.cookie
     .split(';')
     .map(x => x.split('=')[0].trim())
-    .filter(n => (!c.analytics && isAnalyticsCookie(n)) || (!c.marketing && isMarketingCookie(n)))
+    .filter(n => OPTIONAL_COOKIE.test(n))
   const parts = location.hostname.split('.')
   const domains = [''] // host-only
   for (let i = 0; i < parts.length - 1; i++) domains.push(`; domain=.${parts.slice(i).join('.')}`)
   for (const n of names) for (const d of domains) document.cookie = `${n}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/${d}`
-  if (!c.marketing) {
-    try {
-      for (const k of MARKETING_STORAGE) localStorage.removeItem(k)
-    } catch {
-      /* storage blocked: nothing was stored */
-    }
+  try {
+    for (const k of OPTIONAL_STORAGE) localStorage.removeItem(k)
+  } catch {
+    /* storage blocked: nothing was stored */
   }
 }

@@ -1,6 +1,6 @@
 /**
  * Calls to the Meta Pixel. Nothing is sent unless <MetaPixel> is mounted,
- * which only happens with marketing consent. Never pass form data here.
+ * which only happens once cookies are accepted. Never pass form data here.
  */
 type Fbq = (...args: unknown[]) => void
 

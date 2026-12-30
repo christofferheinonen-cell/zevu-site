@@ -90,18 +90,18 @@ same rules, but only need the `data-z="hero"` section.
 | `KV_REST_API_URL`, `KV_REST_API_TOKEN` (or Upstash equivalents) | Leads, articles, admin password hash, sessions and rate limits. Required for admin login in production. |
 | `NEXT_PUBLIC_WHATSAPP` | Overrides the WhatsApp number for wa.me links (default `358505700752`). The displayed number (`PHONE_DISPLAY` in `lib/seo.ts`) and the legal pages are not changed by it. |
 | `NEXT_PUBLIC_SITE_URL` | Canonical origin, defaults to `https://www.zevu.cc` |
-| `NEXT_PUBLIC_GA_ID` | Google Analytics 4 measurement ID. Loads only with analytics consent. |
-| `NEXT_PUBLIC_META_PIXEL_ID` | Meta Pixel ID (public), defaults to Zevu's pixel. Loads only with marketing consent. The live pixel is always off on Vercel preview deployments. Set it empty to turn it off elsewhere. |
+| `NEXT_PUBLIC_GA_ID` | Google Analytics 4 measurement ID. Loads only after Accept in the cookie banner, with consent signals for Google Ads (`CookieConsent.tsx`). Google Ads imports `generate_lead` and `whatsapp_click` from Analytics: don't add a separate Ads tag, which would count leads twice. |
+| `NEXT_PUBLIC_META_PIXEL_ID` | Meta Pixel ID (public), defaults to Zevu's pixel. Loads only after Accept in the cookie banner. The live pixel is always off on Vercel preview deployments. Set it empty to turn it off elsewhere. |
 | `GOOGLE_SERVICE_ACCOUNT_JSON`, `GOOGLE_GA4_PROPERTY_ID`, `GOOGLE_SEARCH_CONSOLE_SITE_URL` | Admin Analytics and Search Console pages |
 
 ## Conversions
 
 A contact or demo form accepted by the server sends the GA4 event `generate_lead`, and a click on a
-WhatsApp link sends `whatsapp_click` (`lib/ga.ts`), only if the visitor accepted analytics cookies. Use
+WhatsApp link sends `whatsapp_click` (`lib/ga.ts`), only if the visitor accepted cookies. Use
 `WhatsAppLink` or `WhatsAppButton` (`components/site/WhatsApp.tsx`) for every WhatsApp link.
 The `/demo` pages have their own short form (`PreviewForm`, copy in `lib/content/preview.ts`): one contact field, saved as
 email or phone, so a lead can lack an email and a name. The other pages use `DemoForm` and `lib/content/demo.ts`.
-With marketing consent the Meta Pixel gets `Lead` for a demo form and `Contact` for a WhatsApp click,
+If the visitor accepted cookies, the Meta Pixel gets `Lead` for a demo form and `Contact` for a WhatsApp click,
 plus the custom event `Enquiry` for both, so ads can optimise for the two together. `/admin/analytics` shows it by channel, landing page and
 conversion page, together with any other event marked as a key event in GA4.
 

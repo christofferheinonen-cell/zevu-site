@@ -531,7 +531,11 @@ body:has(.zv)::before { display: none; }
   .zv-feats--5 > :last-child { grid-column: auto; }
   .zv-care { grid-template-columns: 1fr; gap: 10px; }
   .zv-foot-grid { grid-template-columns: 1fr; }
-  .zv-shero { padding-top: 124px; }
+  /* Tight on purpose: the main button must clear the cookie banner on a 375 x 812 phone, in Spanish too. */
+  .zv-shero { padding-top: 100px; }
+  .zv-shero h1 { margin-top: 20px; }
+  .zv-shero-grid { margin-top: 28px; }
+  .zv-shero .zv-hero-ctas { margin-top: 24px; }
   .zv-shero-visual { margin-top: 8px; }
   .c-ol-nav nav { display: none; }
 }
@@ -713,39 +717,25 @@ body:has(.zv)::before { display: none; }
 /* ---------- Cookie banner ---------- */
 .zv-consent { position: fixed; left: 0; right: 0; bottom: 0; z-index: 80; padding: 0 var(--gutter) 16px; pointer-events: none; }
 .zv-consent-in {
-  pointer-events: auto; max-width: 880px; margin: 0 auto; display: flex; align-items: center; gap: 20px 28px; flex-wrap: wrap;
-  background: var(--ink); color: var(--on-dark); border: 1px solid var(--line-dark); padding: 18px 22px;
+  pointer-events: auto; max-width: 880px; margin: 0 auto; display: flex; align-items: center; gap: 12px 28px;
+  background: var(--ink); color: var(--on-dark); border: 1px solid var(--line-dark); padding: 10px 10px 10px 20px;
 }
-/* Focused by script when the choices open, so no visible ring on the panel itself. */
+/* Focused by script when opened from Cookie settings, so no visible ring on the panel itself. */
 .zv-consent-in:focus { outline: none; }
-.zv-consent-in p { flex: 1 1 380px; font-size: 14px; line-height: 1.5; color: rgba(255, 255, 255, 0.85); }
-.zv-consent-in p b { color: var(--on-dark); font-weight: 600; }
-.zv-consent-in a { color: var(--on-dark); text-decoration: underline; text-underline-offset: 3px; }
+.zv-consent-in p { flex: 1; font-size: 14px; line-height: 1.4; color: rgba(255, 255, 255, 0.85); }
+.zv-consent-in a { color: var(--on-dark); white-space: nowrap; text-decoration: underline; text-underline-offset: 3px; }
 .zv-consent-in a:hover { text-decoration-thickness: 2px; }
-.zv-consent-btns { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 10px; flex: 0 0 auto; }
-/* All buttons are deliberately identical in size, colour and weight. */
+.zv-consent-btns { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 8px; flex: none; }
+/* Both buttons are deliberately identical in size, colour and weight. */
 .zv-consent-btn {
   min-width: 112px; height: 44px; padding: 0 16px; border: 1px solid var(--on-dark); white-space: nowrap;
   background: var(--paper); color: var(--ink); font: inherit; font-size: 16px; font-weight: 500; cursor: pointer; transition: background-color 0.3s;
 }
 .zv-consent-btn:hover { background: var(--grey); border-color: var(--grey); }
-.zv-consent-link { font: inherit; color: var(--on-dark); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
-.zv-consent-link:hover { text-decoration-thickness: 2px; }
-.zv-consent-opts { flex: 1 1 100%; display: grid; gap: 12px; }
-.zv-consent-opts label { display: flex; align-items: flex-start; gap: 10px; font-size: 14px; line-height: 1.5; color: rgba(255, 255, 255, 0.85); cursor: pointer; }
-.zv-consent-opts b { color: var(--on-dark); font-weight: 600; }
-.zv-consent-opts input { flex: none; width: 18px; height: 18px; margin-top: 2px; accent-color: var(--on-dark); cursor: pointer; }
-.zv-consent-opts input:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
-.zv-consent-opts input:disabled { cursor: default; }
-@media (max-width: 560px) {
-  .zv-consent { padding-bottom: 10px; }
-  .zv-consent-in { padding: 14px 16px; gap: 12px; }
-  .zv-consent-in p { flex-basis: 100%; font-size: 13px; line-height: 1.4; }
-  .zv-consent-btns { width: 100%; gap: 8px; }
-  .zv-consent-btn { min-width: 0; padding: 0 8px; }
-  .zv-consent-opts { gap: 8px; }
-  .zv-consent-opts label { font-size: 13px; line-height: 1.4; }
-  .zv-consent-opts + .zv-consent-btns { grid-auto-flow: row; }
+@media (max-width: 640px) {
+  .zv-consent { padding: 0; }
+  .zv-consent-in { flex-direction: column; align-items: stretch; gap: 8px; border-width: 1px 0 0; padding: 8px var(--gutter) max(8px, env(safe-area-inset-bottom)); }
+  .zv-consent-in p { font-size: 13px; line-height: 1.35; }
 }
 
 /* ---------- Demo pages: example phones and the short form ---------- */

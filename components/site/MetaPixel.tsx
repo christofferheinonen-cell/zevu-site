@@ -5,7 +5,7 @@ import { useEffect, useState } from 'react'
 import { setPixelActive, trackPageView } from '@/lib/meta-pixel'
 
 /**
- * Meta Pixel. Render only with marketing consent.
+ * Meta Pixel. Render only once cookies are accepted.
  * - `disablePushState`: the script would otherwise send its own PageView on
  *   every history change, on top of the ones sent here.
  * - `allowDuplicatePageViews`: without it the script drops every PageView after

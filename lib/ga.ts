@@ -3,7 +3,7 @@ export const LEAD_EVENT = 'generate_lead'
 export const WHATSAPP_EVENT = 'whatsapp_click'
 
 /**
- * `gtag` only exists once the visitor has accepted analytics cookies, so
+ * `gtag` only exists once the visitor has accepted cookies, so
  * nothing is sent without consent. Never pass form data here.
  */
 function track(event: string, params: Record<string, string> = {}) {

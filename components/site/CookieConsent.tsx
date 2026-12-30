@@ -2,53 +2,54 @@
 import Script from 'next/script'
 import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
-import { clearRefused, readConsent, writeConsent, type Consent } from '@/lib/consent'
+import { clearOptional, readConsent, writeConsent, type Choice } from '@/lib/consent'
 import { CONSENT_KEY, LEGAL_UI, legalPath } from '@/lib/content/legal'
 import type { Locale } from '@/lib/content'
 import { stopPixel } from '@/lib/meta-pixel'
 import MetaPixel from './MetaPixel'
 
 export const OPEN_EVENT = 'zv:cookie-settings'
-const NONE: Consent = { analytics: false, marketing: false }
 
 /**
- * Cookie banner (AEPD guidance): Google Analytics and the Meta Pixel are not
- * loaded, and set no cookies, until the visitor agrees. Accept all and
- * Essentials only (refuses everything optional) have equal weight. A text link and the footer's "Cookie settings" open the separate
- * choice per purpose. The choice is kept for CONSENT_MONTHS.
+ * Cookie banner (AEPD guidance): one question for Google Analytics, Google Ads and the Meta Pixel
+ * together. None of them is loaded, or sets cookies, until the visitor accepts. Accept and Decline
+ * have equal weight, and no answer counts as no. The footer's "Cookie settings" opens the same
+ * banner. The answer is kept for CONSENT_MONTHS.
  */
 export default function CookieConsent({ locale, gaId, pixelId }: { locale: Locale; gaId: string; pixelId: string }) {
   const t = LEGAL_UI[locale].banner
-  const [consent, setConsent] = useState<Consent | null>(null)
-  const [view, setView] = useState<'closed' | 'intro' | 'choose'>('closed')
-  const [draft, setDraft] = useState<Consent>(NONE)
+  const [accepted, setAccepted] = useState(false)
+  const [open, setOpen] = useState(false)
   const panel = useRef<HTMLDivElement>(null)
+  const focusOnOpen = useRef(false)
   const stopped = useRef(false)
 
   useEffect(() => {
     const c = readConsent()
-    setConsent(c)
-    setView(c ? 'closed' : 'intro')
-    if (c) clearRefused(c)
+    setAccepted(c === 'accepted')
+    setOpen(c === null)
+    // Also without an answer: cookies from an older or expired choice go until the visitor says yes again.
+    if (c !== 'accepted') clearOptional()
 
     const onOpen = () => {
-      setDraft(readConsent() ?? NONE)
-      setView('choose')
+      focusOnOpen.current = true
+      setOpen(true)
+      panel.current?.focus()
     }
     // Choice changed in another tab. No reload here: it could wipe a half-filled form.
     const onStorage = (e: StorageEvent) => {
       if (e.key !== CONSENT_KEY && e.key !== null) return
       const next = readConsent()
-      if (!next?.analytics) disableAnalytics(gaId)
-      if (!next?.marketing) stopPixel()
-      if (next) clearRefused(next)
-      // Once stopped, the loaded scripts stay off until the next page load.
-      stopped.current = true
-      setConsent(prev => ({
-        analytics: !!next?.analytics && !!prev?.analytics,
-        marketing: !!next?.marketing && !!prev?.marketing,
-      }))
-      if (next) setView('closed')
+      if (next !== 'accepted') {
+        stopGoogle(gaId)
+        stopPixel()
+        blockThirdParties()
+        clearOptional()
+        // Once stopped, the loaded scripts stay off until the next page load.
+        stopped.current = true
+        setAccepted(false)
+      }
+      if (next) setOpen(false)
     }
     window.addEventListener(OPEN_EVENT, onOpen)
     window.addEventListener('storage', onStorage)
@@ -59,14 +60,15 @@ export default function CookieConsent({ locale, gaId, pixelId }: { locale: Local
   }, [gaId])
 
   useEffect(() => {
-    if (view === 'choose') panel.current?.focus()
-  }, [view])
+    if (open && focusOnOpen.current) panel.current?.focus()
+    focusOnOpen.current = false
+  }, [open])
 
   // Keep the banner from hiding what is behind it: focused fields and form
   // errors scroll clear of it, and the end of the page stays reachable.
   useEffect(() => {
     const el = panel.current
-    if (view === 'closed' || !el) return
+    if (!open || !el) return
     const root = document.documentElement
     const update = () => {
       const space = `${el.offsetHeight + 32}px`
@@ -80,85 +82,94 @@ export default function CookieConsent({ locale, gaId, pixelId }: { locale: Local
       root.style.scrollPaddingBottom = ''
       document.body.style.paddingBottom = ''
     }
-  }, [view])
+  }, [open])
 
-  function decide(next: Consent) {
+  function decide(next: Choice) {
     writeConsent(next)
-    setView('closed')
-    const analyticsWithdrawn = !!consent?.analytics && !next.analytics
-    const marketingWithdrawn = !!consent?.marketing && !next.marketing
-    if (analyticsWithdrawn) disableAnalytics(gaId)
-    if (marketingWithdrawn) stopPixel()
-    clearRefused(next)
-    if (analyticsWithdrawn || marketingWithdrawn || stopped.current) {
+    setOpen(false)
+    const withdrawn = accepted && next === 'declined'
+    if (withdrawn) {
+      stopGoogle(gaId)
+      stopPixel()
+      blockThirdParties()
+    }
+    if (next === 'declined') clearOptional()
+    if (withdrawn || (stopped.current && next === 'accepted')) {
       // Scripts already in memory can't be unloaded or restarted; reload to start clean.
       location.reload()
       return
     }
-    setConsent(next)
+    setAccepted(next === 'accepted')
   }
 
   return (
     <>
-      {view !== 'closed' ? (
+      {open ? (
         <div className="zv-consent" role="dialog" aria-label={t.label} aria-live="polite">
           <div className="zv-consent-in" ref={panel} tabIndex={-1}>
-            <p>
-              <b>{t.title}.</b> {t.body}{' '}
-              <Link href={legalPath(locale, 'cookies')}>{t.policy}</Link>
-              {view === 'intro' ? (
-                <>
-                  {' · '}
-                  <button type="button" className="zv-consent-link" onClick={() => { setDraft(NONE); setView('choose') }}>{t.choose}</button>
-                </>
-              ) : null}
-            </p>
-            {view === 'choose' ? (
-              <div className="zv-consent-opts">
-                <label>
-                  <input type="checkbox" checked disabled />
-                  <span><b>{t.necessary.name}</b> {t.necessary.body}</span>
-                </label>
-                {(['analytics', 'marketing'] as const).map(k => (
-                  <label key={k}>
-                    <input type="checkbox" name={k} checked={draft[k]} onChange={e => setDraft({ ...draft, [k]: e.target.checked })} />
-                    <span><b>{t[k].name}</b> {t[k].body}</span>
-                  </label>
-                ))}
-              </div>
-            ) : null}
+            <p>{t.body} <Link href={legalPath(locale, 'cookies')}>{t.policy}</Link></p>
             <div className="zv-consent-btns">
-              <button type="button" className="zv-consent-btn" onClick={() => decide({ analytics: true, marketing: true })}>{t.accept}</button>
-              {view === 'choose'
-                ? <button type="button" className="zv-consent-btn" onClick={() => decide(draft)}>{t.save}</button>
-                : null}
-              <button type="button" className="zv-consent-btn" onClick={() => decide(NONE)}>{t.essentials}</button>
+              <button type="button" className="zv-consent-btn" onClick={() => decide('accepted')}>{t.accept}</button>
+              <button type="button" className="zv-consent-btn" onClick={() => decide('declined')}>{t.decline}</button>
             </div>
           </div>
         </div>
       ) : null}
-      {consent?.analytics && gaId ? (
+      {accepted && gaId ? (
         <>
-          <Script src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`} strategy="afterInteractive" />
+          {/* Consent signals first: Google Ads imports conversions from Analytics and needs them in the EEA.
+              ad_personalization stays denied, as we measure ads but do no remarketing. */}
           <Script id="ga4-init" strategy="afterInteractive">
             {`window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  analytics_storage: 'denied',
+  ad_storage: 'denied',
+  ad_user_data: 'denied',
+  ad_personalization: 'denied'
+});
+gtag('set', 'ads_data_redaction', true);
+gtag('consent', 'update', {
+  analytics_storage: 'granted',
+  ad_storage: 'granted',
+  ad_user_data: 'granted',
+  ad_personalization: 'denied'
+});
 gtag('js', new Date());
 gtag('config', '${gaId}');`}
           </Script>
+          <Script src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`} strategy="afterInteractive" />
         </>
       ) : null}
-      {consent?.marketing && pixelId ? <MetaPixel pixelId={pixelId} /> : null}
+      {accepted && pixelId ? <MetaPixel pixelId={pixelId} /> : null}
     </>
   )
 }
 
-/** Stop an already-loaded Google tag from sending or setting anything. */
-function disableAnalytics(gaId: string) {
-  ;(window as unknown as Record<string, boolean>)[`ga-disable-${gaId}`] = true
+/** Consent withdrawn: deny every signal, then stop the loaded Google tag from sending or setting anything. */
+function stopGoogle(gaId: string) {
+  const w = window as unknown as Record<string, unknown> & { gtag?: (...args: unknown[]) => void }
+  w.gtag?.('consent', 'update', {
+    analytics_storage: 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied',
+  })
+  w[`ga-disable-${gaId}`] = true
 }
 
-/** Footer link that opens the cookie choices. */
+/**
+ * Google's tag queues events for a few seconds and sends them when the page closes, also after it has
+ * been told to stop. This policy drops anything still waiting. It holds until the next page load.
+ */
+function blockThirdParties() {
+  const meta = document.createElement('meta')
+  meta.httpEquiv = 'Content-Security-Policy'
+  meta.content = "connect-src 'self'; img-src 'self' data: blob:"
+  document.head.append(meta)
+}
+
+/** Footer link that opens the cookie banner. */
 export function CookieSettingsButton({ label, className }: { label: string; className?: string }) {
   return (
     <button type="button" className={className ?? 'zv-cookie-settings'} onClick={() => window.dispatchEvent(new Event(OPEN_EVENT))}>
