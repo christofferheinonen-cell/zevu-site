@@ -732,10 +732,22 @@ body:has(.zv)::before { display: none; }
   background: var(--paper); color: var(--ink); font: inherit; font-size: 16px; font-weight: 500; cursor: pointer; transition: background-color 0.3s;
 }
 .zv-consent-btn:hover { background: var(--grey); border-color: var(--grey); }
+.zv-consent-link { font: inherit; color: var(--on-dark); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.zv-consent-link:hover { text-decoration-thickness: 2px; }
+.zv-consent-in.is-settings { flex-direction: column; align-items: stretch; padding: 16px 20px; }
+.zv-consent-in.is-settings .zv-consent-btns { align-self: flex-end; }
+.zv-consent-opts { display: grid; gap: 10px; }
+.zv-consent-opts label { display: flex; align-items: flex-start; gap: 10px; font-size: 14px; line-height: 1.4; color: rgba(255, 255, 255, 0.85); cursor: pointer; }
+.zv-consent-opts b { color: var(--on-dark); font-weight: 600; }
+.zv-consent-opts input { flex: none; width: 20px; height: 20px; accent-color: var(--on-dark); cursor: pointer; }
+.zv-consent-opts input:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 @media (max-width: 640px) {
   .zv-consent { padding: 0; }
   .zv-consent-in { flex-direction: column; align-items: stretch; gap: 8px; border-width: 1px 0 0; padding: 8px var(--gutter) max(8px, env(safe-area-inset-bottom)); }
-  .zv-consent-in p { font-size: 13px; line-height: 1.35; }
+  .zv-consent-in p, .zv-consent-opts label { font-size: 13px; line-height: 1.35; }
+  .zv-consent-in.is-settings { padding: 12px var(--gutter) max(8px, env(safe-area-inset-bottom)); gap: 12px; }
+  .zv-consent-in.is-settings .zv-consent-btns { align-self: stretch; }
+  .zv-consent-btn { min-width: 0; padding: 0 8px; }
 }
 
 /* ---------- Demo pages: example phones and the short form ---------- */

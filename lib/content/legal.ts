@@ -22,6 +22,8 @@ export const CONSENT_KEY = 'zv-consent'
 /** How long a cookie choice is kept before the banner asks again. */
 export const CONSENT_MONTHS = 12
 
+interface BannerOption { name: string; body: string }
+
 export interface LegalUi {
   footer: { title: string; notice: string; privacy: string; cookies: string; settings: string }
   pages: Record<LegalPage, { title: string; metaTitle: string; metaDescription: string; lede: string }>
@@ -30,7 +32,7 @@ export interface LegalUi {
   /** First-layer notice above every form submit button. */
   formNotice: { lead: string; body: string; link: string }
   checkbox: { before: string; link: string; after: string; error: string }
-  banner: { label: string; body: string; policy: string; accept: string; decline: string }
+  banner: { label: string; body: string; policy: string; accept: string; decline: string; settings: string; save: string; analytics: BannerOption; marketing: BannerOption }
 }
 
 export const LEGAL_UI: Record<Locale, LegalUi> = {
@@ -70,6 +72,10 @@ export const LEGAL_UI: Record<Locale, LegalUi> = {
       policy: 'Cookie policy',
       accept: 'Accept',
       decline: 'Decline',
+      settings: 'Settings',
+      save: 'Save',
+      analytics: { name: 'Statistics.', body: 'Google Analytics counts visits and shows us which pages are used.' },
+      marketing: { name: 'Advertising.', body: 'Google Ads and Meta show us which ads lead to demo requests. Meta can also use the pages you visit to personalise ads. Google Ads only works together with Statistics.' },
     },
   },
   es: {
@@ -108,6 +114,10 @@ export const LEGAL_UI: Record<Locale, LegalUi> = {
       policy: 'Política de cookies',
       accept: 'Aceptar',
       decline: 'Rechazar',
+      settings: 'Configurar',
+      save: 'Guardar',
+      analytics: { name: 'Estadísticas.', body: 'Google Analytics cuenta las visitas y nos indica qué páginas se usan.' },
+      marketing: { name: 'Publicidad.', body: 'Google Ads y Meta nos indican qué anuncios generan solicitudes de demo. Meta también puede usar las páginas que visitas para personalizar anuncios. Google Ads solo funciona junto con Estadísticas.' },
     },
   },
 }
