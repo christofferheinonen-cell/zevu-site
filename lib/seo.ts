@@ -11,7 +11,7 @@ export const SITE_URL = (
 export const SITE_NAME = 'Zevu'
 export const DEFAULT_TITLE = 'Zevu — Websites for restaurants, bars & coffee shops in Spain'
 export const DEFAULT_DESCRIPTION =
-  'A small design studio in Spain building fast, beautiful websites for restaurants, bars and coffee shops — menus you can edit, bookings that land in your inbox, and a Google profile that shows up.'
+  'A small design studio in Spain building fast, beautiful websites for restaurants, bars and coffee shops — menus that open instantly and bookings that land in your inbox.'
 export const LOCALE = 'en_GB'
 export const CONTACT_EMAIL = 'hey@zevu.cc'
 

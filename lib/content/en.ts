@@ -22,7 +22,7 @@ export const SECTORS_EN: Sector[] = [
     signs: [
       'Your menu is a PDF that takes ages to open on a phone.',
       'Guests call to ask things your website should answer.',
-      'Your Google listing shows old hours or someone else’s photos.',
+      'Your website still shows last year’s prices or hours.',
       'Tourists can’t read your site, so they walk past.',
     ],
     features: [
@@ -30,7 +30,7 @@ export const SECTORS_EN: Sector[] = [
       { title: 'A menu that’s always current', body: 'Tonight’s special, a new price, a dish that’s sold out: the menu guests see is the menu you serve. No PDFs, no reprints.' },
       { title: 'Allergens, clearly', body: 'Allergen labels on every dish, so guests know before they ask, and staff aren’t interrupted mid-service.' },
       { title: 'English, Español & more', body: 'Your site speaks your guests’ language. Add German, French or Dutch if your street is full of them.' },
-      { title: 'Found on Google Maps', body: 'We set up and polish your Google Business Profile so you appear when someone searches “dinner near me”.' },
+      { title: 'Easy to find', body: 'Your address, a map link and your opening hours in one place, so guests can get directions with one tap.' },
       { title: 'Private dining & groups', body: 'A proper enquiry form for birthdays, company dinners and weddings, the bookings worth the most.' },
     ],
     concept: 'oleaje',
@@ -64,7 +64,7 @@ export const SECTORS_EN: Sector[] = [
       { title: 'Drinks menu that sells', body: 'Signature cocktails with a line of story each. It works better than a list of ingredients.' },
       { title: 'Happy hour, front and centre', body: 'The offer that brings people in at 7 instead of 11, on the first screen.' },
       { title: 'Group & party bookings', body: 'Birthdays, hen dos, after-work. One form, every detail you need, straight to your inbox.' },
-      { title: 'Late hours on Google', body: 'Accurate hours, the right category, and real photos, so you show up for “bars open now”.' },
+      { title: 'Late hours, clearly shown', body: 'Closing times after midnight and special hours for holidays, written so nobody has to guess if you’re still open.' },
       { title: 'Design with an attitude', body: 'Your bar has a personality. Your site should have the same one, not a template’s.' },
     ],
     concept: 'nocturno',
@@ -94,18 +94,18 @@ export const SECTORS_EN: Sector[] = [
       'You sell beans or merch, but only over the counter.',
     ],
     features: [
-      { title: 'Hours you can trust', body: 'Holiday hours, early closes, summer schedules. Shown clearly, and matching your Google listing.' },
+      { title: 'Hours you can trust', body: 'Holiday hours, early closes, summer schedules. Shown clearly, so nobody walks over for nothing.' },
       { title: 'Menu with personality', body: 'Your origin coffees, your brunch, your pastry case, presented like you care about them (because you do).' },
       { title: 'Order ahead', body: 'Optional click-and-collect, so regulars can skip the queue on their way to work.' },
       { title: 'A small online shop', body: 'Sell beans, gift cards or merch to the people who already love your coffee.' },
       { title: 'Laptop-friendly?', body: 'Wifi, plugs, quiet hours, dogs welcome. Tell people the things they actually choose a café for.' },
-      { title: 'Found when it matters', body: 'Google Maps set up properly, so you appear for “coffee near me” at 8:47 on a Tuesday.' },
+      { title: 'Easy to find', body: 'Your address, a map link and today’s hours, quick to open for someone who needs a coffee at 8:47 on a Tuesday.' },
     ],
     concept: 'almendro',
     faqs: [
       { q: 'Do I need online ordering?', a: 'Not necessarily. For many cafés, correct hours and a great menu do most of the work. We’ll tell you honestly whether ordering ahead is worth it for you.' },
       { q: 'Can I sell coffee beans online?', a: 'Yes. We can add a small shop with card payments for beans, gift cards or merch.' },
-      { q: 'We’re opening a new café. When should we start?', a: 'Ideally six to eight weeks before opening, so your site and Google profile are live and collecting interest on day one.' },
+      { q: 'We’re opening a new café. When should we start?', a: 'Ideally six to eight weeks before opening, so your site is live and collecting interest on day one.' },
     ],
   },
   {
@@ -116,7 +116,7 @@ export const SECTORS_EN: Sector[] = [
     teaser: 'Salons, studios, shops, guesthouses, clinics. Local businesses with a front door.',
     metaTitle: 'Websites for Local Businesses in Spain | Zevu',
     metaDescription:
-      'Websites for salons, shops, studios, guesthouses and other local businesses in Spain. Bookings, bilingual content and Google Maps setup.',
+      'Websites for salons, shops, studios, guesthouses and other local businesses in Spain. Bookings, clear prices, and English and Spanish versions of every page.',
     eyebrow: 'Websites for local businesses in Spain',
     headline: ['Not a restaurant?', 'We still speak local.'],
     intro:
@@ -131,7 +131,7 @@ export const SECTORS_EN: Sector[] = [
       { title: 'Appointments & bookings', body: 'Let customers book a slot themselves, connected to the calendar you already use.' },
       { title: 'Services & prices', body: 'Clear, honest information that answers questions before customers have to call.' },
       { title: 'Bilingual from day one', body: 'English and Spanish versions of every page, so locals and visitors both feel at home.' },
-      { title: 'Google Maps & reviews', body: 'A polished Google profile and a simple way for happy customers to leave reviews.' },
+      { title: 'Easy to reach', body: 'Your address, a map link, phone and WhatsApp where people look for them, so getting in touch takes one tap.' },
       { title: 'Fast on every phone', body: 'Your site loads quickly on a patchy 4G connection, because that’s where your customers are.' },
       { title: 'Always accurate', body: 'Prices, photos and opening hours that match reality, so customers never turn up to a surprise.' },
     ],
@@ -151,7 +151,7 @@ export const en: SiteContent = {
   meta: {
     homeTitle: 'Zevu — Websites for restaurants, bars & coffee shops in Spain',
     homeDescription:
-      'A small design studio in Spain building fast, beautiful websites for restaurants, bars and coffee shops — menus that open instantly, bookings that land in your inbox, and a Google profile that shows up.',
+      'A small design studio in Spain building fast, beautiful websites for restaurants, bars and coffee shops — menus that open instantly and bookings that land in your inbox.',
     contactTitle: 'Start a project | Zevu',
     contactDescription: 'Tell us about your restaurant, bar or coffee shop. We reply within one working day with honest advice and a fixed price.',
     ogAlt: 'Zevu — Websites for restaurants, bars & coffee shops in Spain',
@@ -172,7 +172,7 @@ export const en: SiteContent = {
     lead: 'Websites that',
     rotating: ['fill tables.', 'pour more drinks.', 'sell out by noon.', 'bring locals back.'],
     body:
-      'Zevu designs and builds fast, beautiful websites for restaurants, bars and coffee shops. Menus that open instantly, bookings that land in your inbox, and a Google profile that actually shows up.',
+      'Zevu designs and builds fast, beautiful websites for restaurants, bars and coffee shops. Menus that open instantly and bookings that land in your inbox.',
     primary: 'Get a free demo',
     secondary: 'See the work',
   },
@@ -208,7 +208,7 @@ export const en: SiteContent = {
   menu: {
     eyebrow: 'Set menus',
     title: ['Clear prices.', 'No surprises.'],
-    note: 'Every package includes design, build, mobile optimisation, Google Business Profile setup, and English + Spanish versions. Prices exclude IVA.',
+    note: 'Every package includes design, build, mobile optimisation, and English + Spanish versions. Prices exclude IVA.',
     vat: '+ IVA',
     order: 'Get a free demo',
     items: [
@@ -225,7 +225,7 @@ export const en: SiteContent = {
     steps: [
       { course: 'Aperitivo', title: 'A coffee and a chat', body: 'A short call or visit. We learn what makes your place yours, and you get a fixed price, in writing.' },
       { course: 'Primero', title: 'Design', body: 'You see your new homepage designed for real, on your phone, before anything is built. Two rounds of changes included.' },
-      { course: 'Segundo', title: 'Build', body: 'We build it fast and properly: menus, bookings, translations, Google. You send photos and text; we handle the rest.' },
+      { course: 'Segundo', title: 'Build', body: 'We build it fast and properly: menus, bookings, translations. You send photos and text; we handle the rest.' },
       { course: 'Postre', title: 'Launch & care', body: 'We go live, check everything with you on your own phone, and stay on WhatsApp for whatever comes next.' },
     ],
   },
@@ -241,7 +241,7 @@ export const en: SiteContent = {
     side: 'Something else on your mind? Ask us. You’ll get a straight answer, not a sales pitch.',
     items: [
       { q: 'How long does it take?', a: 'A one-page site is usually live in 2–4 days. A full site with menus and bookings usually takes a week, and a fully custom one a few weeks. Most of that time is waiting for photos and text, and we help with both.' },
-      { q: 'Do I need to know anything technical?', a: 'No. We handle the domain, hosting, email setup and Google. You don’t need to touch any of it.' },
+      { q: 'Do I need to know anything technical?', a: 'No. We handle the domain, hosting and email setup. You don’t need to touch any of it.' },
       { q: 'Will my site be in Spanish and English?', a: 'Yes. Every site we build has English and Spanish versions by default, and we can add other languages for tourist-heavy areas.' },
       { q: 'Can you redesign my existing website?', a: 'Of course. We keep what works, move your domain without downtime, and make sure Google doesn’t lose track of you.' },
       { q: 'What happens after launch?', a: 'Your site stays fast, secure and backed up. The care plan covers hosting, updates and small changes whenever you need them.' },

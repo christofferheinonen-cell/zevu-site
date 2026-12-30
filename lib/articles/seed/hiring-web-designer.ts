@@ -15,7 +15,7 @@ export const hiringWebDesigner: Article[] = [
     focusKeyword: 'restaurant web designer',
     excerpt: 'Most bad website experiences in hospitality come from questions nobody asked at the start. Here are the nine that matter, and the answers you want to hear.',
     publishAt: '2026-12-21T09:40:00.000Z',
-    updatedAt: '2026-12-21T09:40:00.000Z',
+    updatedAt: '2026-12-30T20:00:00.000Z',
     body: `
 <p>Choosing your restaurant web designer is a bigger decision than choosing the design. A good-looking site that you can’t update, that you don’t own, or that Google can’t find will cost you more than it saved. Ask these nine questions before you sign anything.</p>
 
@@ -41,7 +41,7 @@ export const hiringWebDesigner: Article[] = [
 <p>Ask how bookings connect: your existing booking system, a form, WhatsApp, or a phone button. The answer should be specific to how you work, not a generic contact page.</p>
 
 <h2>8. What happens with Google?</h2>
-<p>Ask whether they will set up or tidy your <a href="/blog/restaurant-on-google-maps">Google Business Profile</a>, make sure the site loads fast on a phone, and use the right structure so Google understands your menu, hours and location. For local businesses, this is where many new guests come from.</p>
+<p>Ask whether the site will load fast on a phone and use the right structure so Google understands your menu, hours and location. Your <a href="/blog/restaurant-on-google-maps">Google Business Profile</a> is separate from the website, so ask who will look after it. You can do it yourself for free.</p>
 
 <h2>9. Can I see sites you’ve built for places like mine?</h2>
 <p>A restaurant, a cocktail bar and a coffee shop need different things. Look for examples in hospitality, open them on your phone, and check how quickly they load and how easy they are to book from.</p>
@@ -55,7 +55,7 @@ export const hiringWebDesigner: Article[] = [
 <li>Yearly running costs stated upfront</li>
 <li>Real Spanish and English versions</li>
 <li>Booking set up the way you actually work</li>
-<li>Google Business Profile and mobile speed included</li>
+<li>Fast on a phone and easy for Google to read</li>
 <li>Relevant examples you can test on your phone</li>
 </ul>
 <p>We answer all nine before you spend a cent: our prices are fixed and published, and you can get a <a href="/demo">free demo of your new website within 24 hours</a>. Don’t like it? You don’t pay.</p>
@@ -77,7 +77,7 @@ export const hiringWebDesigner: Article[] = [
     focusKeyword: 'diseño web para restaurantes',
     excerpt: 'Casi todas las malas experiencias con webs en hostelería vienen de preguntas que nadie hizo al principio. Estas son las nueve que importan, y las respuestas que quieres oír.',
     publishAt: '2026-12-21T09:45:00.000Z',
-    updatedAt: '2026-12-21T09:45:00.000Z',
+    updatedAt: '2026-12-30T20:00:00.000Z',
     body: `
 <p>Si buscas diseño web para restaurantes, elegir quién hace tu web es una decisión más importante que elegir el diseño. Una web bonita que no puedes actualizar, que no es tuya o que Google no encuentra te cuesta más de lo que te ahorró. Haz estas nueve preguntas antes de firmar nada.</p>
 
@@ -103,7 +103,7 @@ export const hiringWebDesigner: Article[] = [
 <p>Pregunta cómo se conectan las reservas: tu sistema actual, un formulario, WhatsApp o un botón de llamada. La respuesta debe ajustarse a cómo trabajas, no ser una página de contacto genérica.</p>
 
 <h2>8. ¿Qué pasa con Google?</h2>
-<p>Pregunta si configurarán o pondrán al día tu <a href="/es/blog/aparecer-en-google-maps">ficha de Google Business</a>, si la web cargará rápido en el móvil y si usarán la estructura adecuada para que Google entienda tu carta, horario y ubicación. En un negocio local, de ahí llegan muchos clientes nuevos.</p>
+<p>Pregunta si la web cargará rápido en el móvil y si usarán la estructura adecuada para que Google entienda tu carta, horario y ubicación. Tu <a href="/es/blog/aparecer-en-google-maps">ficha de Google Business</a> va aparte de la web, así que pregunta quién se ocupará de ella. Puedes llevarla tú mismo, gratis.</p>
 
 <h2>9. ¿Puedo ver webs que hayáis hecho para locales como el mío?</h2>
 <p>Un restaurante, una coctelería y una cafetería necesitan cosas distintas. Busca ejemplos de hostelería, ábrelos en el móvil y comprueba lo rápido que cargan y lo fácil que es reservar.</p>
@@ -117,7 +117,7 @@ export const hiringWebDesigner: Article[] = [
 <li>Costes anuales indicados desde el principio</li>
 <li>Versiones reales en español e inglés</li>
 <li>Reservas configuradas como trabajas de verdad</li>
-<li>Ficha de Google Business y velocidad en el móvil incluidas</li>
+<li>Rápida en el móvil y fácil de leer para Google</li>
 <li>Ejemplos relevantes que puedas probar en el móvil</li>
 </ul>
 <p>Respondemos a las nueve antes de que gastes un euro: nuestros precios son cerrados y públicos, y puedes pedir una <a href="/es/demo">demo gratis de tu nueva web en 24 horas</a>. ¿No te gusta? No pagas.</p>

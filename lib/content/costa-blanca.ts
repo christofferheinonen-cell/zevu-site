@@ -29,7 +29,7 @@ function en(): AreaContent {
         { title: 'More than two languages', body: ['English and Spanish are included in every site. Among northern Europeans in the province, the next largest groups after the British are Dutch (20,530), German (15,821) and Belgian (15,183) residents (', 'INE, 1 January 2026', '). If they are a big part of your dining room, we can add another language.'] },
         { title: 'Rice dishes, explained', body: 'Someone new to the area may not know what arroz a banda or caldero is. We leave the names in Spanish and put a short explanation in English underneath. If a rice is made for two people or takes extra time, the menu says so before anyone orders.' },
         { title: 'Easy to reach by car', body: 'Guests often drive over from another town or an urbanisation. For them, where to park matters as much as the street name. We put parking, a map link and a landmark to look out for next to the address.' },
-        { title: 'Open in winter', body: 'Residents are here all year. If you stay open when others close, say it near the top of the site and write out the winter hours. Google needs the same hours, or people will see two different answers.' },
+        { title: 'Open in winter', body: 'Residents are here all year. If you stay open when others close, say it near the top of the site and write out the winter hours. Put the same hours on your Google listing too, or people will see two different answers.' },
       ],
     },
     concepts: {
@@ -66,7 +66,7 @@ function es(): AreaContent {
         { title: 'Más de dos idiomas', body: ['El español y el inglés van incluidos en todas las webs. Entre los residentes del norte de Europa en la provincia, los grupos más numerosos después del británico son el neerlandés (20.530), el alemán (15.821) y el belga (15.183) (', 'INE, 1 de enero de 2026', '). Si son buena parte de tu clientela, podemos añadir otro idioma.'] },
         { title: 'Arroces bien explicados', body: 'Quien acaba de llegar a la zona quizá no sepa qué es un arroz a banda o un caldero. En la versión en inglés dejamos el nombre en español y debajo ponemos una explicación breve. Si un arroz es para dos personas o tarda más, la carta lo avisa antes de pedir.' },
         { title: 'Fácil de encontrar en coche', body: 'Es habitual venir en coche desde otro pueblo o desde una urbanización. En ese caso, saber dónde aparcar importa tanto como el nombre de la calle. Junto a la dirección ponemos el aparcamiento, un enlace al mapa y una referencia fácil de reconocer.' },
-        { title: 'Abierto en invierno', body: 'Los residentes están aquí todo el año. Si abres cuando otros cierran, dilo al principio de la web y pon el horario de invierno completo. En Google tiene que aparecer el mismo, o la gente verá dos horarios distintos.' },
+        { title: 'Abierto en invierno', body: 'Los residentes están aquí todo el año. Si abres cuando otros cierran, dilo al principio de la web y pon el horario de invierno completo. Pon el mismo en tu ficha de Google, o la gente verá dos horarios distintos.' },
       ],
     },
     concepts: {

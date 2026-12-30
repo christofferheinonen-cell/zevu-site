@@ -15,7 +15,7 @@ export const googleMaps: Article[] = [
     focusKeyword: 'restaurant on Google Maps',
     excerpt: 'For many guests, your Google listing is the first and only thing they see before they decide. Here’s how to set it up properly and keep it working for you.',
     publishAt: '2026-11-03T09:10:00.000Z',
-    updatedAt: '2026-12-28T22:53:00.000Z',
+    updatedAt: '2026-12-30T20:00:00.000Z',
     body: `
 <p><strong>Short answer:</strong> to get your restaurant on Google Maps, claim or create your free Google Business Profile, verify it, and choose the most specific category that is true. Then keep your hours, address and phone identical to your website, and add photos and reply to reviews every month.</p>
 <p>When someone searches “tapas near me” or “breakfast” on their phone, Google shows a map with a handful of places before any website. Getting your restaurant on Google Maps, with a listing that looks alive and trustworthy, is often the single biggest thing you can do for walk-ins and bookings.</p>
@@ -47,7 +47,7 @@ export const googleMaps: Article[] = [
 
 <h2>Step 6: Keep it in sync with your website</h2>
 <p>Google cross-checks your profile against your website. When the hours, address and phone match everywhere, Google has more confidence in them. When they don’t, it may even overwrite your information with what it finds elsewhere.</p>
-<p>That is one reason we always set up the Google profile together with every <a href="/restaurants">restaurant website</a> we build: one set of facts, kept identical in both places. Our guide to <a href="/blog/restaurant-website">what a restaurant website needs</a> covers the website side. If you run a café, read the one about a <a href="/blog/coffee-shop-website">coffee shop website</a> instead.</p>
+<p>So whenever you change your <a href="/restaurants">restaurant website</a>, change the profile on the same day: one set of facts, kept identical in both places. Our guide to <a href="/blog/restaurant-website">what a restaurant website needs</a> covers the website side. If you run a café, read the one about a <a href="/blog/coffee-shop-website">coffee shop website</a> instead.</p>
 
 <h2>A monthly 10-minute routine</h2>
 <ol>
@@ -57,7 +57,7 @@ export const googleMaps: Article[] = [
 <li>Answer any questions people have asked on your profile.</li>
 <li>Check that the menu and booking links still work.</li>
 </ol>
-<p>A listing that is complete, accurate and active is what keeps a restaurant on Google Maps showing up week after week. Done every month, this routine keeps it fresh, which is exactly what guests and Google both reward. Every website we build includes setting up your Google Business Profile properly. <a href="/demo">Get a free demo within 24 hours</a> and only pay if you like it.</p>
+<p>A listing that is complete, accurate and active is what keeps a restaurant on Google Maps showing up week after week. Done every month, this routine keeps it fresh, which is exactly what guests and Google both reward. The profile is yours to run, and it works best with a good website behind it. That part we can build. <a href="/demo">Get a free demo within 24 hours</a> and only pay if you like it.</p>
 `,
     faqs: [
       { q: 'Is it free to put my restaurant on Google Maps?', a: 'Yes. A Google Business Profile is free to create and manage. You only pay if you choose to run Google ads, which is optional.' },
@@ -77,7 +77,7 @@ export const googleMaps: Article[] = [
     focusKeyword: 'aparecer en Google Maps',
     excerpt: 'Para muchos clientes, tu ficha de Google es lo primero y lo único que ven antes de decidir. Así se configura bien y se mantiene trabajando para ti.',
     publishAt: '2026-11-03T09:15:00.000Z',
-    updatedAt: '2026-12-28T22:53:00.000Z',
+    updatedAt: '2026-12-30T20:00:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> para aparecer en Google Maps, reclama o crea tu Perfil de Empresa de Google, que es gratis, verifícalo y elige la categoría más concreta que sea verdad. Después, mantén el horario, la dirección y el teléfono idénticos a los de tu web, y cada mes sube fotos y responde a las reseñas.</p>
 <p>Cuando alguien busca “tapas cerca de mí” o “desayunos” en el móvil, Google enseña un mapa con unos cuantos locales antes que cualquier web. Aparecer en Google Maps con una ficha que se vea viva y fiable es, muchas veces, lo que más hace por los clientes que entran sin reserva y por las reservas.</p>
@@ -109,7 +109,7 @@ export const googleMaps: Article[] = [
 
 <h2>Paso 6: que coincida con tu web</h2>
 <p>Google compara tu ficha con tu web. Cuando el horario, la dirección y el teléfono coinciden en todas partes, Google confía más en ellos. Cuando no, puede incluso sustituir tus datos por lo que encuentre en otro sitio.</p>
-<p>Por eso configuramos siempre la ficha de Google junto con cada <a href="/es/restaurantes">web para restaurantes</a> que hacemos: un único conjunto de datos, idéntico en los dos sitios. Nuestra guía sobre <a href="/es/blog/pagina-web-para-restaurante">qué necesita la página web de un restaurante</a> cubre la parte de la web. Si tienes una cafetería, lee mejor la de la <a href="/es/blog/web-para-cafeteria">web para cafetería</a>.</p>
+<p>Por eso, cuando cambies algo en la <a href="/es/restaurantes">web de tu restaurante</a>, cámbialo también en la ficha el mismo día: los mismos datos en los dos sitios. Nuestra guía sobre <a href="/es/blog/pagina-web-para-restaurante">qué necesita la página web de un restaurante</a> cubre la parte de la web. Si tienes una cafetería, lee mejor la de la <a href="/es/blog/web-para-cafeteria">web para cafetería</a>.</p>
 
 <h2>Rutina mensual de 10 minutos</h2>
 <ol>
@@ -119,7 +119,7 @@ export const googleMaps: Article[] = [
 <li>Contesta las preguntas que te hayan dejado en la ficha.</li>
 <li>Comprueba que los enlaces a la carta y a las reservas siguen funcionando.</li>
 </ol>
-<p>Hecho cada mes, esto mantiene tu ficha fresca y correcta, que es justo lo que premian tanto los clientes como Google. Todas las webs que hacemos incluyen dejar bien configurada tu ficha de Google Business. <a href="/es/demo">Pide una demo gratis en 24 horas</a> y paga solo si te gusta.</p>
+<p>Hecho cada mes, esto mantiene tu ficha fresca y correcta, que es justo lo que premian tanto los clientes como Google. La ficha la llevas tú, y funciona mejor con una buena web detrás. De esa parte sí nos encargamos nosotros. <a href="/es/demo">Pide una demo gratis en 24 horas</a> y paga solo si te gusta.</p>
 `,
     faqs: [
       { q: '¿Es gratis aparecer en Google Maps?', a: 'Sí. Crear y gestionar un Perfil de Empresa de Google es gratis. Solo pagas si decides hacer anuncios en Google, que es opcional.' },

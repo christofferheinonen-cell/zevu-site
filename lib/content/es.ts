@@ -25,7 +25,7 @@ const SECTORS_ES: Sector[] = [
     signs: [
       'Tu carta es un PDF que tarda una eternidad en abrirse en el móvil.',
       'Te llaman para preguntar cosas que tu web debería responder.',
-      'Google muestra horarios antiguos o las fotos de otra persona.',
+      'Tu web sigue enseñando los precios o el horario del año pasado.',
       'Los turistas no entienden tu web, así que pasan de largo.',
     ],
     features: [
@@ -33,7 +33,7 @@ const SECTORS_ES: Sector[] = [
       { title: 'Una carta siempre al día', body: 'El plato del día, un precio nuevo, algo agotado: la carta que ve el cliente es la que sirves. Sin PDFs ni reimpresiones.' },
       { title: 'Alérgenos, bien claros', body: 'Etiquetas de alérgenos en cada plato, para que el cliente lo sepa antes de preguntar y nadie interrumpa al equipo en pleno servicio.' },
       { title: 'Español, English y más', body: 'Tu web habla el idioma de tus clientes. Añade alemán, francés u holandés si tu calle está llena de ellos.' },
-      { title: 'En Google Maps', body: 'Configuramos y pulimos tu ficha de Google Business para que aparezcas cuando alguien busca “cenar cerca de mí”.' },
+      { title: 'Fácil de encontrar', body: 'La dirección, un enlace al mapa y el horario en un mismo sitio, para saber cómo llegar con un toque.' },
       { title: 'Grupos y eventos', body: 'Un formulario de verdad para cumpleaños, cenas de empresa y bodas: las reservas que más valen.' },
     ],
     concept: 'oleaje',
@@ -67,7 +67,7 @@ const SECTORS_ES: Sector[] = [
       { title: 'Una carta de copas que vende', body: 'Cócteles de autor con una frase de historia cada uno. Funciona mejor que una lista de ingredientes.' },
       { title: 'El happy hour, en primer plano', body: 'La oferta que trae a la gente a las 19:00 en lugar de a las 23:00, en la primera pantalla.' },
       { title: 'Reservas de grupo y fiestas', body: 'Cumpleaños, despedidas, afterworks. Un formulario, todos los detalles, directo a tu correo.' },
-      { title: 'Horario de noche en Google', body: 'Horarios correctos, la categoría adecuada y fotos reales, para salir en “bares abiertos ahora”.' },
+      { title: 'Horario de noche, bien claro', body: 'La hora de cierre de madrugada y los horarios de festivos, escritos para que nadie dude de si sigues abierto.' },
       { title: 'Diseño con actitud', body: 'Tu bar tiene personalidad. Tu web debería tener la misma, no la de una plantilla.' },
     ],
     concept: 'nocturno',
@@ -97,18 +97,18 @@ const SECTORS_ES: Sector[] = [
       'Vendes café en grano o merchandising, pero solo en el mostrador.',
     ],
     features: [
-      { title: 'Horarios de fiar', body: 'Festivos, cierres antes de hora, horario de verano. Bien visibles y coincidiendo con tu ficha de Google.' },
+      { title: 'Horarios de fiar', body: 'Festivos, cierres antes de hora, horario de verano. Bien visibles, para que nadie vaya en balde.' },
       { title: 'Una carta con personalidad', body: 'Tus cafés de origen, tu brunch, tu vitrina de bollería, presentados con el cariño que les pones.' },
       { title: 'Pedir para recoger', body: 'Recogida opcional para que tus habituales se salten la cola de camino al trabajo.' },
       { title: 'Una pequeña tienda online', body: 'Vende café en grano, tarjetas regalo o merchandising a quienes ya adoran tu café.' },
       { title: '¿Se puede trabajar?', body: 'Wifi, enchufes, horas tranquilas, perros bienvenidos. Cuenta lo que de verdad hace que alguien elija una cafetería.' },
-      { title: 'Te encuentran cuando importa', body: 'Google Maps bien configurado, para salir en “café cerca de mí” un martes a las 8:47.' },
+      { title: 'Fácil de encontrar', body: 'La dirección, un enlace al mapa y el horario de hoy, a mano para quien necesita un café un martes a las 8:47.' },
     ],
     concept: 'almendro',
     faqs: [
       { q: '¿Necesito pedidos online?', a: 'No necesariamente. A muchas cafeterías les basta con horarios correctos y una gran carta. Te diremos con sinceridad si te compensa.' },
       { q: '¿Puedo vender café en grano online?', a: 'Sí. Podemos añadir una pequeña tienda con pago con tarjeta para café, tarjetas regalo o merchandising.' },
-      { q: 'Vamos a abrir una cafetería. ¿Cuándo empezamos?', a: 'Lo ideal es seis u ocho semanas antes de abrir, para que tu web y tu ficha de Google estén activas y generando interés desde el primer día.' },
+      { q: 'Vamos a abrir una cafetería. ¿Cuándo empezamos?', a: 'Lo ideal es seis u ocho semanas antes de abrir, para que tu web esté activa y generando interés desde el primer día.' },
     ],
   },
   {
@@ -119,7 +119,7 @@ const SECTORS_ES: Sector[] = [
     teaser: 'Peluquerías, estudios, tiendas, alojamientos, clínicas. Negocios de barrio con puerta a la calle.',
     metaTitle: 'Webs para negocios locales en España | Zevu',
     metaDescription:
-      'Webs para peluquerías, tiendas, estudios, alojamientos y otros negocios locales en España. Reservas, versión en dos idiomas y Google Maps.',
+      'Webs para peluquerías, tiendas, estudios, alojamientos y otros negocios locales en España. Reservas, precios claros y todas las páginas en español e inglés.',
     eyebrow: 'Webs para negocios locales en España',
     headline: ['¿No tienes un restaurante?', 'También es lo nuestro.'],
     intro:
@@ -134,7 +134,7 @@ const SECTORS_ES: Sector[] = [
       { title: 'Citas y reservas', body: 'Que tus clientes reserven su hora solos, conectado al calendario que ya usas.' },
       { title: 'Servicios y precios', body: 'Información clara y honesta que responde a las dudas antes de que tengan que llamar.' },
       { title: 'En dos idiomas desde el primer día', body: 'Versión en español y en inglés de cada página, para que vecinos y visitantes se sientan como en casa.' },
-      { title: 'Google Maps y reseñas', body: 'Una ficha de Google cuidada y una forma sencilla de que tus clientes contentos dejen su reseña.' },
+      { title: 'Contacto fácil', body: 'La dirección, un enlace al mapa, el teléfono y WhatsApp donde la gente los busca, para escribirte o llamarte con un toque.' },
       { title: 'Rápida en cualquier móvil', body: 'Tu web carga deprisa incluso con un 4G irregular, que es donde están tus clientes.' },
       { title: 'Siempre correcta', body: 'Precios, fotos y horarios que coinciden con la realidad, para que nadie se lleve una sorpresa al llegar.' },
     ],
@@ -154,7 +154,7 @@ export const es: SiteContent = {
   meta: {
     homeTitle: 'Zevu — Webs para restaurantes, bares y cafeterías en España',
     homeDescription:
-      'Un pequeño estudio de diseño en España que crea webs rápidas y bonitas para restaurantes, bares y cafeterías: cartas que se abren al instante, reservas que llegan a tu correo y una ficha de Google que de verdad aparece.',
+      'Un pequeño estudio de diseño en España que crea webs rápidas y bonitas para restaurantes, bares y cafeterías: cartas que se abren al instante y reservas que llegan a tu correo.',
     contactTitle: 'Empieza tu proyecto | Zevu',
     contactDescription: 'Cuéntanos cómo es tu restaurante, bar o cafetería. Respondemos en un día laborable con consejos sinceros y un precio cerrado.',
     ogAlt: 'Zevu — Webs para restaurantes, bares y cafeterías en España',
@@ -175,7 +175,7 @@ export const es: SiteContent = {
     lead: 'Webs que',
     rotating: ['llenan mesas.', 'sirven más copas.', 'agotan el pan.', 'crean habituales.'],
     body:
-      'Zevu diseña y desarrolla webs rápidas y bonitas para restaurantes, bares y cafeterías. Cartas que se abren al instante, reservas que llegan a tu correo y una ficha de Google que de verdad aparece.',
+      'Zevu diseña y desarrolla webs rápidas y bonitas para restaurantes, bares y cafeterías. Cartas que se abren al instante y reservas que llegan a tu correo.',
     primary: 'Pide tu demo gratis',
     secondary: 'Ver trabajos',
   },
@@ -211,7 +211,7 @@ export const es: SiteContent = {
   menu: {
     eyebrow: 'Menús',
     title: ['Precios claros.', 'Sin sorpresas.'],
-    note: 'Todos los paquetes incluyen diseño, desarrollo, adaptación a móvil, configuración de tu ficha de Google Business y versión en español e inglés. IVA no incluido.',
+    note: 'Todos los paquetes incluyen diseño, desarrollo, adaptación a móvil y versión en español e inglés. IVA no incluido.',
     vat: '+ IVA',
     order: 'Pide tu demo gratis',
     items: [
@@ -228,7 +228,7 @@ export const es: SiteContent = {
     steps: [
       { course: 'Aperitivo', title: 'Un café y una charla', body: 'Una llamada corta o una visita. Entendemos qué hace único tu local y te damos un precio cerrado, por escrito.' },
       { course: 'Primero', title: 'Diseño', body: 'Ves tu nueva página de inicio diseñada de verdad, en tu móvil, antes de construir nada. Dos rondas de cambios incluidas.' },
-      { course: 'Segundo', title: 'Desarrollo', body: 'La construimos rápido y bien: carta, reservas, idiomas, Google. Tú mandas fotos y textos; del resto nos ocupamos nosotros.' },
+      { course: 'Segundo', title: 'Desarrollo', body: 'La construimos rápido y bien: carta, reservas, idiomas. Tú mandas fotos y textos; del resto nos ocupamos nosotros.' },
       { course: 'Postre', title: 'Lanzamiento', body: 'Publicamos la web, lo revisamos todo contigo en tu propio móvil y seguimos en WhatsApp para lo que venga después.' },
     ],
   },
@@ -244,7 +244,7 @@ export const es: SiteContent = {
     side: '¿Tienes otra duda? Pregúntanos. Recibirás una respuesta clara, no un discurso de ventas.',
     items: [
       { q: '¿Cuánto se tarda?', a: 'Una web de una página suele estar lista en 2–4 días. Una web completa con carta y reservas, en una semana, y una totalmente a medida, en unas semanas. La mayor parte de ese tiempo es esperar fotos y textos, y te ayudamos con ambos.' },
-      { q: '¿Necesito saber algo técnico?', a: 'No. Nos encargamos del dominio, el hosting, el correo y Google. No tienes que tocar nada.' },
+      { q: '¿Necesito saber algo técnico?', a: 'No. Nos encargamos del dominio, el hosting y el correo. No tienes que tocar nada.' },
       { q: '¿Mi web estará en español y en inglés?', a: 'Sí. Todas las webs que hacemos tienen versión en español y en inglés, y podemos añadir más idiomas en zonas con mucho turismo.' },
       { q: '¿Podéis rediseñar mi web actual?', a: 'Claro. Mantenemos lo que funciona, trasladamos tu dominio sin cortes y nos aseguramos de que Google no te pierda la pista.' },
       { q: '¿Qué pasa después del lanzamiento?', a: 'Tu web sigue rápida, segura y con copias de seguridad. El plan de mantenimiento cubre hosting, actualizaciones y pequeños cambios cuando los necesites.' },
