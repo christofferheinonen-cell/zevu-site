@@ -118,7 +118,7 @@ const ART: Record<string, ReactNode> = {
     <>
       <path className="k" d="M84 38h72l4 14H80z" />
       <path className="w" d="M84 52h72l-9 102H93z" />
-      <path className="o" d="M85.5 82h69l-4 40h-61z" />
+      <path className="o" d="M91 82h58l-3.6 40H94.6z" />
       <circle className="k" cx="120" cy="102" r="11" />
       <path className="so" strokeWidth="2.5" d="M114 110q3-6 6-8t6-8" />
     </>
