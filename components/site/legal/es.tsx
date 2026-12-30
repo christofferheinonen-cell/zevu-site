@@ -65,13 +65,13 @@ export function PrivacyEs() {
 
       <h2>2. Qué datos tratamos</h2>
       <h3>Formularios de demo y de contacto</h3>
-      <p>Cuando rellenas un formulario en la página de inicio, en las páginas por sector (restaurantes, bares, cafeterías y otros negocios), en la página de la demo o en la de contacto, en español o en inglés, recibimos:</p>
+      <p>Cuando rellenas un formulario en la página de inicio, en las páginas por sector (restaurantes, bares, cafeterías y otros negocios), en las páginas por zona (Málaga, Costa del Sol, Costa Blanca y Mallorca), en la página de la demo o en la de contacto, en español o en inglés, recibimos:</p>
       <ul>
         <li>tipo de negocio (restaurante, bar, cafetería u otro)</li>
         <li>tu nombre (no se pide en la página de la demo)</li>
         <li>nombre del negocio</li>
         <li>correo electrónico y teléfono / WhatsApp (en la página de la demo, solo el que elijas darnos; en los demás formularios el teléfono es opcional)</li>
-        <li>un enlace a tu web, Instagram o ficha de Google Maps (en la página de la demo puedes escribir tu localidad en su lugar o dejarlo vacío; obligatorio en los formularios de la página de inicio y de las páginas por sector; opcional en el de contacto)</li>
+        <li>un enlace a tu web, Instagram o ficha de Google Maps (en la página de la demo puedes escribir tu localidad en su lugar o dejarlo vacío; obligatorio en los formularios de la página de inicio, de las páginas por sector y de las páginas por zona; opcional en el de contacto)</li>
         <li>tu mensaje (opcional, no se pide en la página de la demo)</li>
         <li>la página desde la que envías el formulario y, si vienes de la sección de precios, el paquete elegido</li>
         <li>si llegaste desde uno de nuestros anuncios u otro enlace que hayamos etiquetado, la etiqueta de ese enlace: dónde estaba publicado, la campaña y el nombre del anuncio. La usamos para saber qué anuncios funcionan. Es la misma para todas las personas que pulsan ese enlace y no la guardamos en tu dispositivo</li>
