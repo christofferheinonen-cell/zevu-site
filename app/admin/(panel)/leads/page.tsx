@@ -34,9 +34,9 @@ export default async function LeadsPage() {
                 <th>Phone</th>
                 <th>Business</th>
                 <th>Type</th>
+                <th>Came from</th>
                 <th>Message</th>
                 <th>Source</th>
-                <th>Came from</th>
                 <th aria-label="Actions" />
               </tr>
             </thead>
@@ -49,9 +49,9 @@ export default async function LeadsPage() {
                   <td className="adm-nowrap">{l.phone || '—'}</td>
                   <td>{l.company || '—'}</td>
                   <td>{l.industry || '—'}</td>
+                  <td>{cameFrom(l.utm)}</td>
                   <td style={{ minWidth: 240, whiteSpace: 'pre-wrap' }}>{l.message || '—'}</td>
                   <td className="adm-nowrap">{l.source || '—'}</td>
-                  <td>{cameFrom(l.utm)}</td>
                   <td className="adm-nowrap"><DeleteLead id={l.id} name={l.name || l.company || l.email || l.phone} /></td>
                 </tr>
               ))}
