@@ -1,12 +1,18 @@
 import Link from 'next/link'
-import type { ConceptKey, SiteContent } from '@/lib/content'
-import { RAIZ_LINE, RAIZ_WINES, WORK_UI, caseForConcept, casePath } from '@/lib/content/work'
+import type { ConceptKey, Locale, SiteContent } from '@/lib/content'
+import { RAIZ_LINE, RAIZ_WINES, WORK_UI, caseForConcept, casePath, findCase } from '@/lib/content/work'
 import { HOME_PHOTOS } from '@/lib/content/home-photos'
 import { bodoniLazy } from '@/lib/fonts-bodoni-lazy'
 import { Arrow } from './Icons'
 import Tilt from './Tilt'
 import Photo from './work/Photo'
 import { SpainTime } from './Clock'
+
+/* The real website exists, so this is its screenshot from the case study at /work/ondina. */
+function Ondina({ locale }: { locale: Locale }) {
+  const site = findCase('ondina')!.copy[locale].blocks.find(b => b.type === 'website')!
+  return <Photo p={site.desktop} className="zv-photo" sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1100px) 92vw, 54vw" />
+}
 
 function Oleaje() {
   return (
@@ -172,7 +178,7 @@ function Mies() {
   )
 }
 
-const RENDER: Record<ConceptKey, () => React.ReactElement> = { oleaje: Oleaje, nocturno: Nocturno, almendro: Almendro, raiz: Raiz, olaola: OlaOla, mies: Mies }
+const RENDER: Record<ConceptKey, (p: { locale: Locale }) => React.ReactElement> = { ondina: Ondina, oleaje: Oleaje, nocturno: Nocturno, almendro: Almendro, raiz: Raiz, olaola: OlaOla, mies: Mies }
 
 export function ConceptFrame({ k, c }: { k: ConceptKey; c: SiteContent }) {
   const concept = c.concepts.find(x => x.key === k)!
@@ -180,23 +186,24 @@ export function ConceptFrame({ k, c }: { k: ConceptKey; c: SiteContent }) {
   return (
     <Tilt className="zv-frame">
       <div className="zv-frame-body" role="img" aria-label={c.workSection.frameAria(concept.name, concept.kind)}>
-        <Body />
+        <Body locale={c.locale} />
       </div>
     </Tilt>
   )
 }
 
+/** The homepage list. Mies is left out here: it is only the example on the page for other businesses. */
 export default function Concepts({ c }: { c: SiteContent }) {
   return (
     <div className="zv-concepts">
-      {c.concepts.map((x, i) => {
+      {c.concepts.filter(x => x.key !== 'mies').map((x, i) => {
         const study = caseForConcept(x.key)
         const href = study && casePath(c.locale, study.slug)
         const photo = HOME_PHOTOS[c.locale].cards[x.key]
         const frame = photo ? (
           <Tilt className="zv-frame">
             <div style={{ aspectRatio: `${photo.width} / ${photo.height}` }}>
-              <Photo p={photo} className="zv-photo" sizes={`(max-width: 760px) calc(100vw - 32px), ${x.key === 'raiz' ? '(max-width: 1100px) 92vw, 54vw' : '46vw'}`} />
+              <Photo p={photo} className="zv-photo" sizes="(max-width: 760px) calc(100vw - 32px), 54vw" />
             </div>
           </Tilt>
         ) : <ConceptFrame k={x.key} c={c} />

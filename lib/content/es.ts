@@ -200,9 +200,10 @@ export const es: SiteContent = {
     frameAria: (name, kind) => `Web de concepto para ${name}, ${kind.toLowerCase()}`,
   },
   concepts: [
+    { key: 'ondina', name: 'Ondina', kind: 'Beach club', note: 'La playa vista desde arriba, con el nombre sobre el agua. Cada cliente elige su sombrilla en un plano de la arena.', tags: ['Reserva de sombrillas', 'Carta', 'ES / EN'] },
     { key: 'oleaje', name: 'Taberna Oleaje', kind: 'Marisquería', note: 'Serif editorial, azul vidrio de mar y la pesca del día con precio a pie de pantalla.', tags: ['Reservas', 'Menú del día', 'ES / EN'] },
     { key: 'nocturno', name: 'Nocturno', kind: 'Coctelería', note: 'Oscura, potente y condensada. Lo primero que ves es el cartel de esta noche.', tags: ['Agenda de eventos', 'Happy hour', 'Reservas de grupo'] },
-    { key: 'almendro', name: 'Almendro', kind: 'Cafetería', note: 'Una cafetería que trata la mañana como una estación de tren. Un nombre en azul y una frase en el vaso: “Coffee and departures”.', tags: ['Reloj en directo', 'Bollería del día', 'Pedir para recoger'] },
+    { key: 'almendro', name: 'Almendro', kind: 'Cafetería', note: 'Una cafetería que trata la mañana como una estación de tren. La bollería del día sale en un panel de salidas, junto a un reloj en directo.', tags: ['Reloj en directo', 'Bollería del día', 'Pedir para recoger'] },
     { key: 'raiz', name: 'Raíz', kind: 'Bar de vino natural', note: 'Una etiqueta de vino a pantalla completa. Cada botella tiene un medidor de cuerpo, funk y burbuja en vez de notas de cata.', tags: ['Carta de vinos', 'Eventos', 'ES / EN'] },
     { key: 'olaola', name: 'Ola Ola', kind: 'Chiringuito', note: 'Supergráficos de atardecer setenteros, una cuenta atrás hasta la hora dorada y las hamacas que quedan libres.', tags: ['Reserva de hamacas', 'Condiciones en directo', 'Carta'] },
     { key: 'mies', name: 'Mies', kind: 'Panadería', note: 'Papel de estraza y sellos de goma. Los panes reciben el sello de “agotado” en pantalla según se venden.', tags: ['Stock en directo', 'Encargos', 'Horario'] },

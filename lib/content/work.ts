@@ -168,6 +168,7 @@ const raizDetails: [string, string][] = [['Garnacha', '2026'], ['Gredos', '75 cl
 export const CASES: CaseStudy[] = [
   {
     slug: 'ondina',
+    concept: 'ondina',
     name: 'Ondina',
     colors: { deep: '#123c42', light: '#eadfca', mid: '#c9b697', card: '#f5efe3', text: '#1a1612', name: '#f1ebe0' },
     shade: {

@@ -1,6 +1,6 @@
 export type Locale = 'en' | 'es'
 export type SectorKey = 'restaurants' | 'bars' | 'coffee-shops' | 'other-businesses'
-export type ConceptKey = 'oleaje' | 'nocturno' | 'almendro' | 'raiz' | 'olaola' | 'mies'
+export type ConceptKey = 'ondina' | 'oleaje' | 'nocturno' | 'almendro' | 'raiz' | 'olaola' | 'mies'
 /** Canonical (English) business type stored with each lead, whatever the language. */
 export type LeadType = 'Restaurant' | 'Bar' | 'Coffee shop' | 'Other'
 

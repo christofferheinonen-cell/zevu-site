@@ -197,9 +197,10 @@ export const en: SiteContent = {
     frameAria: (name, kind) => `Concept website for ${name}, a ${kind.toLowerCase()}`,
   },
   concepts: [
+    { key: 'ondina', name: 'Ondina', kind: 'Beach club', note: 'The beach seen from above, with the name set in the water. Guests pick their own umbrella on a plan of the sand.', tags: ['Umbrella bookings', 'Menu', 'EN / ES'] },
     { key: 'oleaje', name: 'Taberna Oleaje', kind: 'Seafood restaurant', note: 'Editorial serif, sea-glass blue, and today’s catch priced along the bottom of the screen.', tags: ['Bookings', 'Daily menu', 'EN / ES'] },
     { key: 'nocturno', name: 'Nocturno', kind: 'Cocktail bar', note: 'Dark, loud and condensed. Tonight’s line-up is the first thing you see.', tags: ['Events calendar', 'Happy hour', 'Group bookings'] },
-    { key: 'almendro', name: 'Almendro', kind: 'Coffee bar', note: 'A coffee bar that treats the morning like a train station. One blue name, and one line on the cup: “Coffee and departures”.', tags: ['Live clock', 'Daily bakes', 'Order ahead'] },
+    { key: 'almendro', name: 'Almendro', kind: 'Coffee bar', note: 'A coffee bar that treats the morning like a train station. The day’s bakes go up on a departures board, next to a live clock.', tags: ['Live clock', 'Daily bakes', 'Order ahead'] },
     { key: 'raiz', name: 'Raíz', kind: 'Natural wine bar', note: 'A wine label blown up to full screen. Every bottle gets a body, funk and fizz meter instead of tasting notes.', tags: ['Wine list', 'Events', 'EN / ES'] },
     { key: 'olaola', name: 'Ola Ola', kind: 'Chiringuito', note: 'Seventies sunset supergraphics, a countdown to golden hour, and how many sunbeds are left.', tags: ['Sunbed bookings', 'Live conditions', 'Menu'] },
     { key: 'mies', name: 'Mies', kind: 'Bakery', note: 'Butcher-paper brown and rubber stamps. Loaves get stamped “agotado” on screen as they sell out.', tags: ['Live stock', 'Pre-orders', 'Opening hours'] },
