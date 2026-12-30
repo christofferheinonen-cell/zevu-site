@@ -101,7 +101,7 @@ function Almendro() {
           ))}
         </div>
       </div>
-      <div className="c-al-foot"><span>Order ahead →</span><span>Oat milk, no extra charge</span></div>
+      <div className="c-al-foot"><span>See the menu →</span><span>Oat milk, no extra charge</span></div>
     </div>
   )
 }

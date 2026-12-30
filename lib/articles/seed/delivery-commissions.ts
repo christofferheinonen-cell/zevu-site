@@ -15,7 +15,7 @@ export const deliveryCommissions: Article[] = [
     focusKeyword: 'delivery app commissions',
     excerpt: 'Delivery apps bring orders, but the commission on each one can wipe out most of the profit. Here’s how to move repeat customers to direct ordering without losing the reach.',
     publishAt: '2026-12-21T11:15:00.000Z',
-    updatedAt: '2026-12-21T11:18:00.000Z',
+    updatedAt: '2026-12-30T20:08:00.000Z',
     body: `
 <p><strong>Short answer:</strong> you don’t have to leave Glovo, Just Eat or Uber Eats to cut delivery app commissions. Keep them for new customers, and move repeat customers to ordering directly from you: a simple order page or takeaway by phone or WhatsApp. Price app orders to cover the commission, and make the direct route the easiest one.</p>
 
@@ -47,7 +47,7 @@ export const deliveryCommissions: Article[] = [
 <li>App prices that cover the commission, where your contract allows</li>
 <li>Direct ordering promoted to repeat customers</li>
 </ul>
-<p>The same idea works for table bookings: see <a href="/blog/restaurant-bookings-without-commission">restaurant bookings without commission</a>. Online ordering is included in our Degustación package. Want to see how your own ordering page could look? Get a <a href="/demo">free demo within 24 hours</a>, and only pay if you like it.</p>
+<p>The same idea works for table bookings: see <a href="/blog/restaurant-bookings-without-commission">restaurant bookings without commission</a>. We don’t build ordering systems, but we do build the website that sends people to yours. Get a <a href="/demo">free demo within 24 hours</a>, and only pay if you like it.</p>
 `,
     faqs: [
       { q: 'How can restaurants reduce delivery app commissions?', a: 'Keep the apps for new customers, but move repeat customers to direct ordering through your website, phone or WhatsApp, offer collection, and price app orders to cover the commission where your contract allows.' },
@@ -66,7 +66,7 @@ export const deliveryCommissions: Article[] = [
     focusKeyword: 'comisiones de Glovo',
     excerpt: 'Las apps de delivery traen pedidos, pero la comisión de cada uno puede llevarse casi todo el beneficio. Así puedes pasar a tus clientes habituales al pedido directo sin perder alcance.',
     publishAt: '2026-12-21T11:21:00.000Z',
-    updatedAt: '2026-12-21T11:24:00.000Z',
+    updatedAt: '2026-12-30T20:08:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> no hace falta salir de Glovo, Just Eat o Uber Eats para reducir las comisiones de Glovo y compañía. Mantenlas para captar clientes nuevos y pasa a los que repiten al pedido directo: una página de pedidos sencilla o recogida en local por teléfono o WhatsApp. Ajusta los precios en las apps para cubrir la comisión y haz que pedirte directamente sea lo más fácil.</p>
 
@@ -98,7 +98,7 @@ export const deliveryCommissions: Article[] = [
 <li>Precios en las apps que cubran la comisión, si tu contrato lo permite</li>
 <li>El pedido directo, promocionado a los clientes que repiten</li>
 </ul>
-<p>Lo mismo funciona con las reservas de mesa: mira <a href="/es/blog/reservas-sin-comision-restaurante">reservas sin comisión</a>. Los pedidos online están incluidos en nuestro paquete Degustación. ¿Quieres ver cómo sería tu propia página de pedidos? Pide una <a href="/es/demo">demo gratis en 24 horas</a> y paga solo si te gusta.</p>
+<p>Lo mismo funciona con las reservas de mesa: mira <a href="/es/blog/reservas-sin-comision-restaurante">reservas sin comisión</a>. No hacemos sistemas de pedidos, pero sí la web que lleva a la gente al tuyo. Pide una <a href="/es/demo">demo gratis en 24 horas</a> y paga solo si te gusta.</p>
 `,
     faqs: [
       { q: '¿Cómo puede un restaurante reducir las comisiones de Glovo y Just Eat?', a: 'Manteniendo las apps para clientes nuevos, pero pasando a los habituales al pedido directo por la web, teléfono o WhatsApp, ofreciendo recogida en local y ajustando los precios en las apps para cubrir la comisión si el contrato lo permite.' },
