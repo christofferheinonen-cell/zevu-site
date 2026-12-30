@@ -2,7 +2,7 @@ import 'server-only'
 import { absoluteUrl } from '@/lib/seo'
 import { CONTENT, pathFor, type Locale } from '@/lib/content'
 import { demoPath } from '@/lib/content/demo'
-import { MALAGA_PATHS } from '@/lib/content/malaga'
+import { AREAS } from '@/lib/content/areas'
 import { WORK_PAIRS } from '@/lib/content/work'
 import { PAGE_UPDATED } from '@/lib/content/updated'
 import { LEGAL_PAGES, LEGAL_UPDATED, legalPath } from '@/lib/content/legal'
@@ -37,7 +37,9 @@ export async function sitemapEntries(now = new Date()): Promise<SitemapEntry[]> 
     }))
   )
   for (const locale of locales) {
-    entries.push({ loc: absoluteUrl(MALAGA_PATHS[locale]), lastmod: pageDate(PAGE_UPDATED.malaga), changefreq: 'monthly', priority: 0.8 })
+    for (const a of AREAS) {
+      entries.push({ loc: absoluteUrl(a.content[locale].path), lastmod: pageDate(PAGE_UPDATED[a.key]), changefreq: 'monthly', priority: 0.8 })
+    }
     entries.push({ loc: absoluteUrl(demoPath(locale)), lastmod: pageDate(PAGE_UPDATED.demo), changefreq: 'monthly', priority: 0.8 })
     for (const pair of WORK_PAIRS) {
       entries.push({ loc: absoluteUrl(pair[locale === 'en' ? 0 : 1]), lastmod: pageDate(PAGE_UPDATED.work), changefreq: 'monthly', priority: 0.7 })

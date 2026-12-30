@@ -1,3 +1,4 @@
+import type { AreaKey } from './areas'
 import type { SectorKey } from './types'
 
 /**
@@ -5,14 +6,16 @@ import type { SectorKey } from './types'
  * IndexNow. Use YYYY-MM-DD, or a full timestamp for a second change on one day. Update a date only when that page's own content changes. The blog
  * index and articles are dated from the articles themselves.
  */
-export const PAGE_UPDATED: Record<'home' | 'contact' | 'demo' | 'malaga' | 'work' | SectorKey, string> = {
+export const PAGE_UPDATED: Record<'home' | 'contact' | 'demo' | 'work' | AreaKey | SectorKey, string> = {
   home: '2026-12-29',
   contact: '2026-12-27',
   demo: '2026-12-29',
-  restaurants: '2026-12-29',
+  restaurants: '2026-12-30',
   bars: '2026-12-29',
   'coffee-shops': '2026-12-28',
   'other-businesses': '2026-12-28',
-  malaga: '2026-12-28',
+  malaga: '2026-12-30',
+  'costa-blanca': '2026-12-30',
+  mallorca: '2026-12-30',
   work: '2026-12-29',
 }
