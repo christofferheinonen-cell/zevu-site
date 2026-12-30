@@ -10,6 +10,7 @@ Website studio for restaurants, bars and coffee shops in Spain. Next.js (App Rou
 | `app/(en)/…` | English pages at the root: `/`, `/restaurants`, `/bars`, `/coffee-shops`, `/other-businesses`, `/blog`, `/contact` |
 | `app/(es)/es/…` | Spanish pages: `/es`, `/es/restaurantes`, `/es/bares`, `/es/cafeterias`, `/es/otros-negocios`, `/es/blog`, `/es/contacto` |
 | `lib/content/work.ts` | Case studies at `/work` and `/es/proyectos`. Add one by adding an entry here and its images in `public/work/`. |
+| `lib/content/areas.ts` | The local pages (Málaga, Costa Blanca, Mallorca). Copy is in one file per area, the shared package list in `area-shared.ts`, and the layout in `components/site/views/AreaView.tsx`. The footer, the restaurant pages and the language switch follow this list; the sitemap doesn't, so add a page there when it is approved. |
 | `components/concepts/`, `lib/content/concepts/` | The working concept websites for Ondina and Raíz (`/work/<slug>/website`, `/es/proyectos/<slug>/web`). Not in the sitemap and set to noindex, because the venues are imaginary. Their booking forms send nothing. Screenshots of them on the case studies are in `public/work/*-site-*`: retake them after a design change. |
 | `components/site/views/` | Page layouts shared by both languages |
 | `app/site.css` | The public site's styles: Inter Tight, black on white, one orange (`--accent`, text on it is always black). Fraunces is only in the logo (`lib/fonts-logo.ts`, a file with just its letters) and in the venues' designs. |

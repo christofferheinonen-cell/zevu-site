@@ -456,7 +456,7 @@ body:has(.zv)::before { display: none; }
 
 /* ---------- Footer ---------- */
 .zv-foot { background: var(--ink); color: var(--on-dark); padding: 96px 0 0; overflow: hidden; }
-.zv-foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 40px; padding-bottom: 72px; }
+.zv-foot-grid { display: grid; grid-template-columns: 1.4fr 1fr 0.8fr 0.8fr 1.1fr; gap: 40px; padding-bottom: 72px; }
 .zv-foot h4 { font-size: 16px; font-weight: 400; margin-bottom: 18px; }
 .zv-foot ul { list-style: none; display: grid; gap: 8px; }
 .zv-foot li a { color: rgba(255, 255, 255, 0.85); }
@@ -479,6 +479,8 @@ body:has(.zv)::before { display: none; }
 .zv-signs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 48px; }
 .zv-sign { padding: 26px 0; border-top: 1px solid var(--line-2); font-size: clamp(22px, 2vw, 28px); line-height: 1.2; letter-spacing: -0.035em; font-weight: 500; }
 .zv-feats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line-2); border: 1px solid var(--line-2); }
+/* Five items: the last one fills the row, in two columns and in three. */
+.zv-feats--5 > :last-child { grid-column: span 2; }
 .zv-feat { background: var(--paper); padding: 36px 32px 40px; }
 .zv-feat h3 { margin: 0 0 12px; }
 .zv-feat p { color: var(--ink-2); font-size: 17px; }
@@ -526,6 +528,7 @@ body:has(.zv)::before { display: none; }
   .zv-row { grid-template-columns: minmax(0, 1fr) 44px; gap: 14px; padding: 26px 0; }
   .zv-row-a { width: 44px; height: 44px; }
   .zv-courses, .zv-included, .zv-feats, .zv-signs, .zv-others, .zv-form-row { grid-template-columns: 1fr; }
+  .zv-feats--5 > :last-child { grid-column: auto; }
   .zv-care { grid-template-columns: 1fr; gap: 10px; }
   .zv-foot-grid { grid-template-columns: 1fr; }
   .zv-shero { padding-top: 124px; }

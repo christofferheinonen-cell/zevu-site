@@ -5,6 +5,7 @@ import { WhatsAppLink } from './WhatsApp'
 import { CONTACT_EMAIL, PHONE_DISPLAY, WHATSAPP_NUMBER } from '@/lib/seo'
 import { PATH_PAIRS, pathFor, type SiteContent } from '@/lib/content'
 import { WORK_PATHS, WORK_UI } from '@/lib/content/work'
+import { AREAS, AREA_UI } from '@/lib/content/areas'
 import { LEGAL_UI, legalPath } from '@/lib/content/legal'
 
 export default function Footer({ c }: { c: SiteContent }) {
@@ -26,6 +27,14 @@ export default function Footer({ c }: { c: SiteContent }) {
             <ul>
               {c.sectors.map(s => (
                 <li key={s.key}><Link href={pathFor(c.locale, s.key)}>{s.label}</Link></li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h4>{AREA_UI[c.locale].footer}</h4>
+            <ul>
+              {AREAS.map(a => (
+                <li key={a.key}><Link href={a.content[c.locale].path}>{a.content[c.locale].crumb}</Link></li>
               ))}
             </ul>
           </div>

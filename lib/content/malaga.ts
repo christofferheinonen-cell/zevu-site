@@ -1,44 +1,25 @@
-import { getContent } from './index'
-import type { ConceptKey, Locale, QA } from './types'
+import { areaPrices, type AreaContent } from './area-shared'
+import type { Locale } from './types'
 
 /**
  * Copy for the Málaga page. Prices come from the pricing section so they can't
  * drift apart. Never claim an office, clients, reviews or results in Málaga.
  */
-export interface MalagaContent {
-  path: string
-  metaTitle: string
-  metaDescription: string
-  crumb: string
-  /** Link to this page from the restaurants page. */
-  link: { before: string; text: string }
-  headline: [string, string]
-  intro: string
-  heroConcept: ConceptKey
-  local: { eyebrow: string; title: [string, string]; lede: string; items: { title: string; body: string }[] }
-  included: { title: [string, string]; items: string[] }
-  concepts: { eyebrow: string; title: [string, string]; lede: string; keys: ConceptKey[] }
-  faqs: QA[]
-}
-
 export const MALAGA_PATHS: Record<Locale, string> = {
   en: '/restaurant-website-design-malaga',
   es: '/es/diseno-web-restaurantes-malaga',
 }
 
-const prices = (locale: Locale) => getContent(locale).menu.items.map(i => i.price.replace(/\s*\+$/, ''))
-
-function en(): MalagaContent {
-  const [tapa, menu, custom] = prices('en')
+function en(): AreaContent {
+  const [tapa, menu, custom] = areaPrices('en')
   return {
     path: MALAGA_PATHS.en,
     metaTitle: 'Restaurant Website Design in Málaga | Zevu',
     metaDescription: `Website design for restaurants, bars and cafés in Málaga. Menu in Spanish and English, a booking or WhatsApp button, from ${tapa} + IVA. Free demo in 24 hours.`,
     crumb: 'Málaga',
-    link: { before: 'Is your place in Málaga? Read about', text: 'restaurant website design in Málaga' },
     headline: ['Restaurant website', 'design in Málaga.'],
     intro: `Zevu designs and builds websites for restaurants, bars and cafés in Málaga, in Spanish and English. Prices start at ${tapa} + IVA for a one-page site with your menu, hours, location and a booking or WhatsApp button. Tell us about your place and you get a free demo within 24 hours, before you pay anything.`,
-    heroConcept: 'olaola',
+    hero: { concept: 'olaola' },
     local: {
       eyebrow: 'In Málaga',
       title: ['What a website here', 'has to get right.'],
@@ -52,20 +33,7 @@ function en(): MalagaContent {
         { title: 'Easy to find, centre or beach', body: '“Near Plaza de la Merced” is enough for a local. A visitor needs the street, a landmark, and to know whether you are in the centre or out in El Palo. We add a map, and write the address exactly as it appears on your Google listing.' },
       ],
     },
-    included: {
-      title: ['What’s', 'included.'],
-      items: [
-        'A design made for your place. We don’t use templates.',
-        'Your menu as a web page, in Spanish and English.',
-        'A booking or WhatsApp button, always within reach.',
-        'Hours, map and address that match your Google listing.',
-        'Your Google Business Profile, set up with the site.',
-        'A domain, content and website that belong to you.',
-      ],
-    },
     concepts: {
-      eyebrow: 'Concepts',
-      title: ['Imaginary venues,', 'real designs.'],
       lede: 'These are concept sites, not client work. The chiringuito at the top of the page is one too. They show how different two places can look. Yours would start from your own food, room and people.',
       keys: ['oleaje', 'raiz'],
     },
@@ -79,17 +47,16 @@ function en(): MalagaContent {
   }
 }
 
-function es(): MalagaContent {
-  const [tapa, menu, custom] = prices('es')
+function es(): AreaContent {
+  const [tapa, menu, custom] = areaPrices('es')
   return {
     path: MALAGA_PATHS.es,
     metaTitle: 'Diseño web para restaurantes en Málaga | Zevu',
     metaDescription: `Diseño web para restaurantes, bares y cafeterías en Málaga. Carta en español e inglés, botón de reserva o WhatsApp, desde ${tapa} + IVA. Demo gratis en 24 horas.`,
     crumb: 'Málaga',
-    link: { before: '¿Tu local está en Málaga? Lee sobre', text: 'diseño web para restaurantes en Málaga' },
     headline: ['Diseño web para', 'restaurantes en Málaga.'],
     intro: `En Zevu diseñamos y desarrollamos webs para restaurantes, bares y cafeterías en Málaga, en español y en inglés. Los precios empiezan en ${tapa} + IVA por una web de una página con tu carta, horario, ubicación y un botón de reserva o WhatsApp. Cuéntanos cómo es tu local y en 24 horas tienes una demo gratis, antes de pagar nada.`,
-    heroConcept: 'olaola',
+    hero: { concept: 'olaola' },
     local: {
       eyebrow: 'En Málaga',
       title: ['Lo que tu web', 'tiene que resolver aquí.'],
@@ -103,20 +70,7 @@ function es(): MalagaContent {
         { title: 'Fácil de encontrar, en el centro o en la playa', body: 'A un malagueño le basta con “por la plaza de la Merced”. Un visitante necesita la calle, una referencia y saber si estás en el centro o en El Palo. Ponemos un mapa y escribimos la dirección exactamente como aparece en tu ficha de Google.' },
       ],
     },
-    included: {
-      title: ['Qué', 'incluye.'],
-      items: [
-        'Un diseño hecho para tu local. No usamos plantillas.',
-        'Tu carta como página web, en español y en inglés.',
-        'Un botón de reserva o WhatsApp, siempre a mano.',
-        'Horario, mapa y dirección iguales que en tu ficha de Google.',
-        'Tu ficha de Google Business, configurada junto con la web.',
-        'El dominio, el contenido y la web son tuyos.',
-      ],
-    },
     concepts: {
-      eyebrow: 'Conceptos',
-      title: ['Locales imaginarios,', 'diseños de verdad.'],
       lede: 'Son webs de concepto, no trabajos para clientes. El chiringuito del principio de la página también lo es. Enseñan lo distintos que pueden ser dos sitios. La tuya partiría de tu cocina, tu local y tu gente.',
       keys: ['oleaje', 'raiz'],
     },
@@ -130,4 +84,4 @@ function es(): MalagaContent {
   }
 }
 
-export const MALAGA: Record<Locale, MalagaContent> = { en: en(), es: es() }
+export const MALAGA: Record<Locale, AreaContent> = { en: en(), es: es() }

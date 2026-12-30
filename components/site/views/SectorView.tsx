@@ -5,12 +5,13 @@ import Faq from '@/components/site/Faq'
 import ArticleCards from '@/components/site/ArticleCards'
 import DemoSection from '@/components/site/DemoSection'
 import JsonLd from '@/components/JsonLd'
+import AreaLinks from '@/components/site/AreaLinks'
 import { ConceptFrame } from '@/components/site/Concepts'
 import { Arrow } from '@/components/site/Icons'
 import { getContent, pathFor, type Locale, type Sector } from '@/lib/content'
 import { sectorGuides } from '@/lib/articles/guides'
 import { demoPath } from '@/lib/content/demo'
-import { MALAGA } from '@/lib/content/malaga'
+import { AREAS, AREA_UI } from '@/lib/content/areas'
 import { SECTOR_CASE, casePath } from '@/lib/content/work'
 import { businessRef } from '@/lib/business'
 import { absoluteUrl } from '@/lib/seo'
@@ -123,7 +124,7 @@ export default async function SectorView({ locale, sector: s }: { locale: Locale
           ) : null}
           {s.key === 'restaurants' ? (
             <p className="zv-lede" style={{ marginTop: 40 }} data-rv="">
-              {MALAGA[locale].link.before} <Link href={MALAGA[locale].path} style={{ textDecoration: 'underline', textUnderlineOffset: 4 }}>{MALAGA[locale].link.text}</Link>.
+              {AREA_UI[locale].sector} <AreaLinks locale={locale} areas={AREAS} last={AREA_UI[locale].or} />.
             </p>
           ) : null}
         </div>
