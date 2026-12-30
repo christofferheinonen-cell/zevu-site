@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { LEGAL_UI, legalPath } from '@/lib/content/legal'
+import { LEGAL_UI, legalPath, type FormNotice } from '@/lib/content/legal'
 import type { Locale } from '@/lib/content'
 
 /**
@@ -8,7 +8,7 @@ import type { Locale } from '@/lib/content'
  * the box itself (forms use noValidate), and /api/leads rejects requests
  * without `privacy: true`. `notice` replaces the standard text with a shorter first layer, `checkbox` the words before the policy link.
  */
-export default function FormPrivacy({ locale, id, notice, checkbox }: { locale: Locale; id: string; notice?: { lead: string; body: string; link: string }; checkbox?: string }) {
+export default function FormPrivacy({ locale, id, notice, checkbox }: { locale: Locale; id: string; notice?: FormNotice; checkbox?: string }) {
   const t = LEGAL_UI[locale]
   const n = notice ?? t.formNotice
   const href = legalPath(locale, 'privacy')

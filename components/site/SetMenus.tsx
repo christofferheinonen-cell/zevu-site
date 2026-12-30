@@ -19,7 +19,7 @@ export default function SetMenus({ c }: { c: SiteContent }) {
           {MENU.items.map(item => (
             <div key={item.name} className="zv-dish">
               <div className="zv-dish-name">{item.name}</div>
-              <div className="zv-dish-price">{item.price}<small className="zv-vat">{MENU.vat}</small></div>
+              <div className="zv-dish-price">{item.from ? `${item.from} ` : null}{item.price}<small className="zv-vat">{MENU.vat}</small></div>
               <div className="zv-dish-sub">{item.sub}</div>
               <ul>{item.lines.map(l => <li key={l}>{l}</li>)}</ul>
               <Button href={`${demoPath(c.locale)}?package=${encodeURIComponent(item.name)}`} variant="light" size="sm">

@@ -192,11 +192,14 @@ export function ConceptFrame({ k, c }: { k: ConceptKey; c: SiteContent }) {
   )
 }
 
-/** The homepage list. Mies is left out here: it is only the example on the page for other businesses. */
+const HOME_CONCEPTS: ConceptKey[] = ['ondina', 'raiz', 'almendro']
+
+/** The homepage list. The other concepts are examples on the sector, area and demo pages. */
 export default function Concepts({ c }: { c: SiteContent }) {
   return (
     <div className="zv-concepts">
-      {c.concepts.filter(x => x.key !== 'mies').map((x, i) => {
+      {HOME_CONCEPTS.map((k, i) => {
+        const x = c.concepts.find(y => y.key === k)!
         const study = caseForConcept(x.key)
         const href = study && casePath(c.locale, study.slug)
         const photo = HOME_PHOTOS[c.locale].cards[x.key]
@@ -215,11 +218,7 @@ export default function Concepts({ c }: { c: SiteContent }) {
               <h3 className="zv-h3">{x.name}</h3>
               <span className="zv-concept-kind">{x.kind}</span>
             </div>
-            <p>{x.note}</p>
-            <div className="zv-concept-tags">
-              {x.tags.map(t => <span key={t}>{t}</span>)}
-            </div>
-            {href ? <Link href={href} className="zv-link" style={{ marginTop: 14 }}>{WORK_UI[c.locale].cardLink(x.name)} <Arrow size={14} /></Link> : null}
+            {href ? <Link href={href} className="zv-link">{WORK_UI[c.locale].cardLink(x.name)} <Arrow size={14} /></Link> : null}
           </div>
         </article>
         )

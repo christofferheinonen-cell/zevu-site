@@ -190,7 +190,6 @@ body:has(.zv)::before { display: none; }
 .zv-problem-grid { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 40px; }
 .zv-problem-text { font-size: clamp(34px, 5.2vw, 82px); line-height: 0.98; letter-spacing: -0.045em; font-weight: 500; }
 .zv-problem-text .zv-dim { color: #8a8a84; }
-.zv-problem-body { margin-top: 40px; max-width: 30em; color: var(--ink-2); font-size: 19px; }
 
 /* Sector index */
 .zv-index { border-top: 1px solid var(--ink); }
@@ -212,7 +211,6 @@ body:has(.zv)::before { display: none; }
 .zv-row-a { justify-self: end; width: 56px; height: 56px; display: grid; place-items: center; }
 
 /* Work / concepts */
-.zv-concept-tags { display: flex; gap: 8px 24px; flex-wrap: wrap; margin-top: 16px; font-size: 16px; color: var(--ink-2); }
 .zv-frame {
   position: relative; overflow: hidden;
   transform: perspective(1600px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
@@ -261,17 +259,13 @@ body:has(.zv)::before { display: none; }
 /* Gallery: staggered editorial grid */
 .zv-concepts { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: clamp(20px, 3vw, 48px); row-gap: clamp(72px, 8vw, 120px); align-items: start; }
 .zv-concept { grid-column: span 6; }
-.zv-concept--0 { grid-column: 1 / span 7; }
-.zv-concept--1 { grid-column: 8 / span 5; margin-top: clamp(80px, 12vw, 200px); }
-.zv-concept--2 { grid-column: 1 / span 5; }
-.zv-concept--3 { grid-column: 6 / span 7; margin-top: clamp(40px, 6vw, 96px); }
-.zv-concept--4 { grid-column: 1 / span 7; }
-.zv-concept--5 { grid-column: 8 / span 5; margin-top: clamp(60px, 10vw, 160px); }
+/* The homepage's three: two on the left, the square photo beside them. */
+.zv-concept--0, .zv-concept--2 { grid-column: 1 / span 7; }
+.zv-concept--1 { grid-column: 8 / span 5; grid-row: 1 / span 2; margin-top: clamp(80px, 12vw, 200px); }
 .zv-concept-meta { margin-top: 22px; max-width: 34em; }
 .zv-concept-line { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; padding-bottom: 12px; border-bottom: 1px solid var(--line-2); margin-bottom: 12px; }
 .zv-concept-line .zv-h3 { font-size: clamp(24px, 2.2vw, 32px); }
 .zv-concept-kind { margin-left: auto; font-size: 13px; color: var(--ink-3); }
-.zv-concept-meta p { color: var(--ink-2); font-size: 17px; }
 
 /* Concept: Almendro — café as a departures board, two-colour riso */
 .c-al {
@@ -380,15 +374,11 @@ body:has(.zv)::before { display: none; }
 .zv-vat { margin-left: 0.4em; font-size: 12px; font-weight: 500; letter-spacing: 0.02em; opacity: 0.7; }
 
 /* ---------- Process ---------- */
-.zv-courses, .zv-included { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; padding-top: 28px; border-top: 1px solid var(--ink); }
+.zv-courses { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; padding-top: 28px; border-top: 1px solid var(--ink); }
 .zv-courses { list-style: none; }
 .zv-course-name { display: block; margin: 0 0 22px; font-size: 46px; line-height: 1.05; letter-spacing: -0.045em; font-weight: 500; }
 .zv-course h3 { font-size: 19px; font-weight: 500; letter-spacing: -0.01em; margin-bottom: 10px; }
-.zv-course p, .zv-included p { color: var(--ink-2); font-size: 17px; }
-
-/* Included */
-.zv-included { margin-top: clamp(80px, 9vw, 130px); }
-.zv-included b { display: block; font-size: 36px; font-weight: 500; line-height: 1.05; letter-spacing: -0.035em; margin-bottom: 8px; }
+.zv-course p { color: var(--ink-2); font-size: 17px; }
 
 /* ---------- FAQ ---------- */
 .zv-faq-grid { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 64px; }
@@ -412,6 +402,8 @@ body:has(.zv)::before { display: none; }
 .zv-faq-a > div { overflow: hidden; }
 .zv-faq-a p { padding: 0 64px 30px 0; color: var(--ink-2); max-width: 40em; }
 .zv-faq details::details-content { content-visibility: visible; }
+/* The line above keeps closed answers rendered, so links inside them must be taken out of the tab order. */
+.zv-faq details:not([open]) .zv-faq-a a { visibility: hidden; }
 
 /* ---------- Contact ---------- */
 .zv-contact { background: var(--accent); color: var(--ink); }
@@ -479,8 +471,6 @@ body:has(.zv)::before { display: none; }
 .zv-signs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 48px; }
 .zv-sign { padding: 26px 0; border-top: 1px solid var(--line-2); font-size: clamp(22px, 2vw, 28px); line-height: 1.2; letter-spacing: -0.035em; font-weight: 500; }
 .zv-feats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line-2); border: 1px solid var(--line-2); }
-/* Five items: the last one fills the row, in two columns and in three. */
-.zv-feats--5 > :last-child { grid-column: span 2; }
 .zv-feat { background: var(--paper); padding: 36px 32px 40px; }
 .zv-feat h3 { margin: 0 0 12px; }
 .zv-feat p { color: var(--ink-2); font-size: 17px; }
@@ -496,12 +486,12 @@ body:has(.zv)::before { display: none; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1100px) {
-  .zv-concept--0, .zv-concept--3 { grid-column: 1 / -1; }
-  .zv-concept--1, .zv-concept--2, .zv-concept--4, .zv-concept--5 { grid-column: span 6; margin-top: 0; }
+  .zv-concept--0 { grid-column: 1 / -1; }
+  .zv-concept--1, .zv-concept--2 { grid-column: span 6; grid-row: auto; margin-top: 0; }
   .zv-nav-links { display: none; }
   .zv-burger { display: inline-flex; }
   .zv-nav-right .zv-btn { display: none; }
-  .zv-courses, .zv-included { grid-template-columns: 1fr 1fr; }
+  .zv-courses { grid-template-columns: 1fr 1fr; }
   .zv-feats { grid-template-columns: 1fr 1fr; }
   .zv-foot-grid { grid-template-columns: 1fr 1fr; }
   .zv-row { grid-template-columns: minmax(0, 1fr) 56px; }
@@ -527,13 +517,19 @@ body:has(.zv)::before { display: none; }
   .zv-faq-a p { padding-right: 0; }
   .zv-row { grid-template-columns: minmax(0, 1fr) 44px; gap: 14px; padding: 26px 0; }
   .zv-row-a { width: 44px; height: 44px; }
-  .zv-courses, .zv-included, .zv-feats, .zv-signs, .zv-others, .zv-form-row { grid-template-columns: 1fr; }
-  .zv-feats--5 > :last-child { grid-column: auto; }
+  .zv-courses, .zv-feats, .zv-signs, .zv-others, .zv-form-row { grid-template-columns: 1fr; }
   .zv-care { grid-template-columns: 1fr; gap: 10px; }
   .zv-foot-grid { grid-template-columns: 1fr; }
   .zv-shero { padding-top: 124px; }
   .zv-shero-visual { margin-top: 8px; }
   .c-ol-nav nav { display: none; }
+  .zv-shero--area .zv-shero-grid { row-gap: 32px; }
+  .zv-shero--area .zv-shero-visual { margin-top: 0; }
+}
+/* Area pages: no breadcrumb on phones, so the headline starts at the top. */
+@media (max-width: 767px) {
+  .zv-shero--area .zv-shero-top { display: none; }
+  .zv-shero--area h1 { margin-top: 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {

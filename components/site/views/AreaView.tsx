@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import Lines from '@/components/site/Lines'
 import Button from '@/components/site/Button'
-import Faq from '@/components/site/Faq'
+import Faq, { FoldRows } from '@/components/site/Faq'
 import SetMenus from '@/components/site/SetMenus'
 import DemoSection from '@/components/site/DemoSection'
 import JsonLd from '@/components/JsonLd'
@@ -9,7 +9,7 @@ import AreaLinks from '@/components/site/AreaLinks'
 import CaseFrame from '@/components/site/CaseFrame'
 import { ConceptFrame } from '@/components/site/Concepts'
 import { Arrow } from '@/components/site/Icons'
-import { getContent, pathFor, type Locale } from '@/lib/content'
+import { getContent, keepPrice, pathFor, type Locale } from '@/lib/content'
 import { demoPath } from '@/lib/content/demo'
 import { AREA_SHARED, INE_TABLE, type SourcedText } from '@/lib/content/area-shared'
 import { AREAS, AREA_UI, type AreaKey } from '@/lib/content/areas'
@@ -71,7 +71,7 @@ export default function AreaView({ locale, area: key }: { locale: Locale; area: 
     <>
       {ld.map((d, i) => <JsonLd key={i} data={d} />)}
 
-      <section className="zv-shero" aria-labelledby="m-h">
+      <section className="zv-shero zv-shero--area" aria-labelledby="m-h">
         <div className="zv-wrap">
           <div className="zv-shero-top" data-rv="">
             <nav className="zv-crumbs" aria-label="Breadcrumb">
@@ -81,10 +81,9 @@ export default function AreaView({ locale, area: key }: { locale: Locale; area: 
           <Lines as="h1" id="m-h" className="zv-display" lines={[m.headline[0], m.headline[1]]} />
           <div className="zv-shero-grid">
             <div data-rv="" style={{ ['--d' as string]: 250 }}>
-              <p className="zv-lede">{m.intro}</p>
+              <p className="zv-lede">{keepPrice(m.intro)}</p>
               <div className="zv-hero-ctas">
                 <Button href={`${demoPath(locale)}?type=${encodeURIComponent(sector.leadType)}`}>{t.start}</Button>
-                <a href="#prices" className="zv-link">{c.nav.links.prices} ↓</a>
               </div>
             </div>
             <figure className="zv-shero-visual" data-rv="" style={{ ['--d' as string]: 400 }}>
@@ -94,7 +93,7 @@ export default function AreaView({ locale, area: key }: { locale: Locale; area: 
                 {hero ? (
                   <>
                     <span>{t.conceptCaption(hero.name, hero.kind)}</span>
-                    <Link href={`${home === '/' ? '' : home}/#work`} className="zv-link">{t.allConcepts} <Arrow size={14} /></Link>
+                    <Link href={`${home === '/' ? '' : home}/#work`} className="zv-link">{t.moreConcepts} <Arrow size={14} /></Link>
                   </>
                 ) : null}
                 {heroCase ? (
@@ -118,46 +117,21 @@ export default function AreaView({ locale, area: key }: { locale: Locale; area: 
             </div>
             <p className="zv-lede" data-rv="">{m.local.lede}</p>
           </div>
-          <div className={`zv-feats${m.local.items.length === 5 ? ' zv-feats--5' : ''}`} data-rv="">
-            {m.local.items.map(f => (
-              <div key={f.title} className="zv-feat">
-                <h3 className="zv-h3">{f.title}</h3>
-                <p><Sourced text={f.body} locale={locale} /></p>
-              </div>
-            ))}
-          </div>
+          <FoldRows items={m.local.items.map(f => ({ q: f.title, a: <Sourced text={f.body} locale={locale} /> }))} name="local" headings />
         </div>
       </section>
 
-      <section className="zv-section" id="features" style={{ paddingTop: 0 }} aria-labelledby="inc-h">
-        <div className="zv-wrap">
-          <div className="zv-section-head">
-            <div>
-              <span className="zv-eyebrow">{t.featuresEyebrow}</span>
-              <Lines id="inc-h" className="zv-h2" lines={[<span key="t">{shared.included.title[0]} {shared.included.title[1]}</span>]} />
-            </div>
-          </div>
-          <div className="zv-signs">
-            {shared.included.items.map((x, i) => (
-              <div key={x} className="zv-sign" data-rv="" style={{ ['--d' as string]: i * 80 }}>
-                {x}
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="zv-section" aria-labelledby="concepts-h">
+      <section className="zv-section" style={{ paddingTop: 0 }} aria-labelledby="concepts-h">
         <div className="zv-wrap">
           <div className="zv-section-head">
             <div>
               <span className="zv-eyebrow">{shared.concepts.eyebrow}</span>
               <Lines id="concepts-h" className="zv-h2" lines={[shared.concepts.title[0], shared.concepts.title[1]]} />
             </div>
-            <p className="zv-lede" data-rv="">{m.concepts.lede}</p>
+            <p className="zv-lede" data-rv="">{shared.concepts.lede}</p>
           </div>
           <div className="zv-concepts">
-            {m.concepts.keys.map(concept).map(x => (
+            {m.concepts.map(concept).map(x => (
               <article key={x.key} className="zv-concept">
                 <div data-rv=""><ConceptFrame k={x.key} c={c} /></div>
                 <div className="zv-concept-meta" data-rv="">
@@ -165,7 +139,6 @@ export default function AreaView({ locale, area: key }: { locale: Locale; area: 
                     <h3 className="zv-h3">{x.name}</h3>
                     <span className="zv-concept-kind">{x.kind} · {c.workSection.conceptLabel}</span>
                   </div>
-                  <p>{x.note}</p>
                 </div>
               </article>
             ))}
@@ -175,7 +148,7 @@ export default function AreaView({ locale, area: key }: { locale: Locale; area: 
       </section>
 
       <SetMenus c={c} />
-      <Faq items={m.faqs} title={t.faqTitle} eyebrow={c.faq.eyebrow} side={c.faq.side} headings />
+      <Faq items={m.faqs} title={t.faqTitle} eyebrow={c.faq.eyebrow} headings />
       <section className="zv-section" style={{ paddingTop: 0 }}>
         <div className="zv-wrap">
           <p className="zv-lede" data-rv="">
@@ -184,7 +157,7 @@ export default function AreaView({ locale, area: key }: { locale: Locale; area: 
           </p>
         </div>
       </section>
-      <DemoSection c={c} defaultType={sector.leadType} />
+      <DemoSection c={c} defaultType={sector.leadType} short />
     </>
   )
 }

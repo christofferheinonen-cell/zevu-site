@@ -29,8 +29,6 @@ export interface Concept {
   key: ConceptKey
   name: string
   kind: string
-  note: string
-  tags: string[]
 }
 
 export interface SiteContent {
@@ -39,19 +37,19 @@ export interface SiteContent {
   ogLocale: string
   meta: { homeTitle: string; homeDescription: string; contactTitle: string; contactDescription: string; ogAlt: string }
   nav: { links: { work: string; prices: string }; start: string; menu: string; close: string; clock: string; contact: string; home: string; skip: string; langLabel: string }
+  /** In `body`, "{price}" is replaced with the cheapest package price. */
   hero: { eyebrow: string; lead: string; rotating: string[]; body: string; primary: string; secondary: string }
   marquee: string[]
-  problem: { eyebrow: string; statement: [string, string]; fix: string; body: string; aria: string }
-  sectorsSection: { eyebrow: string; title: [string, string, string]; lede: string }
-  workSection: { eyebrow: string; title: [string, string]; lede: string; conceptLabel: string; frameAria: (name: string, kind: string) => string }
+  problem: { eyebrow: string; statement: [string, string]; fix: string; aria: string }
+  sectorsSection: { eyebrow: string; title: [string, string, string] }
+  workSection: { eyebrow: string; title: [string, string]; lede: string; more: string; conceptLabel: string; frameAria: (name: string, kind: string) => string }
   concepts: Concept[]
   menu: {
     eyebrow: string; title: [string, string]; note: string; vat: string; order: string
-    items: { name: string; price: string; sub: string; lines: string[] }[]
+    items: { name: string; /** Before the price of an open-ended package. */ from?: string; price: string; sub: string; lines: string[] }[]
     care: { name: string; price: string; body: string }
   }
-  process: { eyebrow: string; title: [string, string]; lede: string; steps: { course: string; title: string; body: string }[] }
-  included: { k: string; v: string }[]
+  process: { eyebrow: string; title: [string, string]; steps: { course: string; title: string; body: string }[] }
   faq: { eyebrow: string; title: [string, string]; side: string; items: QA[] }
   contact: {
     eyebrow: string; title: [string, string]; body: string; skip: string; whatsapp: string
@@ -67,7 +65,7 @@ export interface SiteContent {
   sectorPage: {
     start: string; included: string; signsEyebrow: string; signsTitle: [string, string]
     featuresEyebrow: string; featuresTitle: [string, string]; featuresLede: (label: string) => string
-    conceptCaption: (name: string, kind: string) => string; allConcepts: string; faqTitle: [string, string]; guidesTitle: [string, string]; othersEyebrow: string
+    conceptCaption: (name: string, kind: string) => string; moreConcepts: string; faqTitle: [string, string]; guidesTitle: [string, string]; othersEyebrow: string
   }
   footer: { tag: [string, string, string]; whoFor: string; studio: string; process: string; sayHi: string; localTime: string; rights: (year: number) => string; whatsapp: string }
   notFound: { eyebrow: string; title: [string, string]; body: string; back: string }

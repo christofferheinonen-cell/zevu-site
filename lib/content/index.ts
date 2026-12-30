@@ -26,3 +26,6 @@ export const PATH_PAIRS: [string, string][] = [...PAGES.map(p => [pathFor('en', 
 export function alternatesFor(page: 'home' | 'contact' | 'blog' | SectorKey) {
   return { en: pathFor('en', page), es: pathFor('es', page) }
 }
+
+/** Keeps "990 €" on one line. */
+export const keepPrice = (text: string) => text.replace(/(\d) €/g, '$1\u00a0€')

@@ -1,3 +1,4 @@
+import type { FormNotice } from './legal'
 import type { Locale } from './types'
 
 /**
@@ -9,6 +10,8 @@ export interface DemoContent {
   title: [string, string]
   lede: string
   points: string[]
+  /** For the home and area pages: a shorter intro without the points, and a shorter first layer. The rest is in the privacy policy (art. 11.2 LOPDGDD). */
+  short: { lede: string; notice: FormNotice }
   /** Floating bar on blog pages. */
   bar: { text: string; sub: string; cta: string; ctaShort: string; close: string }
   form: {
@@ -37,6 +40,14 @@ const en: DemoContent = {
   title: ['Your new website,', 'ready to see tomorrow.'],
   lede: 'Fill in the form and we build a working demo of your new website, with your name, your menu and your photos. You get a private link within 24 hours. Don’t like it? Don’t pay.',
   points: ['No payment up front', 'No card, no contract', 'Built for your place, not a template'],
+  short: {
+    lede: 'Built with your name, menu and photos. Don’t like it? Don’t pay.',
+    notice: {
+      lead: 'Chris Group TMI (Zevu)',
+      body: 'is responsible for your data and uses it to prepare your demo or reply to you. You can access, correct or delete it, and use your other rights:',
+      link: 'privacy policy',
+    },
+  },
   bar: { text: 'See your new website in 24 hours.', sub: 'Free demo. Don’t like it? Don’t pay.', cta: 'Get my free demo', ctaShort: 'Free demo', close: 'Close' },
   form: {
     title: 'Get my free demo',
@@ -65,6 +76,14 @@ const es: DemoContent = {
   title: ['Tu nueva web,', 'lista para ver mañana.'],
   lede: 'Rellena el formulario y te hacemos una demo de tu nueva web, con tu nombre, tu carta y tus fotos. Recibes un enlace privado en 24 horas. ¿No te gusta? No pagas.',
   points: ['Sin pagar nada por adelantado', 'Sin tarjeta ni contrato', 'Hecha para tu local, no una plantilla'],
+  short: {
+    lede: 'Con tu nombre, tu carta y tus fotos. ¿No te gusta? No pagas.',
+    notice: {
+      lead: 'Chris Group TMI (Zevu)',
+      body: 'es el responsable del tratamiento de tus datos y los usa para preparar tu demo o responderte. Puedes acceder a ellos, rectificarlos o suprimirlos, y ejercer tus demás derechos:',
+      link: 'política de privacidad',
+    },
+  },
   bar: { text: 'Ve tu nueva web en 24 horas.', sub: 'Demo gratis. ¿No te gusta? No pagas.', cta: 'Quiero mi demo', ctaShort: 'Demo gratis', close: 'Cerrar' },
   form: {
     title: 'Quiero mi demo gratis',

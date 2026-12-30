@@ -16,7 +16,7 @@ export interface AreaContent {
   /** The design at the top: a concept drawn in code, or the website screenshot from a case study. */
   hero: { concept: ConceptKey } | { caseSlug: string; kind: string }
   local: { eyebrow: string; title: [string, string]; lede: string; items: { title: string; body: SourcedText }[] }
-  concepts: { lede: string; keys: ConceptKey[] }
+  concepts: ConceptKey[]
   faqs: QA[]
   /** Links to the cost article and the work section, on the pages that have them. */
   more?: { before: string; text: string; after: string; href: string; work: string }
@@ -28,39 +28,16 @@ export const INE_TABLE: Record<Locale, string> = {
   es: 'https://www.ine.es/jaxiT3/Tabla.htm?t=66323',
 }
 
-/** The three package prices, without the "+" of an open-ended one. */
-export const areaPrices = (locale: Locale) => getContent(locale).menu.items.map(i => i.price.replace(/\s*\+$/, ''))
+/** The three package prices, without the "From" of an open-ended one. */
+export const areaPrices = (locale: Locale) => getContent(locale).menu.items.map(i => i.price)
 
 export const AREA_SHARED: Record<Locale, {
-  included: { title: [string, string]; items: string[] }
-  concepts: { eyebrow: string; title: [string, string] }
+  concepts: { eyebrow: string; title: [string, string]; lede: string }
 }> = {
   en: {
-    included: {
-      title: ['What’s', 'included.'],
-      items: [
-        'A design made for your place. We don’t use templates.',
-        'Your menu as a web page, in Spanish and English.',
-        'A booking or WhatsApp button, always within reach.',
-        'Hours, map and address, easy to find.',
-        'Adapted to phones, tablets and computers.',
-        'A domain, content and website that belong to you.',
-      ],
-    },
-    concepts: { eyebrow: 'Concepts', title: ['Imaginary venues,', 'real designs.'] },
+    concepts: { eyebrow: 'Concepts', title: ['Imaginary venues,', 'real designs.'], lede: 'These are concepts, not client work.' },
   },
   es: {
-    included: {
-      title: ['Qué', 'incluye.'],
-      items: [
-        'Un diseño hecho para tu local. No usamos plantillas.',
-        'Tu carta como página web, en español y en inglés.',
-        'Un botón de reserva o WhatsApp, siempre a mano.',
-        'Horario, mapa y dirección, fáciles de encontrar.',
-        'Adaptada a móvil, tableta y ordenador.',
-        'El dominio, el contenido y la web son tuyos.',
-      ],
-    },
-    concepts: { eyebrow: 'Conceptos', title: ['Locales imaginarios,', 'diseños de verdad.'] },
+    concepts: { eyebrow: 'Conceptos', title: ['Locales imaginarios,', 'diseños de verdad.'], lede: 'Son conceptos, no trabajos para clientes.' },
   },
 }

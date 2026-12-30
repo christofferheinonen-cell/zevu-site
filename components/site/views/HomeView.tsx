@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import Rotator from '@/components/site/Rotator'
 import Marquee from '@/components/site/Marquee'
 import Lines from '@/components/site/Lines'
@@ -9,10 +10,12 @@ import Process from '@/components/site/Process'
 import Faq from '@/components/site/Faq'
 import DemoSection from '@/components/site/DemoSection'
 import Photo from '@/components/site/work/Photo'
+import { Arrow } from '@/components/site/Icons'
 import JsonLd from '@/components/JsonLd'
-import { getContent, pathFor, type Locale } from '@/lib/content'
+import { getContent, keepPrice, type Locale } from '@/lib/content'
 import { demoPath } from '@/lib/content/demo'
 import { HOME_PHOTOS } from '@/lib/content/home-photos'
+import { WORK_PATHS } from '@/lib/content/work'
 
 export default function HomeView({ locale }: { locale: Locale }) {
   const c = getContent(locale)
@@ -44,7 +47,7 @@ export default function HomeView({ locale }: { locale: Locale }) {
             </h1>
             <div className="zv-hero-foot">
               <div data-rv="" style={{ ['--d' as string]: 300 }}>
-                <p className="zv-lede">{c.hero.body}</p>
+                <p className="zv-lede">{keepPrice(c.hero.body.replace('{price}', `${c.menu.items[0].price} ${c.menu.vat}`))}</p>
                 <div className="zv-hero-ctas">
                   <Button href={demoPath(locale)}>{c.hero.primary}</Button>
                   <a href="#work" className="zv-link">{c.hero.secondary} ↓</a>
@@ -67,7 +70,6 @@ export default function HomeView({ locale }: { locale: Locale }) {
               {c.problem.statement[0]} <span className="zv-dim">{c.problem.statement[1]}</span>{' '}
               {c.problem.fix}
             </p>
-            <p className="zv-problem-body" data-rv="" style={{ ['--d' as string]: 150 }}>{c.problem.body}</p>
           </div>
         </div>
       </section>
@@ -79,7 +81,6 @@ export default function HomeView({ locale }: { locale: Locale }) {
               <span className="zv-eyebrow">{s.eyebrow}</span>
               <Lines id="sectors-h" className="zv-h2" lines={[s.title[0], s.title[1], s.title[2]]} />
             </div>
-            <p className="zv-lede" data-rv="">{s.lede}</p>
           </div>
           <SectorIndex c={c} />
         </div>
@@ -95,13 +96,14 @@ export default function HomeView({ locale }: { locale: Locale }) {
             <p className="zv-lede" data-rv="">{w.lede}</p>
           </div>
           <Concepts c={c} />
+          <Link href={WORK_PATHS[locale]} className="zv-link" style={{ marginTop: 56 }}>{w.more} <Arrow size={14} /></Link>
         </div>
       </section>
 
       <SetMenus c={c} />
       <Process c={c} />
-      <Faq items={c.faq.items} title={c.faq.title} eyebrow={c.faq.eyebrow} side={c.faq.side} />
-      <DemoSection c={c} />
+      <Faq items={c.faq.items} title={c.faq.title} eyebrow={c.faq.eyebrow} />
+      <DemoSection c={c} short />
     </>
   )
 }

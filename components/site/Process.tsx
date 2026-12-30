@@ -3,7 +3,6 @@ import Lines from './Lines'
 
 export default function Process({ c }: { c: SiteContent }) {
   const PROCESS = c.process
-  const INCLUDED = c.included
   return (
     <section className="zv-section" id="process" aria-labelledby="process-h">
       <div className="zv-wrap">
@@ -12,7 +11,6 @@ export default function Process({ c }: { c: SiteContent }) {
             <span className="zv-eyebrow">{PROCESS.eyebrow}</span>
             <Lines id="process-h" className="zv-h2" lines={[PROCESS.title[0], PROCESS.title[1]]} />
           </div>
-          <p className="zv-lede" data-rv="">{PROCESS.lede}</p>
         </div>
         <ol className="zv-courses">
           {PROCESS.steps.map((s, i) => (
@@ -23,14 +21,6 @@ export default function Process({ c }: { c: SiteContent }) {
             </li>
           ))}
         </ol>
-        <div className="zv-included">
-          {INCLUDED.map((x, i) => (
-            <div key={x.k} data-rv="" style={{ ['--d' as string]: i * 90 }}>
-              <b>{x.k}</b>
-              <p>{x.v}</p>
-            </div>
-          ))}
-        </div>
       </div>
     </section>
   )

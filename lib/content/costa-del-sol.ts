@@ -19,12 +19,12 @@ function en(): AreaContent {
     metaDescription: `Websites for restaurants, bars and cafés in Marbella, Fuengirola, Estepona, Mijas and nearby. From ${tapa} + IVA. Free demo in 24 hours.`,
     crumb: 'Costa del Sol',
     headline: ['Restaurant website design', 'on the Costa del Sol.'],
-    intro: `Zevu designs and builds websites for restaurants, bars and cafés on the Costa del Sol: Marbella, Fuengirola, Estepona, Mijas and the towns between Manilva and Nerja. Every site comes in English and Spanish. Prices start at ${tapa} + IVA for a one-page site with your menu, hours, location and a contact or WhatsApp button. Tell us about your place and you get a free demo within 24 hours, before you pay anything.`,
+    intro: `Websites in English and Spanish, from ${tapa} + IVA. See a free demo of yours within 24 hours.`,
     hero: { caseSlug: 'ondina', kind: 'beach club' },
     local: {
       eyebrow: 'On the Costa del Sol',
       title: ['One coast,', 'many towns.'],
-      lede: 'The people who live in Fuengirola are not the people who live in Estepona. Your website should be written for the town you are in.',
+      lede: 'Your website should be written for the town you are in.',
       items: [
         { title: 'Marbella', body: ['About a third of Marbella’s 163,012 residents are not Spanish, and no single nationality stands out (', 'INE, 1 January 2026', '). Clear English matters here, with short sentences and prices on the menu. Say which part you are in too: the old town, Puerto Banús and San Pedro are separate trips.'] },
         { title: 'Fuengirola', body: ['Finns are the largest foreign group in Fuengirola, with 4,528 residents. The British come next with 4,211, then Moroccans and Swedes (', 'INE, 1 January 2026', '). English and Spanish are included in your site. If your regulars are Nordic, we can add Finnish or Swedish.'] },
@@ -34,10 +34,7 @@ function en(): AreaContent {
         { title: 'Rincón de la Victoria to Nerja', body: ['East of Málaga, nine in ten residents of Rincón de la Victoria are Spanish, while Torrox has more Germans (1,980) than British (1,724) (', 'INE, 1 January 2026', '). In Torre del Mar and Nerja it is different again. We can add German where it is useful, and leave it out where it isn’t.'] },
       ],
     },
-    concepts: {
-      lede: 'Ondina, the beach club at the top of the page, is set on this coast but doesn’t exist. The cocktail bar and the seafood restaurant below are made up too. All three are concepts, not client work.',
-      keys: ['nocturno', 'oleaje'],
-    },
+    concepts: ['nocturno', 'oleaje'],
     faqs: [
       { q: 'How much does a restaurant website cost on the Costa del Sol?', a: `The price is the same in every town. One page with your menu, hours, location and a contact or WhatsApp button is from ${tapa} + IVA. Up to six pages, with allergens on the menu and online bookings, is ${menu} + IVA, and fully custom sites are from ${custom} + IVA. You have the fixed price in writing before we start.` },
       { q: 'How long does it take?', a: 'You can look at a free demo within 24 hours. From there, one page usually takes 2–4 days, a full site with menus and bookings about a week, and a fully custom site a few weeks. It goes faster if your photos and text are ready, and we help if they aren’t.' },
@@ -57,12 +54,12 @@ function es(): AreaContent {
     metaDescription: `Webs para restaurantes, bares y cafeterías en Marbella, Fuengirola, Estepona, Mijas y alrededores. Desde ${tapa} + IVA. Demo gratis en 24 horas.`,
     crumb: 'Costa del Sol',
     headline: ['Diseño web para restaurantes', 'en la Costa del Sol.'],
-    intro: `En Zevu diseñamos y desarrollamos webs para restaurantes, bares y cafeterías de la Costa del Sol: Marbella, Fuengirola, Estepona, Mijas y los municipios que van de Manilva a Nerja. Todas incluyen versión en español y en inglés. Los precios empiezan en ${tapa} + IVA por una web de una página con tu carta, horario, ubicación y un botón de contacto o WhatsApp. Cuéntanos cómo es tu local y en 24 horas tienes una demo gratis, antes de pagar nada.`,
+    intro: `Webs en español y en inglés, desde ${tapa} + IVA. En 24 horas puedes ver una demo gratis de la tuya.`,
     hero: { caseSlug: 'ondina', kind: 'beach club' },
     local: {
       eyebrow: 'En la Costa del Sol',
       title: ['Una costa,', 'muchos pueblos.'],
-      lede: 'En Fuengirola no vive la misma gente que en Estepona. Tu web tiene que estar pensada para el sitio en el que estás.',
+      lede: 'Tu web tiene que estar pensada para el sitio en el que estás.',
       items: [
         { title: 'Marbella', body: ['Cerca de un tercio de los 163.012 habitantes de Marbella son extranjeros, y ninguna nacionalidad destaca sobre las demás (', 'INE, 1 de enero de 2026', '). Aquí hace falta un inglés claro, con frases cortas y los precios en la carta. Di también en qué zona estás: el casco antiguo, Puerto Banús y San Pedro no quedan al lado.'] },
         { title: 'Fuengirola', body: ['Los finlandeses son el grupo extranjero más numeroso de Fuengirola, con 4.528 residentes. Les siguen los británicos, con 4.211, y después los marroquíes y los suecos (', 'INE, 1 de enero de 2026', '). Tu web incluye español e inglés. Si tienes muchos clientes nórdicos, podemos añadir finés o sueco.'] },
@@ -72,10 +69,7 @@ function es(): AreaContent {
         { title: 'De Rincón de la Victoria a Nerja', body: ['Al este de Málaga, nueve de cada diez habitantes de Rincón de la Victoria son españoles, mientras que en Torrox hay más alemanes (1.980) que británicos (1.724) (', 'INE, 1 de enero de 2026', '). En Torre del Mar y en Nerja la mezcla es otra. Podemos añadir alemán donde sirva y no ponerlo donde sobre.'] },
       ],
     },
-    concepts: {
-      lede: 'Ondina, el beach club del principio de la página, está ambientado en esta costa, pero no existe. La coctelería y la marisquería de abajo también son inventadas. Los tres son conceptos, no trabajos para clientes.',
-      keys: ['nocturno', 'oleaje'],
-    },
+    concepts: ['nocturno', 'oleaje'],
     faqs: [
       { q: '¿Cuánto cuesta una web para un restaurante en la Costa del Sol?', a: `El precio es el mismo en todos los municipios. Una página con tu carta, horario, ubicación y un botón de contacto o WhatsApp sale desde ${tapa} + IVA. Hasta seis páginas, con alérgenos en la carta y reservas online, son ${menu} + IVA, y las webs totalmente a medida, desde ${custom} + IVA. Tienes el precio cerrado por escrito antes de empezar.` },
       { q: '¿Cuánto se tarda?', a: 'En 24 horas puedes ver una demo gratis. A partir de ahí, una página suele llevar 2–4 días; una web completa con carta y reservas, más o menos una semana; y una totalmente a medida, unas semanas. Va más rápido si ya tienes las fotos y los textos, y si no, te ayudamos.' },

@@ -18,12 +18,12 @@ function en(): AreaContent {
     metaDescription: `Website design for restaurants, bars and cafés in Málaga. Menu in Spanish and English, a booking or WhatsApp button, from ${tapa} + IVA. Free demo in 24 hours.`,
     crumb: 'Málaga',
     headline: ['Restaurant website', 'design in Málaga.'],
-    intro: `Zevu designs and builds websites for restaurants, bars and cafés in Málaga, in Spanish and English. Prices start at ${tapa} + IVA for a one-page site with your menu, hours, location and a booking or WhatsApp button. Tell us about your place and you get a free demo within 24 hours, before you pay anything.`,
+    intro: `Websites in English and Spanish, from ${tapa} + IVA. See a free demo of yours within 24 hours.`,
     hero: { concept: 'olaola' },
     local: {
       eyebrow: 'In Málaga',
       title: ['What a website here', 'has to get right.'],
-      lede: 'The same city has cruise passengers at lunch, neighbours on a Sunday and quiet weeks in winter. Your website has to work for all of them.',
+      lede: 'Cruise passengers at lunch, neighbours on a Sunday, quiet weeks in winter.',
       items: [
         { title: 'Neighbours and visitors', body: 'In the centre, one table can go to a couple off a cruise ship on Tuesday and a family from Huelin on Sunday. The couple wants to know what you serve and where you are. The family wants to know if the kitchen is still open and whether you can seat eight. Your homepage has to answer both.' },
         { title: 'A menu that explains itself', body: 'Espetos, gazpachuelo, porra antequerana. Locals need no help with those. Visitors do, so the English menu keeps the Spanish name and adds a line about what arrives at the table. The same goes for coffee: “nube” and “sombra” mean nothing to someone who landed this morning.' },
@@ -33,10 +33,7 @@ function en(): AreaContent {
         { title: 'Easy to find, centre or beach', body: '“Near Plaza de la Merced” is enough for a local. A visitor needs the street, a landmark, and to know whether you are in the centre or out in El Palo. We add a map, and write the address exactly as it appears on your Google listing.' },
       ],
     },
-    concepts: {
-      lede: 'These are concept sites, not client work. The chiringuito at the top of the page is one too. They show how different two places can look. Yours would start from your own food, room and people.',
-      keys: ['oleaje', 'raiz'],
-    },
+    concepts: ['oleaje', 'raiz'],
     faqs: [
       { q: 'How much does a restaurant website in Málaga cost?', a: `From ${tapa} + IVA for one page with your menu, hours, location and a booking or WhatsApp button. Up to six pages, with allergens on the menu and online bookings, is ${menu} + IVA. A fully custom site starts at ${custom} + IVA. You get a fixed price in writing.` },
       { q: 'How long does it take?', a: 'You see a free demo within 24 hours. After that, a one-page site is usually live in 2–4 days, a full site with menus and bookings in about a week, and a fully custom one in a few weeks. Most of that time is waiting for photos and text, and we help with both.' },
@@ -55,12 +52,12 @@ function es(): AreaContent {
     metaDescription: `Diseño web para restaurantes, bares y cafeterías en Málaga. Carta en español e inglés, botón de reserva o WhatsApp, desde ${tapa} + IVA. Demo gratis en 24 horas.`,
     crumb: 'Málaga',
     headline: ['Diseño web para', 'restaurantes en Málaga.'],
-    intro: `En Zevu diseñamos y desarrollamos webs para restaurantes, bares y cafeterías en Málaga, en español y en inglés. Los precios empiezan en ${tapa} + IVA por una web de una página con tu carta, horario, ubicación y un botón de reserva o WhatsApp. Cuéntanos cómo es tu local y en 24 horas tienes una demo gratis, antes de pagar nada.`,
+    intro: `Webs en español y en inglés, desde ${tapa} + IVA. En 24 horas puedes ver una demo gratis de la tuya.`,
     hero: { concept: 'olaola' },
     local: {
       eyebrow: 'En Málaga',
       title: ['Lo que tu web', 'tiene que resolver aquí.'],
-      lede: 'En la misma ciudad hay cruceristas a mediodía, vecinos los domingos y semanas tranquilas en invierno. Tu web tiene que servirles a todos.',
+      lede: 'Cruceristas a mediodía, vecinos los domingos, semanas tranquilas en invierno.',
       items: [
         { title: 'Para el barrio y para el que viene de fuera', body: 'En el centro, la misma mesa puede ser el martes para una pareja que acaba de bajar de un crucero y el domingo para una familia de Huelin. La pareja quiere saber qué se come y dónde estás. La familia, si la cocina sigue abierta y si caben ocho. La portada tiene que responder a los dos.' },
         { title: 'Una carta que se explica sola', body: 'Espetos, gazpachuelo, porra antequerana. Quien es de aquí no necesita más. Quien viene de fuera, sí: por eso la carta en inglés mantiene el nombre en español y añade una línea que cuenta qué llega a la mesa. Con el café pasa lo mismo: “nube” y “sombra” no le dicen nada a quien ha aterrizado esta mañana.' },
@@ -70,10 +67,7 @@ function es(): AreaContent {
         { title: 'Fácil de encontrar, en el centro o en la playa', body: 'A un malagueño le basta con “por la plaza de la Merced”. Un visitante necesita la calle, una referencia y saber si estás en el centro o en El Palo. Ponemos un mapa y escribimos la dirección exactamente como aparece en tu ficha de Google.' },
       ],
     },
-    concepts: {
-      lede: 'Son webs de concepto, no trabajos para clientes. El chiringuito del principio de la página también lo es. Enseñan lo distintos que pueden ser dos sitios. La tuya partiría de tu cocina, tu local y tu gente.',
-      keys: ['oleaje', 'raiz'],
-    },
+    concepts: ['oleaje', 'raiz'],
     faqs: [
       { q: '¿Cuánto cuesta una web para un restaurante en Málaga?', a: `Desde ${tapa} + IVA por una página con tu carta, horario, ubicación y un botón de reserva o WhatsApp. Una web de hasta seis páginas, con alérgenos en la carta y reservas online, cuesta ${menu} + IVA. Una totalmente a medida, desde ${custom} + IVA. Te damos un precio cerrado, por escrito.` },
       { q: '¿Cuánto se tarda?', a: 'La demo gratis la ves en 24 horas. Después, una web de una página suele estar lista en 2–4 días, una completa con carta y reservas en una semana más o menos, y una totalmente a medida en unas semanas. La mayor parte de ese tiempo es esperar fotos y textos, y te ayudamos con ambos.' },

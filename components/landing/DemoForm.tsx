@@ -1,7 +1,7 @@
 'use client'
 import { useEffect, useRef, useState } from 'react'
 import type { Locale, SiteContent } from '@/lib/content'
-import { LEGAL_UI } from '@/lib/content/legal'
+import { LEGAL_UI, type FormNotice } from '@/lib/content/legal'
 import { adLabel } from '@/components/AdLabel'
 import FormDone from '@/components/site/FormDone'
 import FormPrivacy from '@/components/site/FormPrivacy'
@@ -11,7 +11,7 @@ import { trackLead } from '@/lib/meta-pixel'
 
 type Status = 'idle' | 'sending' | 'done' | 'error'
 
-export default function DemoForm({ f, locale, types, defaultType, headingId = 'demo-form-h' }: { f: DemoContent['form']; locale: Locale; types: SiteContent['contact']['types']; defaultType?: string; headingId?: string }) {
+export default function DemoForm({ f, locale, types, defaultType, headingId = 'demo-form-h', notice }: { f: DemoContent['form']; locale: Locale; types: SiteContent['contact']['types']; defaultType?: string; headingId?: string; notice?: FormNotice }) {
   const [status, setStatus] = useState<Status>('idle')
   const [error, setError] = useState('')
   // The button stays off until this script runs: a native submit would put the fields in the URL, which analytics tools read.
@@ -114,7 +114,7 @@ export default function DemoForm({ f, locale, types, defaultType, headingId = 'd
       <p id={`${headingId}-help`} className="zv-demo-help">{f.linkHelp}</p>
       <label className="zv-field"><span>{f.message}</span><textarea name="message" rows={3} placeholder={f.messagePh} /></label>
       <label className="zv-hp" aria-hidden="true">{f.honeypot}<input name="website_hp" tabIndex={-1} autoComplete="off" /></label>
-      <FormPrivacy locale={locale} id={`${headingId}-privacy`} />
+      <FormPrivacy locale={locale} id={`${headingId}-privacy`} notice={notice} />
       <div className="zv-form-foot">
         <small>{f.foot}</small>
         <button type="submit" className="zv-btn" disabled={!ready || status === 'sending'}>

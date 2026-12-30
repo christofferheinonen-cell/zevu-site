@@ -75,7 +75,7 @@ export default async function SectorView({ locale, sector: s }: { locale: Locale
               <ConceptFrame k={concept.key} c={c} />
               <figcaption>
                 <span>{t.conceptCaption(concept.name, concept.kind)}</span>
-                <Link href={`${home === '/' ? '' : home}/#work`} className="zv-link">{t.allConcepts} <Arrow size={14} /></Link>
+                <Link href={`${home === '/' ? '' : home}/#work`} className="zv-link">{t.moreConcepts} <Arrow size={14} /></Link>
               </figcaption>
             </figure>
           </div>

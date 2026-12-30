@@ -22,6 +22,9 @@ export const CONSENT_KEY = 'zv-consent'
 /** How long a cookie choice is kept before the banner asks again. */
 export const CONSENT_MONTHS = 12
 
+/** First layer of the data protection notice in a form. */
+export interface FormNotice { lead: string; body: string; link: string }
+
 interface BannerOption { name: string; body: string }
 
 export interface LegalUi {
@@ -30,7 +33,7 @@ export interface LegalUi {
   updated: string
   eyebrow: string
   /** First-layer notice above every form submit button. */
-  formNotice: { lead: string; body: string; link: string }
+  formNotice: FormNotice
   checkbox: { before: string; link: string; after: string; error: string }
   banner: { label: string; title: string; body: string; policy: string; accept: string; essentials: string; choose: string; save: string; necessary: BannerOption; analytics: BannerOption; marketing: BannerOption }
 }
