@@ -20,7 +20,7 @@ export interface Article {
   /** One or two sentences shown on the blog index and article intro. */
   excerpt: string
   sector: ArticleSector
-  /** Optional photo. Without one the cover is a line icon (components/site/ArticleArt.tsx) or, if there is none, the topic as text. */
+  /** Optional photo. Without one the cover is a line drawing (components/site/ArticleArt.tsx) or, if there is none, the topic as text. */
   coverImage: string
   coverAlt: string
   /** Article body as HTML (h2, h3, p, ul, ol, blockquote, a, strong, em, img). */
