@@ -209,7 +209,7 @@ export const en: SiteContent = {
     vat: '+ IVA',
     order: 'Get a free demo',
     items: [
-      { name: 'La Tapa', price: '€990', sub: 'One sharp page', lines: ['Single-page website', 'Menu, hours, location & contact', 'Booking or WhatsApp button', 'Usually live in 2–4 days'] },
+      { name: 'La Tapa', price: '€990', sub: 'One sharp page', lines: ['Single-page website', 'Digital menu with allergens', 'Hours, location & contact', 'Booking or WhatsApp button', 'Usually live in 2–4 days'] },
       { name: 'El Menú', price: '€1,690', sub: 'Most places start here', lines: ['Up to 6 pages', 'Digital menu with allergens', 'Online bookings & group enquiries', 'Events or specials section', 'Usually live in a week'] },
       { name: 'Degustación', from: 'From', price: '€2,900', sub: 'The full experience', lines: ['Fully custom design', 'Photo shoot direction', 'Extra languages', 'Usually live in a few weeks'] },
     ],

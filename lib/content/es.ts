@@ -212,7 +212,7 @@ export const es: SiteContent = {
     vat: '+ IVA',
     order: 'Pide tu demo gratis',
     items: [
-      { name: 'La Tapa', price: '990 €', sub: 'Una página bien hecha', lines: ['Web de una sola página', 'Carta, horario, ubicación y contacto', 'Botón de reserva o WhatsApp', 'Normalmente lista en 2–4 días'] },
+      { name: 'La Tapa', price: '990 €', sub: 'Una página bien hecha', lines: ['Web de una sola página', 'Carta digital con alérgenos', 'Horario, ubicación y contacto', 'Botón de reserva o WhatsApp', 'Normalmente lista en 2–4 días'] },
       { name: 'El Menú', price: '1.690 €', sub: 'La mayoría empieza aquí', lines: ['Hasta 6 páginas', 'Carta digital con alérgenos', 'Reservas online y grupos', 'Sección de eventos o sugerencias', 'Normalmente lista en una semana'] },
       { name: 'Degustación', from: 'Desde', price: '2.900 €', sub: 'La experiencia completa', lines: ['Diseño totalmente a medida', 'Dirección de sesión de fotos', 'Idiomas adicionales', 'Normalmente lista en unas semanas'] },
     ],

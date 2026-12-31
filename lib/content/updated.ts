@@ -7,16 +7,16 @@ import type { SectorKey } from './types'
  * index and articles are dated from the articles themselves.
  */
 export const PAGE_UPDATED: Record<'home' | 'contact' | 'demo' | 'work' | AreaKey | SectorKey, string> = {
-  home: '2026-12-30T20:40:00Z',
+  home: '2026-12-31',
   contact: '2026-12-27',
   demo: '2026-12-29',
   restaurants: '2026-12-30T20:40:00Z',
   bars: '2026-12-30T20:40:00Z',
   'coffee-shops': '2026-12-30T20:40:00Z',
   'other-businesses': '2026-12-30T20:40:00Z',
-  malaga: '2026-12-30T20:40:00Z',
-  'costa-del-sol': '2026-12-30T20:40:00Z',
-  'costa-blanca': '2026-12-30T20:40:00Z',
-  mallorca: '2026-12-30T20:40:00Z',
+  malaga: '2026-12-31',
+  'costa-del-sol': '2026-12-31',
+  'costa-blanca': '2026-12-31',
+  mallorca: '2026-12-31',
   work: '2026-12-29',
 }

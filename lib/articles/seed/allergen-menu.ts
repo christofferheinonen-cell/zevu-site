@@ -15,7 +15,7 @@ export const allergenMenu: Article[] = [
     focusKeyword: 'allergen menu',
     excerpt: 'Every restaurant, bar and café in Spain has to tell guests which of the 14 regulated allergens are in each dish. Here’s what that means in practice, and the simplest way to keep it right when the menu changes.',
     publishAt: '2026-12-21T09:20:00.000Z',
-    updatedAt: '2026-12-28T22:53:00.000Z',
+    updatedAt: '2026-12-31T09:45:00.000Z',
     body: `
 <p><strong>Short answer:</strong> under <a href="https://eur-lex.europa.eu/eli/reg/2011/1169/oj" target="_blank" rel="noopener noreferrer">Regulation (EU) 1169/2011</a> and, in Spain, <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-2293" target="_blank" rel="noopener noreferrer">Royal Decree 126/2015</a>, every place that serves food must be able to tell guests which of 14 regulated allergens each dish contains. Guests must be able to get the information before they finish buying, at no extra cost, so in practice before they order. Your staff can explain it in person, but only if it is also recorded in writing or electronically, and a visible notice tells guests where to find it or to ask the staff. A clear allergen menu is the simplest way to do that.</p>
 <p>This guide is practical information, not legal advice. If you are unsure about your situation, your regional health authority or your gestoría can confirm the details.</p>
@@ -81,7 +81,7 @@ export const allergenMenu: Article[] = [
 <li>A visible notice that says where to find it or to ask the staff</li>
 <li>Staff briefed on where to find it</li>
 </ul>
-<p>Every website we build includes a digital menu with allergens on the El Menú package and above. Want to see how yours would look? Get a <a href="/demo">free demo of your new website within 24 hours</a>.</p>
+<p>Every website we build for restaurants, bars and cafés includes a digital menu with allergens. Want to see how yours would look? Get a <a href="/demo">free demo of your new website within 24 hours</a>.</p>
 `,
     faqs: [
       { q: 'Which allergens must restaurants declare in Spain?', a: 'Fourteen: cereals with gluten, crustaceans, eggs, fish, peanuts, soybeans, milk, tree nuts, celery, mustard, sesame, sulphites above 10 mg/kg or 10 mg/litre, lupin and molluscs.' },
@@ -101,7 +101,7 @@ export const allergenMenu: Article[] = [
     focusKeyword: 'carta de alérgenos',
     excerpt: 'Todo restaurante, bar y cafetería en España debe informar de cuáles de los 14 alérgenos regulados lleva cada plato. Te contamos qué significa en la práctica y la forma más sencilla de tenerlo al día cuando cambia la carta.',
     publishAt: '2026-12-21T09:25:00.000Z',
-    updatedAt: '2026-12-28T22:53:00.000Z',
+    updatedAt: '2026-12-31T09:45:00.000Z',
     body: `
 <p><strong>Respuesta corta:</strong> según el <a href="https://eur-lex.europa.eu/eli/reg/2011/1169/oj/spa" target="_blank" rel="noopener noreferrer">Reglamento (UE) 1169/2011</a> y, en España, el <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2015-2293" target="_blank" rel="noopener noreferrer">Real Decreto 126/2015</a>, todo establecimiento que sirve comida debe poder informar de cuáles de los 14 alérgenos regulados contiene cada plato. El cliente debe poder consultarlo antes de terminar la compra y sin coste adicional, es decir, en la práctica, antes de pedir. El personal puede explicarlo de palabra, pero solo si la información también está registrada por escrito o en formato electrónico y un aviso visible indica dónde consultarla o que se puede preguntar al personal. Una carta de alérgenos clara es la forma más sencilla de cumplirlo.</p>
 <p>Esta guía es información práctica, no asesoramiento legal. Si tienes dudas sobre tu caso, la autoridad sanitaria de tu comunidad o tu gestoría pueden confirmarte los detalles.</p>
@@ -167,7 +167,7 @@ export const allergenMenu: Article[] = [
 <li>Un aviso visible que indique dónde consultarlo o que se puede preguntar al personal</li>
 <li>Personal informado de dónde encontrarlo</li>
 </ul>
-<p>Todas las webs que hacemos a partir del paquete El Menú incluyen carta digital con alérgenos. ¿Quieres ver cómo quedaría la tuya? Pide una <a href="/es/demo">demo gratis de tu nueva web en 24 horas</a>.</p>
+<p>Todas las webs que hacemos para restaurantes, bares y cafeterías incluyen carta digital con alérgenos. ¿Quieres ver cómo quedaría la tuya? Pide una <a href="/es/demo">demo gratis de tu nueva web en 24 horas</a>.</p>
 `,
     faqs: [
       { q: '¿Qué alérgenos debe indicar un restaurante en España?', a: 'Catorce: cereales con gluten, crustáceos, huevos, pescado, cacahuetes, soja, leche, frutos de cáscara, apio, mostaza, sésamo, sulfitos por encima de 10 mg/kg o 10 mg/litro, altramuces y moluscos.' },
